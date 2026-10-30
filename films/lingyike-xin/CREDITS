@@ -1,0 +1,33 @@
+另一颗芯 · CREDITS
+
+Picture, animation, titles and score: original, made in code for this film. No footage, image or sound from the videos below is used.
+No company logo or real product appearance is drawn; the chips are schematic block diagrams.
+
+Topic reference (the original video could not be fetched; only its title was used):
+- 抖音 henryz《vibe知识大赏｜gpu 不是大模型的唯一选择…》, https://v.douyin.com/QX2C-CQwrPk/
+
+Content references (ideas and facts retold in the film's own words; see ../../runs/not-only-gpu/brief.md and FACTS.md):
+- 硅谷101 E228《谷歌TPU能撼动英伟达吗？前TPU工程师首次揭秘》, guest Henry Zhu, 2026-03-13, https://www.youtube.com/watch?v=0h4hPRBgsVA
+  (the "kitchen full of chefs" metaphor for the GPU is his, 03:09–04:12)
+- 曲博科技教室《Google宣戰NVIDIA！TPU將逆襲GPU？…》, 2025-12-02, https://www.youtube.com/watch?v=gEM2BqrHwTw
+- 大刘科普《LPU vs GPU：黄仁勋怒砸200亿买来的芯片，到底有多强？》, 2026-07-04, https://www.youtube.com/watch?v=MjGMyyBhrUM
+- 最佳拍档《谷歌TPU欲将英伟达GPU挑下王座？…》, 2025-12-01, https://www.youtube.com/watch?v=p4Vg6hcnJH4
+- Primary sources for every on-screen fact: FACTS.md
+
+Fonts (all SIL Open Font License 1.1, files and licences in fonts/):
+- Zhuque Fangsong 朱雀仿宋 v0.212 (TrionesType / Zhejiang JadeFoci), https://github.com/TrionesType/zhuque, subset to the characters used
+- Architects Daughter (Kimberly Geswein), via Google Fonts
+- B612 (Airbus / Intactile Design), via Google Fonts
+
+Voice:
+- Narration synthesised with Microsoft's neural voice zh-CN-YunyangNeural through the edge-tts client (https://github.com/rany2/edge-tts, an online service).
+  The voice itself is Microsoft's and is used under Microsoft's terms for that service; it is not covered by an open licence.
+  Before publishing commercially, re-voice with a voice you have the rights to (your own recording, or Kokoro: core/tts/tts.py).
+
+Music and sound:
+- Samples (CC0): VS Chamber Orchestra: Community Edition (Versilian Studios), Versilian Community Sample Library (Versilian Studios)
+  instruments used: harpsichord, harp, glockenspiel, woodblock (VCSL); bassoon, violins, violas, cellos, double bass (pizzicato, spiccato, sustained), timpani (VSCO 2 CE)
+- Foley and room tone: synthesised in code (mix.py)
+
+Speech check: faster-whisper (MIT) with the Whisper "small" model (MIT).
+Toolkit: Lemo-Opuscar (MIT), Blueprint style; draw.js and paper.js and the foley recipes in mix.py adapted from its demo.

@@ -1,0 +1,67 @@
+# online-video-to-opus-video
+
+网上视频 → 文字稿 → 片子 brief → [Lemo-Opuscar](https://github.com/lemomo-ai/lemo-opuscar) 动画短片。
+
+这条流水线不转换原视频的画面，只把视频里的信息和观点提炼出来，再用 Lemo-Opuscar 的风格重新做一支短片。
+
+```
+search      yt-dlp 搜 YouTube
+fetch       下载元数据和中文字幕；没有字幕才下载音频（可只取一段）
+transcribe  有字幕直接用，没有就用 faster-whisper 转写 → transcript.md（带原视频时间戳）
+brief       多个来源的文字稿 + 用户的问题 → prompt.md → claude -p → brief.md
+            （来源摘要、事实核查、片子方案、交给 Lemo-Opuscar 的启动指令）
+制作        人看过 brief 后，把"启动指令"交给装了 Lemo-Opuscar 的 Claude Code
+```
+
+## 安装
+
+需要 Python 3.11+、ffmpeg、Node 20+（yt-dlp 解 YouTube 要用），以及 [uv](https://docs.astral.sh/uv/)。
+
+```sh
+uv venv --python 3.12 .venv
+uv pip install --python .venv/bin/python -r requirements.txt
+```
+
+`brief` 一步要用到 Lemo-Opuscar 的风格列表：默认读 `~/lemo-opuscar`（装过 skill 就有），也可以用 `--lib` 指向一份 clone。
+
+## 用法
+
+```sh
+P=".venv/bin/python -I pipeline/v2o.py"
+$P search "崖山之后无中国" -n 8
+$P fetch runs/yashan wWGUnk7zUaI --from 10:26      # 一个 run 可以放多个来源
+$P fetch runs/yashan E7p1CdIyOXI
+$P transcribe runs/yashan                          # WHISPER_MODEL / --model：默认 small
+$P brief runs/yashan --question "…"                # 在普通终端里运行；--print-prompt 只生成 prompt.md
+```
+
+`runs/` 里放的是下载来的数据，代码只在 `pipeline/`。读这些文件的 Python 都用 `-I` 运行。
+
+## 制作（Lemo-Opuscar）
+
+`films/<name>/` 是成片工程，每支都依据 `runs/` 里对应的 brief：
+
+| 工程 | 片名 | brief | 风格 |
+|---|---|---|---|
+| `films/guqi-yashan/` | 骨气没有沉在崖山 | `runs/yashan/` | 中国水墨 |
+| `films/lingyike-xin/` | 另一颗芯（AI-01） | `runs/not-only-gpu/` | 蓝图 / 工程制图 |
+| `films/bukai-bingxiang/` | 不开冰箱的厨房（AI-02） | `runs/not-only-gpu-2/` | 蓝图 / 工程制图 |
+| `films/buqie-jingyuan/` | 不切的晶圆（AI-03） | `runs/not-only-gpu-3/` | 蓝图 / 工程制图 |
+
+重建（以第一支为例）：
+
+```sh
+sh films/guqi-yashan/build.sh      # 配音 → Whisper 校验 → 配乐 → 混音 → 逐帧渲染 → 合成 → 字幕 → 海报
+```
+
+风格库在 `~/lemo-opuscar`（`LIB` 可改；前三支的 `build.sh` 默认 `/root/lemo-opuscar`，第三集起默认 `$HOME/lemo-opuscar`）。这台机器上遇到的两个问题，已在工程里处理：
+
+- 没有 GPU 的 Linux 上，默认的 WebGL 后端会让宣纸合成器的上下文丢失；用 `LEMO_ANGLE=swiftshader` 软件渲染，每帧 2–10 秒。
+- Chrome 不会重新上传"清空后什么都没画"的画布，上一帧的朱印会残留在纹理里；`comp.js` 清空图层后留一个看不见的像素。
+
+## 已知限制
+
+- B 站搜索会被风控拦下（HTTP 412）；YouTube 请求太密会返回 429，隔一会儿再试。
+- YouTube 不给中文视频生成自动字幕，没有上传者字幕的视频都要走 Whisper。small 模型在 4 核 CPU 上是 1.8–2.4 倍速（13 分钟的音频转了 330 秒，18 分钟的转了 618 秒），错字不少（"士大夫"会转成"四代夫"），人名和书名尤其多，brief 这一步会按上下文改正并标出没把握的地方。
+- `brief` 在 Claude Code 会话里不会再启动一个嵌套的 `claude`，只写出 `prompt.md`。
+- 版权：只用来源里的观点和公开史实，不用原视频的画面和声音；平台条款和来源的授权需要自己把关。

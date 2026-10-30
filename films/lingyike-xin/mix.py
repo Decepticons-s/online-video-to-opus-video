@@ -1,0 +1,170 @@
+"""Mix: foley (paper, pen, wood, rubber, light) + narration + score (ducked under the voice) → out/mix.wav
+Every sound sits on an event the page exported (events.json, from window.EV).   $LIB/.venv/bin/python mix.py
+Foley recipes adapted from the Lemo-Opuscar Blueprint demo (MIT)."""
+import sys, os, json
+import numpy as np, soundfile as sf
+HERE = os.path.dirname(os.path.abspath(__file__))
+LIB = os.environ.get('LIB', '/root/lemo-opuscar')
+sys.path.insert(0, os.path.join(LIB, 'core/audio'))
+import sfx
+from sfx import SR, bp, lp, hp, norm, add, compress, limit
+from scipy.ndimage import uniform_filter1d
+import soxr
+rng = np.random.default_rng(7)
+ev = json.load(open(os.path.join(HERE, 'events.json'), encoding='utf-8'))
+st = json.load(open(os.path.join(HERE, 'story.json'), encoding='utf-8'))
+DUR = ev['dur'] + .6
+N = int(DUR * SR)
+FX = np.zeros((N, 2)); VO = np.zeros((N, 2))
+def nz(d): return rng.standard_normal(int(round(d * SR)))
+def tt(d): return np.arange(int(round(d * SR))) / SR
+def ex(d, tau): return np.exp(-tt(d) / tau)
+def fit(x, d): n = int(round(d * SR)); return np.pad(x, (0, max(0, n - len(x))))[:n]
+# ——— paper and drafting tools ———
+def pen(d, v=1.0):
+    """technical pen on paper: 2–6 kHz grain, the paper fibres make the level uneven; length = stroke length"""
+    d = max(d, .05); x = bp(nz(d), 1800, 6500, 2)
+    grain = np.clip(lp(rng.standard_normal(len(x)), 60) * 6 + 1, .2, 2)
+    e = np.minimum(1, tt(d) / .015) * np.minimum(1, (d - tt(d)) / .03)
+    return norm(x * grain * e) * .5 * v
+def letter(d, v=1.0):
+    """lettering: a run of short strokes"""
+    out = np.zeros(int(d * SR) + SR // 10); p = 0.0
+    while p < d:
+        L = rng.uniform(.04, .11); s = pen(L, rng.uniform(.5, 1)); i = int(p * SR); out[i:i + len(s)] += s[:len(out) - i]; p += L + rng.uniform(.02, .07)
+    return out * v
+def hatchs(d, v=1.0):
+    out = np.zeros(int(d * SR) + SR // 10); p = 0.0
+    while p < d:
+        s = pen(.05, rng.uniform(.6, 1)); i = int(p * SR); out[i:i + len(s)] += s[:len(out) - i]; p += 1 / 13
+    return out * v
+def compass(d, v=1.0):
+    x = pen(d, .8); q = tt(d)
+    sq = np.sin(2 * np.pi * (2600 + 80 * np.sin(2 * np.pi * 5 * q)) * q) * .05 * np.sin(np.pi * q / d)
+    return (x + sq) * v
+def slide(d, v=1.0, f=900):
+    """a paper slip sliding over paper"""
+    q = tt(d); x = lp(nz(d), f) * (1 + .3 * np.sin(2 * np.pi * 23 * q)) + hp(nz(d), 3000) * .15; e = np.sin(np.pi * np.minimum(1, q / d)) ** .7
+    return norm(x * e) * .5 * v
+def rustle(d, v=1.0):
+    """tracing paper: crackle bursts over a soft swish"""
+    q = tt(d); x = hp(nz(d), 1500) * (np.abs(lp(rng.standard_normal(len(q)), 30)) * 5) + lp(nz(d), 600) * .4
+    e = np.sin(np.pi * np.minimum(1, q / d)) ** .6
+    return norm(x * e) * .45 * v
+def woodclick(v=1.0, p=1.0):
+    """small wooden click (a chef's station, a flip card)"""
+    d = .06; q = tt(d)
+    x = hp(nz(d), 2000) * ex(d, .0015) + sum(a * np.sin(2 * np.pi * f * p * q) * ex(d, tau) for f, a, tau in [(1900, .5, .01), (3300, .35, .006)])
+    return norm(x) * v
+def tick(v=1.0):
+    d = .05; q = tt(d)
+    return norm(np.sin(2 * np.pi * 2400 * q) * ex(d, .006) * .6 + hp(nz(d), 3000) * ex(d, .002)) * v
+def dot(v=1.0):
+    """a drop of data arriving: a tiny soft tick"""
+    d = .04; q = tt(d)
+    return norm(np.sin(2 * np.pi * rng.uniform(3000, 4200) * q) * ex(d, .004) + hp(nz(d), 4000) * ex(d, .001) * .3) * v
+def paperpuff(v=1.0):
+    d = .5; q = tt(d); x = lp(nz(d), 250) * np.sin(np.pi * q / d) ** 2 + hp(nz(d), 3000) * ex(d, .05) * .15
+    return norm(x) * .5 * v
+def swell(d, v=1.0):
+    q = tt(d); x = bp(nz(d), 200, 1200) * np.sin(np.pi * q / d) ** 2; return norm(x) * .22 * v
+def thunk(v=1.0):
+    """the triangle bouncing off the chip: a hollow wooden knock"""
+    d = .35; q = tt(d)
+    x = sum(a * np.sin(2 * np.pi * f * q) * ex(d, tau) for f, a, tau in [(310, .9, .06), (620, .35, .04), (1250, .2, .02)]) + lp(nz(d), 1800) * ex(d, .01) * .6
+    return norm(x) * v
+def land(v=1.0):
+    d = .12; q = tt(d); return norm(lp(nz(d), 1500) * ex(d, .015) + np.sin(2 * np.pi * 520 * q) * ex(d, .02) * .4) * v
+def rubberstamp():
+    d = .5; x = fit(sfx.thump(1, 60), d) + hp(nz(d), 800) * ex(d, .01) * .7 + lp(nz(d), 1500) * ex(d, .04) * .3
+    return norm(x)
+def cap():
+    d = .06; q = tt(d); return norm(hp(nz(d), 2000) * ex(d, .003) + np.sin(2 * np.pi * 2400 * q) * ex(d, .01) * .5) * .8
+def room(d):
+    """the drafting room: a very low air bed"""
+    q = tt(d); e = np.minimum(1, q / .4) * np.minimum(1, (d - q) / .4)
+    return norm(lp(sfx.brown(d), 380) + hp(nz(d), 5000) * .01)[:len(q)] * .022 * e
+G = {'pen': .5, 'letter': .45, 'hatch': .4, 'compass': .45}
+for e in ev['ev']:
+    t, ty, v, d, pan = e['t'], e['type'], e.get('v', 1.0), e.get('d', .5), e.get('pan', 0)
+    if ty == 'pen': add(FX, pen(d, v), t, G['pen'], pan)
+    elif ty == 'letter': add(FX, letter(d, v), t, G['letter'], pan)
+    elif ty == 'hatch': add(FX, hatchs(d, v), t, G['hatch'], pan)
+    elif ty == 'compass': add(FX, compass(d, v), t, G['compass'], pan)
+    elif ty == 'section': add(FX, pen(d, .8), t, .5)
+    elif ty == 'clack': add(FX, woodclick(v, rng.uniform(.8, 1.3)), t, .35, pan)
+    elif ty == 'whoosh': add(FX, lp(sfx.whoosh(.35, v), 2500), t, .3, pan)
+    elif ty == 'slide': add(FX, slide(d), t, .7, .4)
+    elif ty == 'click': add(FX, lp(woodclick(v, 1.5), 3000), t, .08, pan)
+    elif ty == 'tick': add(FX, lp(tick(v), 3500), t, .1, pan)
+    elif ty == 'flip': add(FX, lp(rustle(d, .5), 2200), t, .25, 0)
+    elif ty == 'rustle': add(FX, rustle(d, v), t, .6, pan)
+    elif ty == 'dot': add(FX, dot(v), t, .25, pan)
+    elif ty == 'puff': add(FX, paperpuff(v), t, .8)
+    elif ty == 'swell': add(FX, swell(d), t, .7)
+    elif ty == 'thunk': add(FX, thunk(), t, .75, -.4)
+    elif ty == 'drop': add(FX, land(v), t, .5, pan)
+    elif ty == 'stampair': add(FX, lp(sfx.whoosh(.25, .5), 2500), t, .5)
+    elif ty == 'stamp': add(FX, rubberstamp(), t, 1.0)
+    elif ty == 'cap': add(FX, cap(), t, .8)
+    elif ty == 'room': add(FX, np.repeat(room(d)[:, None], 1, 1)[:, 0], t, 1.0)
+# ——— narration: compressed first, then balanced by RMS (a line can carry its own gain_db in voice/lines.json) ———
+LG = {l['id']: l.get('gain_db', 0) for l in json.load(open(os.path.join(HERE, 'voice/lines.json'), encoding='utf-8'))}
+spans = []
+for e in ev['ev']:
+    if e['type'] != 'vo': continue
+    y, sr = sf.read(os.path.join(HERE, 'voice/out', e['id'] + '.wav'))
+    if y.ndim > 1: y = y.mean(1)
+    y = soxr.resample(y, sr, SR)
+    y = hp(y, 80); y = compress(norm(y, .9), thr=.18, ratio=4)
+    add(VO, y, e['t'], 10 ** (LG.get(e['id'], 0) / 20)); spans.append((e['t'], e['t'] + len(y) / SR))
+# ——— score, ducked under the voice ———
+mus, msr = sf.read(os.path.join(HERE, 'music/score.wav'))
+if msr != SR: mus = soxr.resample(mus, msr, SR)
+M = np.zeros((N, 2)); M[:min(N, len(mus))] = mus[:N]
+duck = np.ones(N)
+for a, b in spans:
+    i0, i1 = int((a - .15) * SR), int((b + .25) * SR); duck[max(0, i0):i1] = .3
+duck = uniform_filter1d(duck, int(.25 * SR))
+M *= duck[:, None]
+fxd = 1 - (1 - duck) * 1.07         # foley drops to about a quarter under the voice (pen noise masks Chinese initials)
+def rms(x, mask=None):
+    x = x if mask is None else x[mask]
+    return 20 * np.log10(np.sqrt(np.mean(x ** 2)) + 1e-9)
+speech = np.zeros(N, bool)
+for a, b in spans: speech[int(a * SR):int(b * SR)] = True
+# voice about 10 dB above the music while it speaks
+gv = 10 ** ((rms(M, speech) + 11 - rms(VO, speech)) / 20)
+mix = M + FX * .55 * fxd[:, None] + VO * gv
+# master: bring the mix to about −14 LUFS here and hold inter-sample peaks under −2 dBTP (4× oversampled look-ahead limiter),
+# so mux.sh's two-pass loudnorm only has to make a small linear correction and the film stays under its −1.2 dB true-peak ceiling
+import subprocess, tempfile
+from scipy.signal import resample_poly
+from scipy.ndimage import maximum_filter1d
+def lufs(x):
+    with tempfile.NamedTemporaryFile(suffix='.wav') as tf:
+        sf.write(tf.name, x.astype(np.float32), SR)
+        r = subprocess.run(['ffmpeg', '-hide_banner', '-nostats', '-i', tf.name, '-af', 'ebur128', '-f', 'null', '-'], capture_output=True, text=True).stderr
+    return float(r.split('Summary:')[1].split('I:')[1].split('LUFS')[0])
+def tp_limit(x, ceil_db=-2.0, look=.005, rel=.06):
+    ceil = 10 ** (ceil_db / 20)
+    env = np.max(np.abs(np.stack([resample_poly(x[:, c], 4, 1) for c in range(2)])), 0).reshape(-1, 4).max(1)[:len(x)]
+    n = int(look * SR); g = np.minimum(1, ceil / np.maximum(maximum_filter1d(env, 2 * n + 1), 1e-9))
+    a = np.exp(-1 / (rel * SR)); out = g.copy()                     # instant attack (look-ahead), smooth release
+    for i in range(1, len(out)): out[i] = min(g[i], a * out[i - 1] + (1 - a) * g[i])
+    return x * uniform_filter1d(out, n)[:, None]
+mix = mix / max(1e-9, np.abs(mix).max()) * .5
+for _ in range(3):
+    mix *= 10 ** ((-14.0 - lufs(mix)) / 20)
+    mix = tp_limit(mix)
+os.makedirs(os.path.join(HERE, 'out'), exist_ok=True)
+sf.write(os.path.join(HERE, 'out/mix.wav'), mix.astype(np.float32), SR)
+# checks: the two silences hold no music or voice; band balance of the low end
+B = st['beat']
+for k in ('sil1', 'sil2'):
+    a, b = st['sec'][k]; seg_ = slice(int((a * B + .6) * SR), int(b * B * SR))
+    print(f'{k}: music {rms(M[seg_]):.1f} dB  voice {rms(VO[seg_]):.1f} dB  foley {rms(FX[seg_] * .55):.1f} dB')
+from scipy.signal import welch
+f_, P = welch(mix.mean(1), SR, nperseg=8192)
+low = 10 * np.log10(P[(f_ >= 20) & (f_ < 120)].mean()); mid = 10 * np.log10(P[(f_ >= 120) & (f_ < 4000)].mean())
+print(f'mix {mix.shape[0] / SR:.1f}s  voice gain {gv:.2f}  music {rms(M, speech):.1f} / voice {rms(VO * gv, speech):.1f} dB under speech  · low band − mid band {low - mid:+.1f} dB')

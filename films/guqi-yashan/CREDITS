@@ -1,0 +1,25 @@
+骨气没有沉在崖山 · CREDITS
+
+Picture, animation, titles and score: original, made in code for this film. No footage, image or sound from the reference videos below is used.
+
+Content references (ideas and facts retold in the film's own words; see runs/yashan/brief.md and FACTS.md):
+- 袁腾飞, LIFEANO CLUB member Q&A no. 52, 2022-09-15, https://www.youtube.com/watch?v=wWGUnk7zUaI (10:26–12:19)
+- 张鸣, essay (2011), read with commentary by 杨锦麟, 老楊到處說, 2025-01-09, https://www.youtube.com/watch?v=mQGE9MMbV44
+- 姚大力, 《面朝故国的忠诚：蒙元灭亡后的"遗民"们》, read on 小美读历史, 2019-05-08, https://www.youtube.com/watch?v=E7p1CdIyOXI
+
+Font:
+- Ma Shan Zheng (马善政楷书), SIL Open Font License 1.1 (fonts/OFL-MaShanZheng.txt), via Google Fonts, subset to the characters used
+
+Voice:
+- Narration synthesised with Microsoft's neural voice zh-CN-YunyangNeural through the edge-tts client (https://github.com/rany2/edge-tts, an online service).
+  The voice itself is Microsoft's and is used under Microsoft's terms for that service; it is not covered by an open licence.
+  Before publishing commercially, re-voice with a voice you have the rights to (your own recording, or Kokoro: core/tts/tts.py).
+
+Music and sound:
+- Guqin: physical model (Lemo-Opuscar core/audio/pluck.py), no samples
+- Samples (CC0): VS Chamber Orchestra: Community Edition (Versilian Studios), Versilian Community Sample Library (Versilian Studios)
+  instruments used: flute (played as a xiao), timpani, bass drum, tam-tam, gran cassa, small gong, frame drum
+- Foley and ambience: synthesised in code (mix.py)
+
+Speech check: faster-whisper (MIT) with the Whisper "small" model (MIT).
+Toolkit: Lemo-Opuscar (MIT), Chinese Ink Wash style; engine files ink.js, comp.js, land.js adapted from its demo.

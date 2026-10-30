@@ -1,0 +1,15 @@
+# 虚拟环境和缓存
+.venv/
+.fontvenv/
+__pycache__/
+*.pyc
+*.log
+# 运行记录和渲染产物
+runs/
+films/*/out/
+# 大体积媒体只留在磁盘上
+*.mp4
+*.m4a
+*.wav
+*.mp3
+films/*/stills/
