@@ -1,0 +1,104 @@
+[
+ {
+  "id": "L1",
+  "t0": 0.625,
+  "t1": 3.071,
+  "text": "Does AI really need a GPU?"
+ },
+ {
+  "id": "L2",
+  "t0": 5,
+  "t1": 8.075,
+  "text": "GPUs were born to draw video games."
+ },
+ {
+  "id": "L3",
+  "t0": 8.125,
+  "t1": 12.615,
+  "text": "Thousands of little cores, like chefs, each on their own dish."
+ },
+ {
+  "id": "L4",
+  "t0": 12.813,
+  "t1": 17.762,
+  "text": "But AI orders one dish: multiply and add, trillions of times."
+ },
+ {
+  "id": "L5",
+  "t0": 17.813,
+  "t1": 25.059,
+  "text": "In 2013, Google did the math:\nthree minutes of daily voice search each would double its data centers."
+ },
+ {
+  "id": "L7",
+  "t0": 25.313,
+  "t1": 29.525,
+  "text": "In 15 months, they built a chip just to multiply and add."
+ },
+ {
+  "id": "L8",
+  "t0": 30.781,
+  "t1": 33.856,
+  "text": "Over 60,000 multipliers in a grid."
+ },
+ {
+  "id": "L9",
+  "t0": 33.906,
+  "t1": 37.55,
+  "text": "Data flows through like a heartbeat, beat by beat."
+ },
+ {
+  "id": "L10",
+  "t0": 41.25,
+  "t1": 44.95,
+  "text": "Partial sums never touch memory: fast and efficient."
+ },
+ {
+  "id": "L11",
+  "t0": 45,
+  "t1": 47.954,
+  "text": "The catch: it's only good at this one thing."
+ },
+ {
+  "id": "L12",
+  "t0": 48.125,
+  "t1": 51.827,
+  "text": "Anthropic says it will use up to a million TPUs."
+ },
+ {
+  "id": "L13",
+  "t0": 52.813,
+  "t1": 56.169,
+  "text": "Google trained Gemini 3 on TPUs."
+ },
+ {
+  "id": "L14",
+  "t0": 56.875,
+  "t1": 60.977,
+  "text": "Even Nvidia added an inference-only chip to its own platform."
+ },
+ {
+  "id": "L15",
+  "t0": 62.5,
+  "t1": 67.763,
+  "text": "Yet in 2025, Nvidia sold over 80% of AI chips."
+ },
+ {
+  "id": "L16",
+  "t0": 67.813,
+  "t1": 71.834,
+  "text": "Partly because most AI software is written for GPUs."
+ },
+ {
+  "id": "L18",
+  "t0": 76.25,
+  "t1": 78.075,
+  "text": "Not necessarily."
+ },
+ {
+  "id": "L19",
+  "t0": 78.125,
+  "t1": 82.394,
+  "text": "What it needs isn't a GPU. It's fast, cheap multiplication."
+ }
+]

@@ -1,0 +1,33 @@
+The Uncut Wafer · CREDITS
+(the English, vertical 1080×1920 cut of 不切的晶圆 ../buqie-jingyuan, AI-03 of the 另一颗芯 series)
+
+Picture, animation, titles and score: original, made in code for this film. No footage, image or sound from the videos below is used.
+No company logo or real product appearance is drawn; the wafers, chips and the saw are schematic drawings. The "recipe pages" beside
+each core (SRAM) carry over from the previous film.
+
+Content references (ideas and facts retold in the film's own words; see ../../runs/not-only-gpu-3/brief.md and FACTS.md):
+- 硅谷101《挑战GPU、绕过HBM，深挖史上最大芯片背后的Cerebras》, 2026-08-07, https://www.youtube.com/watch?v=l5K_icg5JQA
+- 最佳拍档 (Best Partners TV)《Cerebras CS-4：性能翻倍 | WSE-3晶圆级引擎 | AI推理芯片 …》, 2026-08-24, https://www.youtube.com/watch?v=C2JmBhtMrVY
+- 贝哥闲聊《英伟达真正的对手来了？Cerebras把整片晶圆做成了芯片！》, 2026-05-20, https://www.youtube.com/watch?v=XDszP3_7zho
+- 马儿聊世界 Pony Talk《Cerebras 到底有多疯狂？"煎饼芯片"挑战英伟达，推理时代的新王者还是泡沫？》, 2026-05-11, https://www.youtube.com/watch?v=7LEqaoH_WXE
+  (the "cut apart, then wired back together" framing of the opening comes from here)
+- Primary sources for every on-screen fact (Cerebras Hot Chips 2019/2024 slides, Cerebras blog and system page, WikiChip, AWS and
+  OpenAI announcements): FACTS.md
+
+Fonts (all SIL Open Font License 1.1, files and licences in fonts/):
+- Architects Daughter (Kimberly Geswein), via Google Fonts
+- B612 (Airbus / Intactile Design), via Google Fonts
+
+Voice:
+- Narration synthesised with Microsoft's neural voice en-US-AndrewNeural through the edge-tts client (https://github.com/rany2/edge-tts, an online service).
+  The voice itself is Microsoft's and is used under Microsoft's terms for that service; it is not covered by an open licence.
+  Before publishing commercially, re-voice with a voice you have the rights to (your own recording, or Kokoro: core/tts/tts.py).
+
+Music and sound:
+- Samples (CC0): VS Chamber Orchestra: Community Edition (Versilian Studios), Versilian Community Sample Library (Versilian Studios)
+  instruments used: marimba, harpsichord, harp, glockenspiel, xylophone, vibraphone (VCSL); flute, oboe, clarinet, bassoon, horn,
+  violins, violas, cellos, double bass (sustained, pizzicato, spiccato, tremolo), timpani (VSCO 2 CE)
+- Foley and room tone: synthesised in code (mix.py)
+
+Speech check: faster-whisper (MIT) with the Whisper "base.en" and "small.en" models (MIT).
+Toolkit: Lemo-Opuscar (MIT), Blueprint style; draw.js and paper.js and the foley recipes in mix.py adapted from its demo (via 另一颗芯).

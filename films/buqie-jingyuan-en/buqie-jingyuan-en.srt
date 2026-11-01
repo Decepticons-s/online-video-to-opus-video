@@ -1,0 +1,79 @@
+1
+00:00:00,300 --> 00:00:03,054
+Cut it apart, then wire it back up?
+
+2
+00:00:03,450 --> 00:00:06,618
+That's how last episode's LPU was built.
+
+3
+00:00:06,900 --> 00:00:09,537
+Why not make hundreds of chips into one?
+
+4
+00:00:10,200 --> 00:00:13,617
+Chips are printed on a wafer, field by field.
+
+5
+00:00:13,950 --> 00:00:17,769
+Each exposure prints one field, of capped size.
+
+6
+00:00:18,000 --> 00:00:20,800
+Every wafer has dozens of defects.
+
+7
+00:00:20,850 --> 00:00:22,900
+Bigger chips hit more of them.
+
+8
+00:00:23,550 --> 00:00:26,956
+So: cut small, throw out the bad ones.
+
+9
+00:00:28,500 --> 00:00:31,187
+Cerebras's answer: don't cut.
+
+10
+00:00:31,350 --> 00:00:34,900
+84 fields, wired across the scribe lines.
+
+11
+00:00:34,950 --> 00:00:37,268
+The whole wafer is one chip.
+
+12
+00:00:37,800 --> 00:00:44,234
+And the defects? Make each core tiny,
+just 1% of a GPU core.
+
+13
+00:00:44,400 --> 00:00:51,453
+70,000 of them are spares;
+bad ones are routed around; software still sees one wafer.
+
+14
+00:00:55,800 --> 00:01:02,635
+44 GB of SRAM sits right beside the cores,
+21 petabytes a second, all on-chip.
+
+15
+00:01:03,000 --> 00:01:09,100
+The catch: it still can't hold a big model.
+70 billion parameters need four wafers.
+
+16
+00:01:09,150 --> 00:01:12,939
+One machine: 23 kilowatts, water-cooled.
+
+17
+00:01:14,400 --> 00:01:18,245
+Other chips read the prompt; the wafer writes the answer.
+
+18
+00:01:18,300 --> 00:01:21,780
+OpenAI booked up to 750 megawatts.
+
+19
+00:01:21,900 --> 00:01:25,106
+Make the cores tiny, and the chip can be huge.

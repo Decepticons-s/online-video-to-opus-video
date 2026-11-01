@@ -52,6 +52,13 @@ LIB=$HOME/lemo-opuscar sh films/<slug>/build.sh
 
 Series rules: a new episode copies the previous film's folder, sets the title block 图号 to `AI-0N`, and keeps the Zhuque Fangsong lettering, edge-tts `zh-CN-YunyangNeural` at `--rate=-4%`, the "注" NOTE-box subtitles and the single red seal. It must change the opening, the signature shot, the ending and the score idea.
 
+### English vertical cuts (`films/<slug>-en/`)
+
+Each film has an English 1080×1920 version for Instagram Reels / TikTok. It keeps the Chinese cut's beat grid, score and foley; the narration is edge-tts `en-US-AndrewNeural` (+6% for the Blueprint films, −2% for the ink wash), written to fit each line's slot. Build with `LIB=… sh films/<slug>-en/build.sh`. It passes `--size 1080x1920` to events, video and still, so every render tool command you run by hand needs `--size 1080x1920` too.
+- Blueprint: a portrait sheet 3000 × 5600. Each figure keeps its own coordinates and is placed with `draw.js` `at(place(dx, dy))` (`film.js` `PL`); camera keys are `K('fig', x, y, z)` in the figure's coordinates. Lettering is Architects Daughter (its Latin subset has no ≥ ≈ →). NOTE boxes stay inside x 50–930, y 200–1560, clear of the app's buttons and caption. `tools/final_asr.py` uses small.en.
+- Ink wash: `shots.js` centres the camera on the portrait frame; landscape screen points go through `P()`. Inscriptions are Cormorant Garamond italic (`subs.js`); the 风骨 seal stays.
+- Each `-en/TREATMENT.md` records what changed from the Chinese cut and its own check log.
+
 ### Checks
 
 Run these from `$LIB`, with `PY=$LIB/.venv/bin/python` and `F=<abs path to film>`. Log the results in TREATMENT.md's self-check section.
@@ -71,4 +78,5 @@ grep -rniE "lemo ?lab|opus 5\.5" $F                              # must print no
 
 - Use `LEMO_ANGLE=swiftshader`, which build.sh sets on Linux. Without it the WebGL compositor loses its context. Expect 2–10 s per frame, and about 35–46 min for a 90 s film with 3 workers.
 - Memory is the hard limit. Don't run other heavy jobs during a render. To fix a few shots, re-render only those stretches, with A and B on 1/24 s boundaries: `node core/render/video.mjs $F --q 'from=A&to=B' --out $F/out/segK.mp4`. Then run `sh $F/tools/splice.sh A:B …`, which writes `out/video_spliced.mp4`, and mux it again. Never trim one input into several pieces in a single ffmpeg filter graph: it queues frames and gets OOM-killed.
+- Other sessions share this machine. When they load the CPU, one frame's screenshot can pass Playwright's 30 s timeout and stop a whole render (`render stopped: page.screenshot: Timeout`). `films/guqi-yashan-en/tools/render_chunks.sh` renders in 12 s chunks through `?from=&to=`, waits for the load to drop before each chunk, re-renders a chunk that stops, and joins them losslessly. It works for any film whose page supports `from`/`to`.
 - The library's setup asks for ffmpeg 7+. ffmpeg 6.x is installed here and works.

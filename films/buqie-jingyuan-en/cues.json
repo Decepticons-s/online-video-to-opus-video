@@ -1,0 +1,116 @@
+[
+ {
+  "id": "L1",
+  "t0": 0.3,
+  "t1": 3.054,
+  "text": "Cut it apart, then wire it back up?"
+ },
+ {
+  "id": "L2",
+  "t0": 3.45,
+  "t1": 6.618,
+  "text": "That's how last episode's LPU was built."
+ },
+ {
+  "id": "L3",
+  "t0": 6.9,
+  "t1": 9.537,
+  "text": "Why not make hundreds of chips into one?"
+ },
+ {
+  "id": "L4",
+  "t0": 10.2,
+  "t1": 13.617,
+  "text": "Chips are printed on a wafer, field by field."
+ },
+ {
+  "id": "L5",
+  "t0": 13.95,
+  "t1": 17.769,
+  "text": "Each exposure prints one field, of capped size."
+ },
+ {
+  "id": "L6",
+  "t0": 18,
+  "t1": 20.8,
+  "text": "Every wafer has dozens of defects."
+ },
+ {
+  "id": "L7",
+  "t0": 20.85,
+  "t1": 22.9,
+  "text": "Bigger chips hit more of them."
+ },
+ {
+  "id": "L8",
+  "t0": 23.55,
+  "t1": 26.956,
+  "text": "So: cut small, throw out the bad ones."
+ },
+ {
+  "id": "L9",
+  "t0": 28.5,
+  "t1": 31.187,
+  "text": "Cerebras's answer: don't cut."
+ },
+ {
+  "id": "L10",
+  "t0": 31.35,
+  "t1": 34.9,
+  "text": "84 fields, wired across the scribe lines."
+ },
+ {
+  "id": "L11",
+  "t0": 34.95,
+  "t1": 37.268,
+  "text": "The whole wafer is one chip."
+ },
+ {
+  "id": "L12",
+  "t0": 37.8,
+  "t1": 44.234,
+  "text": "And the defects? Make each core tiny,\njust 1% of a GPU core."
+ },
+ {
+  "id": "L14",
+  "t0": 44.4,
+  "t1": 51.453,
+  "text": "70,000 of them are spares;\nbad ones are routed around; software still sees one wafer."
+ },
+ {
+  "id": "L16",
+  "t0": 55.8,
+  "t1": 62.635,
+  "text": "44 GB of SRAM sits right beside the cores,\n21 petabytes a second, all on-chip."
+ },
+ {
+  "id": "L18",
+  "t0": 63,
+  "t1": 69.1,
+  "text": "The catch: it still can't hold a big model.\n70 billion parameters need four wafers."
+ },
+ {
+  "id": "L20",
+  "t0": 69.15,
+  "t1": 72.939,
+  "text": "One machine: 23 kilowatts, water-cooled."
+ },
+ {
+  "id": "L21",
+  "t0": 74.4,
+  "t1": 78.245,
+  "text": "Other chips read the prompt; the wafer writes the answer."
+ },
+ {
+  "id": "L22",
+  "t0": 78.3,
+  "t1": 81.78,
+  "text": "OpenAI booked up to 750 megawatts."
+ },
+ {
+  "id": "L23",
+  "t0": 81.9,
+  "t1": 85.106,
+  "text": "Make the cores tiny, and the chip can be huge."
+ }
+]

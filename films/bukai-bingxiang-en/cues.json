@@ -1,0 +1,104 @@
+[
+ {
+  "id": "L1",
+  "t0": 0.313,
+  "t1": 3.323,
+  "text": "Why does an AI answer you one word at a time?"
+ },
+ {
+  "id": "L2",
+  "t0": 4.688,
+  "t1": 8.544,
+  "text": "Last episode: it needs fast, cheap multiplication."
+ },
+ {
+  "id": "L3",
+  "t0": 8.594,
+  "t1": 13.609,
+  "text": "Reading the prompt: all at once.\nWriting the answer: one word at a time."
+ },
+ {
+  "id": "L5",
+  "t0": 14.688,
+  "t1": 18.564,
+  "text": "Every word means moving tens of gigabytes of weights."
+ },
+ {
+  "id": "L6",
+  "t0": 18.906,
+  "t1": 21.825,
+  "text": "The math is fast; moving is slow."
+ },
+ {
+  "id": "L7",
+  "t0": 21.875,
+  "t1": 28.428,
+  "text": "For 20 years, compute tripled every two years;\nmemory bandwidth, just 1.6 times."
+ },
+ {
+  "id": "L9",
+  "t0": 30.156,
+  "t1": 33.075,
+  "text": "The LPU's fix: keep the fridge shut."
+ },
+ {
+  "id": "L10",
+  "t0": 33.125,
+  "t1": 36.051,
+  "text": "The weights sit right in on-chip SRAM."
+ },
+ {
+  "id": "L11",
+  "t0": 36.406,
+  "t1": 44.794,
+  "text": "One LPU, on-chip: 150 terabytes a second.\nNvidia's newest GPU memory: 22 terabytes a second."
+ },
+ {
+  "id": "L13",
+  "t0": 44.844,
+  "t1": 47.644,
+  "text": "Second trick: plan the beat ahead."
+ },
+ {
+  "id": "L14",
+  "t0": 47.813,
+  "t1": 51.197,
+  "text": "The compiler schedules every step ahead of time."
+ },
+ {
+  "id": "L15",
+  "t0": 51.875,
+  "t1": 54.972,
+  "text": "No juggling on the fly, so no stutter."
+ },
+ {
+  "id": "L16",
+  "t0": 59.063,
+  "t1": 65.731,
+  "text": "The catch: the stove is tiny.\nOne chip: 500 MB. A big model needs hundreds."
+ },
+ {
+  "id": "L18",
+  "t0": 65.781,
+  "t1": 68.333,
+  "text": "And long chats won't fit in memory."
+ },
+ {
+  "id": "L19",
+  "t0": 70.313,
+  "t1": 73.388,
+  "text": "So Nvidia pairs the two kinds of chip."
+ },
+ {
+  "id": "L20",
+  "t0": 73.594,
+  "t1": 79.06,
+  "text": "Reading and memory go to the GPU;\nthe weight-heavy part goes to the LPU."
+ },
+ {
+  "id": "L22",
+  "t0": 80,
+  "t1": 82.679,
+  "text": "Often it's not the math. It's the moving."
+ }
+]

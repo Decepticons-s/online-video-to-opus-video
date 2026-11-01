@@ -1,0 +1,74 @@
+1
+00:00:00,833 --> 00:00:07,117
+This meter just did a multiplication.
+Ohm's law: voltage times conductance is current.
+
+2
+00:00:07,167 --> 00:00:09,679
+Can we compute where the weights are stored?
+
+3
+00:00:10,583 --> 00:00:15,700
+On a chip, multiplying is cheap.
+Fetching the weights is what costs.
+
+4
+00:00:15,750 --> 00:00:19,277
+One memory read costs about 200 multiplies.
+
+5
+00:00:19,833 --> 00:00:23,351
+Every word a model writes moves all its weights.
+
+6
+00:00:23,667 --> 00:00:26,908
+Our last three episodes made this road shorter.
+
+7
+00:00:29,000 --> 00:00:32,283
+In-memory computing says: don't move them at all.
+
+8
+00:00:32,333 --> 00:00:38,617
+Each cell stores one weight, as a conductance.
+Inputs go in as voltages along the rows.
+
+9
+00:00:38,667 --> 00:00:45,665
+Ohm's law: each cell multiplies into a current.
+On each column, the currents add up by themselves.
+
+10
+00:00:50,000 --> 00:00:53,950
+Switch on, and the whole table is done. No weight moved.
+
+11
+00:00:54,000 --> 00:00:59,117
+IBM's test chip ran speech recognition at an estimated 14-fold saving.
+
+12
+00:00:59,167 --> 00:01:04,783
+The catch: currents aren't digits.
+They're noisy, they drift: only roughly right.
+
+13
+00:01:04,833 --> 00:01:09,950
+Then back to digital,
+and in some designs, that eats half the power.
+
+14
+00:01:10,000 --> 00:01:14,273
+70 billion parameters: 2,000 chips, at least.
+
+15
+00:01:15,833 --> 00:01:19,038
+Earbuds launched this year already use one.
+
+16
+00:01:19,333 --> 00:01:26,117
+For big models, a digital kind shipped this year,
+but it only writes answers; the GPU reads the prompt.
+
+17
+00:01:26,167 --> 00:01:29,222
+Don't move the weights. Let the current do the math.

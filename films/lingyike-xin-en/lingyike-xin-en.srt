@@ -1,0 +1,68 @@
+1
+00:00:00,625 --> 00:00:03,071
+Does AI really need a GPU?
+
+2
+00:00:05,000 --> 00:00:08,075
+GPUs were born to draw video games.
+
+3
+00:00:08,125 --> 00:00:12,615
+Thousands of little cores, like chefs, each on their own dish.
+
+4
+00:00:12,813 --> 00:00:17,762
+But AI orders one dish: multiply and add, trillions of times.
+
+5
+00:00:17,813 --> 00:00:25,059
+In 2013, Google did the math:
+three minutes of daily voice search each would double its data centers.
+
+6
+00:00:25,313 --> 00:00:29,525
+In 15 months, they built a chip just to multiply and add.
+
+7
+00:00:30,781 --> 00:00:33,856
+Over 60,000 multipliers in a grid.
+
+8
+00:00:33,906 --> 00:00:37,550
+Data flows through like a heartbeat, beat by beat.
+
+9
+00:00:41,250 --> 00:00:44,950
+Partial sums never touch memory: fast and efficient.
+
+10
+00:00:45,000 --> 00:00:47,954
+The catch: it's only good at this one thing.
+
+11
+00:00:48,125 --> 00:00:51,827
+Anthropic says it will use up to a million TPUs.
+
+12
+00:00:52,813 --> 00:00:56,169
+Google trained Gemini 3 on TPUs.
+
+13
+00:00:56,875 --> 00:01:00,977
+Even Nvidia added an inference-only chip to its own platform.
+
+14
+00:01:02,500 --> 00:01:07,763
+Yet in 2025, Nvidia sold over 80% of AI chips.
+
+15
+00:01:07,813 --> 00:01:11,834
+Partly because most AI software is written for GPUs.
+
+16
+00:01:16,250 --> 00:01:18,075
+Not necessarily.
+
+17
+00:01:18,125 --> 00:01:22,394
+What it needs isn't a GPU. It's fast, cheap multiplication.

@@ -49,6 +49,16 @@ $P brief runs/yashan --question "…"                # 在普通终端里运行�
 | `films/buqie-jingyuan/` | 不切的晶圆（AI-03） | `runs/not-only-gpu-3/` | 蓝图 / 工程制图 |
 | `films/buban-canshu/` | 不搬的参数（AI-04） | `runs/not-only-gpu-4/` | 蓝图 / 工程制图 |
 
+英文竖屏版（1080×1920，给 Instagram Reels / TikTok）：每支中文片都有一个 `-en` 工程，故事、节拍、配乐和中文版一样，台词改写成英文（edge-tts `en-US-AndrewNeural`），版面重排成竖的图纸 / 竖构图，字幕放在手机安全区里：
+
+| 工程 | 片名 | 原片 |
+|---|---|---|
+| `films/guqi-yashan-en/` | The Backbone Did Not Sink at Yashan | 骨气没有沉在崖山 |
+| `films/lingyike-xin-en/` | The Other Chip（AI-01） | 另一颗芯 |
+| `films/bukai-bingxiang-en/` | The Fridge Stays Shut（AI-02） | 不开冰箱的厨房 |
+| `films/buqie-jingyuan-en/` | The Uncut Wafer（AI-03） | 不切的晶圆 |
+| `films/buban-canshu-en/` | Weights That Stay Put（AI-04） | 不搬的参数 |
+
 重建（以第一支为例）：
 
 ```sh

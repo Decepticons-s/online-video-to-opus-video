@@ -1,0 +1,20 @@
+[
+ {"id": "L1", "text": "Does AI really need a GPU?"},
+ {"id": "L2", "text": "GPUs were born to draw video games."},
+ {"id": "L3", "text": "Thousands of little cores, like chefs, each on their own dish."},
+ {"id": "L4", "text": "But AI orders one dish: multiply and add, trillions of times.", "rate": "+11%"},
+ {"id": "L5", "text": "In 2013, Google did the math:", "say": "In twenty thirteen, Google did the math:"},
+ {"id": "L6", "text": "three minutes of daily voice search each would double its data centers."},
+ {"id": "L7", "text": "In 15 months, they built a chip just to multiply and add.", "say": "In fifteen months, they built a chip just to multiply and add.", "asr": "In 15 months, they built a chip just to multiply an ad."},
+ {"id": "L8", "text": "Over 60,000 multipliers in a grid.", "say": "Over sixty thousand multipliers in a grid."},
+ {"id": "L9", "text": "Data flows through like a heartbeat, beat by beat."},
+ {"id": "L10", "text": "Partial sums never touch memory: fast and efficient."},
+ {"id": "L11", "text": "The catch: it's only good at this one thing."},
+ {"id": "L12", "text": "Anthropic says it will use up to a million TPUs.", "asr": "Infropic says it will use up to a million TPUs."},
+ {"id": "L13", "text": "Google trained Gemini 3 on TPUs.", "say": "Google trained Gemini three on TPUs.", "asr": "Google train Gemini 3 on TPUs."},
+ {"id": "L14", "text": "Even Nvidia added an inference-only chip to its own platform."},
+ {"id": "L15", "text": "Yet in 2025, Nvidia sold over 80% of AI chips.", "say": "Yet in twenty twenty-five, Nvidia sold over eighty percent of AI chips.", "rate": "+11%"},
+ {"id": "L16", "text": "Partly because most AI software is written for GPUs."},
+ {"id": "L18", "text": "Not necessarily."},
+ {"id": "L19", "text": "What it needs isn't a GPU. It's fast, cheap multiplication."}
+]

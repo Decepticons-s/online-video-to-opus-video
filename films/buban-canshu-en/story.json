@@ -1,0 +1,408 @@
+{
+ "bpm": 90,
+ "beat": 0.6666666666666666,
+ "dur": 98.6667,
+ "end": 139,
+ "sec": {
+  "hook": [
+   0,
+   10.5
+  ],
+  "question": [
+   10.5,
+   15.5
+  ],
+  "move": [
+   15.5,
+   39.5
+  ],
+  "sil1": [
+   39.5,
+   43
+  ],
+  "turn": [
+   43,
+   48
+  ],
+  "xbar": [
+   48,
+   67.5
+  ],
+  "alive": [
+   67.5,
+   75
+  ],
+  "done": [
+   75,
+   88
+  ],
+  "cost": [
+   88,
+   110.5
+  ],
+  "sil2": [
+   110.5,
+   113.5
+  ],
+  "today": [
+   113.5,
+   128.5
+  ],
+  "answer": [
+   128.5,
+   139
+  ],
+  "end": [
+   139,
+   148
+  ]
+ },
+ "hit": {
+  "close": 0.75,
+  "swing": 1,
+  "formula": 5.5,
+  "labels": 5,
+  "header": 10.75,
+  "fig2": 15.5,
+  "route": 16.5,
+  "trips": 17.5,
+  "mulBar": 23.25,
+  "dramBar": 24,
+  "perWord": 29.75,
+  "hops": [
+   34.75,
+   35.5,
+   36.25
+  ],
+  "ghostX": 40.25,
+  "turn": 43,
+  "cimLab": 43.6,
+  "rows": 48,
+  "cols": 48.5,
+  "cells": 49.25,
+  "dacs": 50.25,
+  "meters": 50.75,
+  "cond": 51.25,
+  "gLab": 51.25,
+  "volts": 53.25,
+  "pulse": 54,
+  "uLab": 50.5,
+  "drip": 58.5,
+  "iLab": 60.25,
+  "merge": 63.25,
+  "sumLab": 63.5,
+  "fire": 67.75,
+  "pour": 68.25,
+  "kick": 72,
+  "settle": 73.25,
+  "outs": 73.5,
+  "ibm": 80.75,
+  "ibmLab": 81.5,
+  "ibmSave": 82,
+  "jitter": 88.75,
+  "wet": 92,
+  "drift": 93.5,
+  "adcs": 97.5,
+  "split": 100.25,
+  "splitLab": 101.75,
+  "chips": 105.5,
+  "chipsLab": 105.5,
+  "bud": 110.75,
+  "budLab": 112.5,
+  "budChip": 114.5,
+  "card": 119.25,
+  "gpu": 122.75,
+  "flow": 125,
+  "answer": 129.25,
+  "open": 133,
+  "stamp": 136
+ },
+ "vo": [
+  {
+   "id": "L1",
+   "t": 0.8333,
+   "d": 1.759
+  },
+  {
+   "id": "L2",
+   "t": 3.6667,
+   "d": 2.815
+  },
+  {
+   "id": "L3",
+   "t": 7.1667,
+   "d": 1.662
+  },
+  {
+   "id": "L4",
+   "t": 10.5833,
+   "d": 1.894
+  },
+  {
+   "id": "L5",
+   "t": 13.3333,
+   "d": 1.634
+  },
+  {
+   "id": "L6",
+   "t": 15.75,
+   "d": 2.677
+  },
+  {
+   "id": "L7",
+   "t": 19.8333,
+   "d": 2.668
+  },
+  {
+   "id": "L8",
+   "t": 23.6667,
+   "d": 2.391
+  },
+  {
+   "id": "L9",
+   "t": 29,
+   "d": 2.515
+  },
+  {
+   "id": "L10",
+   "t": 32.3333,
+   "d": 2.628
+  },
+  {
+   "id": "L11",
+   "t": 35.5,
+   "d": 2.432
+  },
+  {
+   "id": "L12",
+   "t": 38.6667,
+   "d": 2.936
+  },
+  {
+   "id": "L13",
+   "t": 42,
+   "d": 2.815
+  },
+  {
+   "id": "L14",
+   "t": 50,
+   "d": 3.213
+  },
+  {
+   "id": "L15",
+   "t": 54,
+   "d": 4.405
+  },
+  {
+   "id": "L16",
+   "t": 59.1667,
+   "d": 1.858
+  },
+  {
+   "id": "L17",
+   "t": 61.3333,
+   "d": 2.649
+  },
+  {
+   "id": "L18",
+   "t": 64.8333,
+   "d": 0.987
+  },
+  {
+   "id": "L19",
+   "t": 66.8333,
+   "d": 2.465
+  },
+  {
+   "id": "L20",
+   "t": 70,
+   "d": 3.423
+  },
+  {
+   "id": "L21",
+   "t": 75.8333,
+   "d": 2.355
+  },
+  {
+   "id": "L22",
+   "t": 79.3333,
+   "d": 2.654
+  },
+  {
+   "id": "L23",
+   "t": 82.3333,
+   "d": 3.046
+  },
+  {
+   "id": "L24",
+   "t": 86.1667,
+   "d": 2.455
+  }
+ ],
+ "cues": [
+  {
+   "id": "L1",
+   "t0": 0.8333,
+   "t1": 7.1167,
+   "text": "This meter just did a multiplication.\nOhm's law: voltage times conductance is current.",
+   "box": [
+    60,
+    1250
+   ]
+  },
+  {
+   "id": "L3",
+   "t0": 7.1667,
+   "t1": 9.6787,
+   "text": "Can we compute where the weights are stored?",
+   "box": null
+  },
+  {
+   "id": "L4",
+   "t0": 10.5833,
+   "t1": 15.7,
+   "text": "On a chip, multiplying is cheap.\nFetching the weights is what costs.",
+   "box": [
+    60,
+    1180
+   ]
+  },
+  {
+   "id": "L6",
+   "t0": 15.75,
+   "t1": 19.277,
+   "text": "One memory read costs about 200 multiplies.",
+   "box": [
+    60,
+    1180
+   ]
+  },
+  {
+   "id": "L7",
+   "t0": 19.8333,
+   "t1": 23.351300000000002,
+   "text": "Every word a model writes moves all its weights.",
+   "box": [
+    60,
+    1180
+   ]
+  },
+  {
+   "id": "L8",
+   "t0": 23.6667,
+   "t1": 26.9077,
+   "text": "Our last three episodes made this road shorter.",
+   "box": [
+    60,
+    1180
+   ]
+  },
+  {
+   "id": "L9",
+   "t0": 29,
+   "t1": 32.283300000000004,
+   "text": "In-memory computing says: don't move them at all.",
+   "box": [
+    60,
+    1290
+   ]
+  },
+  {
+   "id": "L10",
+   "t0": 32.3333,
+   "t1": 38.6167,
+   "text": "Each cell stores one weight, as a conductance.\nInputs go in as voltages along the rows.",
+   "box": [
+    60,
+    1250
+   ]
+  },
+  {
+   "id": "L12",
+   "t0": 38.6667,
+   "t1": 45.665,
+   "text": "Ohm's law: each cell multiplies into a current.\nOn each column, the currents add up by themselves.",
+   "box": [
+    60,
+    210
+   ]
+  },
+  {
+   "id": "L14",
+   "t0": 50,
+   "t1": 53.95,
+   "text": "Switch on, and the whole table is done. No weight moved.",
+   "box": [
+    60,
+    200
+   ]
+  },
+  {
+   "id": "L15",
+   "t0": 54,
+   "t1": 59.1167,
+   "text": "IBM's test chip ran speech recognition at an estimated 14-fold saving.",
+   "box": [
+    60,
+    210
+   ]
+  },
+  {
+   "id": "L16",
+   "t0": 59.1667,
+   "t1": 64.7833,
+   "text": "The catch: currents aren't digits.\nThey're noisy, they drift: only roughly right.",
+   "box": [
+    60,
+    200
+   ]
+  },
+  {
+   "id": "L18",
+   "t0": 64.8333,
+   "t1": 69.95,
+   "text": "Then back to digital,\nand in some designs, that eats half the power.",
+   "box": [
+    60,
+    210
+   ]
+  },
+  {
+   "id": "L20",
+   "t0": 70,
+   "t1": 74.273,
+   "text": "70 billion parameters: 2,000 chips, at least.",
+   "box": [
+    60,
+    1390
+   ]
+  },
+  {
+   "id": "L21",
+   "t0": 75.8333,
+   "t1": 79.03829999999999,
+   "text": "Earbuds launched this year already use one.",
+   "box": [
+    60,
+    1130
+   ]
+  },
+  {
+   "id": "L22",
+   "t0": 79.3333,
+   "t1": 86.11670000000001,
+   "text": "For big models, a digital kind shipped this year,\nbut it only writes answers; the GPU reads the prompt.",
+   "box": [
+    60,
+    1120
+   ]
+  },
+  {
+   "id": "L24",
+   "t0": 86.1667,
+   "t1": 89.2217,
+   "text": "Don't move the weights. Let the current do the math.",
+   "box": null
+  }
+ ]
+}

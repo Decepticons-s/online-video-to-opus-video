@@ -1,0 +1,402 @@
+{
+ "bpm": 96,
+ "beat": 0.625,
+ "dur": 89,
+ "sec": {
+  "question": [
+   0,
+   7.5
+  ],
+  "kitchen": [
+   7.5,
+   20
+  ],
+  "dish": [
+   20,
+   28
+  ],
+  "ledger": [
+   28,
+   40
+  ],
+  "months": [
+   40,
+   46
+  ],
+  "sil1": [
+   46,
+   49
+  ],
+  "array": [
+   49,
+   59
+  ],
+  "alive": [
+   59,
+   66
+  ],
+  "nomem": [
+   66,
+   71
+  ],
+  "onething": [
+   71,
+   76
+  ],
+  "today": [
+   76,
+   99
+  ],
+  "other": [
+   99,
+   115
+  ],
+  "sil2": [
+   115,
+   118
+  ],
+  "answer": [
+   118,
+   132
+  ],
+  "end": [
+   132,
+   142.4
+  ]
+ },
+ "hit": {
+  "centreLine": 0,
+  "balloon": 4.5,
+  "cutA": 7.5,
+  "cutChefs": 13,
+  "menuIn": 20,
+  "flip": 22,
+  "counterDone": 25,
+  "panLedger": 27.5,
+  "plan1": 28,
+  "mic": 32,
+  "plan2Ghost": 35,
+  "plan2Solid": 37,
+  "twice": 38,
+  "tiltTPU": 39.5,
+  "tpuDraw": 40,
+  "monthsCount": 41,
+  "monthsDone": 44.5,
+  "musicCut": 46,
+  "rule": 47.5,
+  "hb1": 49,
+  "hb2": 51,
+  "hb3": 53,
+  "hb4": 55,
+  "hb5": 57,
+  "lift": 59,
+  "hb7": 61,
+  "hb8": 63,
+  "hb9": 65,
+  "hb10": 67,
+  "hb11": 69,
+  "settle": 69,
+  "hbSlow1": 71.5,
+  "bounce": 73,
+  "hbLast": 74.5,
+  "panRev": 76,
+  "revA": 77,
+  "revB": 84.5,
+  "revC": 91,
+  "pullTwo": 99,
+  "chain": 100,
+  "share86": 102,
+  "share14": 103,
+  "srcNote": 103.5,
+  "pushFoot": 107,
+  "sheets": [
+   108.5,
+   109.5,
+   110.5,
+   111.5,
+   112.5
+  ],
+  "softLabel": 113,
+  "glideBack": 115,
+  "motif2": 118,
+  "stamp": 122,
+  "pullAll": 125,
+  "endCut": 132
+ },
+ "hb": [
+  49,
+  51,
+  53,
+  55,
+  57,
+  59,
+  61,
+  63,
+  65,
+  67,
+  69,
+  71.5,
+  74.5
+ ],
+ "vo": [
+  {
+   "id": "L1",
+   "t": 0.625,
+   "d": 1.596
+  },
+  {
+   "id": "L2",
+   "t": 5,
+   "d": 2.289
+  },
+  {
+   "id": "L3",
+   "t": 8.125,
+   "d": 3.64
+  },
+  {
+   "id": "L4",
+   "t": 12.8125,
+   "d": 4.229
+  },
+  {
+   "id": "L5",
+   "t": 17.8125,
+   "d": 2.117
+  },
+  {
+   "id": "L6",
+   "t": 20.625,
+   "d": 3.584
+  },
+  {
+   "id": "L7",
+   "t": 25.3125,
+   "d": 3.362
+  },
+  {
+   "id": "L8",
+   "t": 30.7813,
+   "d": 2.391
+  },
+  {
+   "id": "L9",
+   "t": 33.9063,
+   "d": 2.794
+  },
+  {
+   "id": "L10",
+   "t": 41.25,
+   "d": 3.09
+  },
+  {
+   "id": "L11",
+   "t": 45,
+   "d": 2.104
+  },
+  {
+   "id": "L12",
+   "t": 48.125,
+   "d": 2.852
+  },
+  {
+   "id": "L13",
+   "t": 52.8125,
+   "d": 2.506
+  },
+  {
+   "id": "L14",
+   "t": 56.875,
+   "d": 3.252
+  },
+  {
+   "id": "L15",
+   "t": 62.5,
+   "d": 4.476
+  },
+  {
+   "id": "L16",
+   "t": 67.8125,
+   "d": 3.172
+  },
+  {
+   "id": "L18",
+   "t": 76.25,
+   "d": 0.948
+  },
+  {
+   "id": "L19",
+   "t": 78.125,
+   "d": 3.669
+  }
+ ],
+ "cues": [
+  {
+   "id": "L1",
+   "t0": 0.625,
+   "t1": 3.071,
+   "text": "Does AI really need a GPU?",
+   "box": null
+  },
+  {
+   "id": "L2",
+   "t0": 5,
+   "t1": 8.075,
+   "text": "GPUs were born to draw video games.",
+   "box": [
+    60,
+    1300
+   ]
+  },
+  {
+   "id": "L3",
+   "t0": 8.125,
+   "t1": 12.615,
+   "text": "Thousands of little cores, like chefs, each on their own dish.",
+   "box": [
+    60,
+    1300
+   ]
+  },
+  {
+   "id": "L4",
+   "t0": 12.8125,
+   "t1": 17.7625,
+   "text": "But AI orders one dish: multiply and add, trillions of times.",
+   "box": [
+    60,
+    200
+   ]
+  },
+  {
+   "id": "L5",
+   "t0": 17.8125,
+   "t1": 25.059,
+   "text": "In 2013, Google did the math:\nthree minutes of daily voice search each would double its data centers.",
+   "box": [
+    60,
+    1300
+   ]
+  },
+  {
+   "id": "L7",
+   "t0": 25.3125,
+   "t1": 29.524500000000003,
+   "text": "In 15 months, they built a chip just to multiply and add.",
+   "box": [
+    60,
+    1300
+   ]
+  },
+  {
+   "id": "L8",
+   "t0": 30.7813,
+   "t1": 33.856300000000005,
+   "text": "Over 60,000 multipliers in a grid.",
+   "box": [
+    60,
+    1300
+   ]
+  },
+  {
+   "id": "L9",
+   "t0": 33.9063,
+   "t1": 37.5503,
+   "text": "Data flows through like a heartbeat, beat by beat.",
+   "box": [
+    60,
+    1300
+   ]
+  },
+  {
+   "id": "L10",
+   "t0": 41.25,
+   "t1": 44.95,
+   "text": "Partial sums never touch memory: fast and efficient.",
+   "box": [
+    60,
+    1300
+   ]
+  },
+  {
+   "id": "L11",
+   "t0": 45,
+   "t1": 47.954,
+   "text": "The catch: it's only good at this one thing.",
+   "box": [
+    60,
+    1300
+   ]
+  },
+  {
+   "id": "L12",
+   "t0": 48.125,
+   "t1": 51.827,
+   "text": "Anthropic says it will use up to a million TPUs.",
+   "box": [
+    60,
+    1300
+   ]
+  },
+  {
+   "id": "L13",
+   "t0": 52.8125,
+   "t1": 56.1685,
+   "text": "Google trained Gemini 3 on TPUs.",
+   "box": [
+    60,
+    1300
+   ]
+  },
+  {
+   "id": "L14",
+   "t0": 56.875,
+   "t1": 60.977000000000004,
+   "text": "Even Nvidia added an inference-only chip to its own platform.",
+   "box": [
+    60,
+    1300
+   ]
+  },
+  {
+   "id": "L15",
+   "t0": 62.5,
+   "t1": 67.7625,
+   "text": "Yet in 2025, Nvidia sold over 80% of AI chips.",
+   "box": [
+    60,
+    200
+   ]
+  },
+  {
+   "id": "L16",
+   "t0": 67.8125,
+   "t1": 71.83449999999999,
+   "text": "Partly because most AI software is written for GPUs.",
+   "box": [
+    60,
+    1300
+   ]
+  },
+  {
+   "id": "L18",
+   "t0": 76.25,
+   "t1": 78.075,
+   "text": "Not necessarily.",
+   "box": [
+    60,
+    1300
+   ]
+  },
+  {
+   "id": "L19",
+   "t0": 78.125,
+   "t1": 82.39399999999999,
+   "text": "What it needs isn't a GPU. It's fast, cheap multiplication.",
+   "box": [
+    60,
+    1300
+   ]
+  }
+ ]
+}

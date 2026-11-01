@@ -1,0 +1,104 @@
+[
+ {
+  "id": "L1",
+  "t0": 0.833,
+  "t1": 7.117,
+  "text": "This meter just did a multiplication.\nOhm's law: voltage times conductance is current."
+ },
+ {
+  "id": "L3",
+  "t0": 7.167,
+  "t1": 9.679,
+  "text": "Can we compute where the weights are stored?"
+ },
+ {
+  "id": "L4",
+  "t0": 10.583,
+  "t1": 15.7,
+  "text": "On a chip, multiplying is cheap.\nFetching the weights is what costs."
+ },
+ {
+  "id": "L6",
+  "t0": 15.75,
+  "t1": 19.277,
+  "text": "One memory read costs about 200 multiplies."
+ },
+ {
+  "id": "L7",
+  "t0": 19.833,
+  "t1": 23.351,
+  "text": "Every word a model writes moves all its weights."
+ },
+ {
+  "id": "L8",
+  "t0": 23.667,
+  "t1": 26.908,
+  "text": "Our last three episodes made this road shorter."
+ },
+ {
+  "id": "L9",
+  "t0": 29,
+  "t1": 32.283,
+  "text": "In-memory computing says: don't move them at all."
+ },
+ {
+  "id": "L10",
+  "t0": 32.333,
+  "t1": 38.617,
+  "text": "Each cell stores one weight, as a conductance.\nInputs go in as voltages along the rows."
+ },
+ {
+  "id": "L12",
+  "t0": 38.667,
+  "t1": 45.665,
+  "text": "Ohm's law: each cell multiplies into a current.\nOn each column, the currents add up by themselves."
+ },
+ {
+  "id": "L14",
+  "t0": 50,
+  "t1": 53.95,
+  "text": "Switch on, and the whole table is done. No weight moved."
+ },
+ {
+  "id": "L15",
+  "t0": 54,
+  "t1": 59.117,
+  "text": "IBM's test chip ran speech recognition at an estimated 14-fold saving."
+ },
+ {
+  "id": "L16",
+  "t0": 59.167,
+  "t1": 64.783,
+  "text": "The catch: currents aren't digits.\nThey're noisy, they drift: only roughly right."
+ },
+ {
+  "id": "L18",
+  "t0": 64.833,
+  "t1": 69.95,
+  "text": "Then back to digital,\nand in some designs, that eats half the power."
+ },
+ {
+  "id": "L20",
+  "t0": 70,
+  "t1": 74.273,
+  "text": "70 billion parameters: 2,000 chips, at least."
+ },
+ {
+  "id": "L21",
+  "t0": 75.833,
+  "t1": 79.038,
+  "text": "Earbuds launched this year already use one."
+ },
+ {
+  "id": "L22",
+  "t0": 79.333,
+  "t1": 86.117,
+  "text": "For big models, a digital kind shipped this year,\nbut it only writes answers; the GPU reads the prompt."
+ },
+ {
+  "id": "L24",
+  "t0": 86.167,
+  "t1": 89.222,
+  "text": "Don't move the weights. Let the current do the math."
+ }
+]

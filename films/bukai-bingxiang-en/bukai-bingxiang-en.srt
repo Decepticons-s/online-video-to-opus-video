@@ -1,0 +1,72 @@
+1
+00:00:00,313 --> 00:00:03,323
+Why does an AI answer you one word at a time?
+
+2
+00:00:04,688 --> 00:00:08,544
+Last episode: it needs fast, cheap multiplication.
+
+3
+00:00:08,594 --> 00:00:13,609
+Reading the prompt: all at once.
+Writing the answer: one word at a time.
+
+4
+00:00:14,688 --> 00:00:18,564
+Every word means moving tens of gigabytes of weights.
+
+5
+00:00:18,906 --> 00:00:21,825
+The math is fast; moving is slow.
+
+6
+00:00:21,875 --> 00:00:28,428
+For 20 years, compute tripled every two years;
+memory bandwidth, just 1.6 times.
+
+7
+00:00:30,156 --> 00:00:33,075
+The LPU's fix: keep the fridge shut.
+
+8
+00:00:33,125 --> 00:00:36,051
+The weights sit right in on-chip SRAM.
+
+9
+00:00:36,406 --> 00:00:44,794
+One LPU, on-chip: 150 terabytes a second.
+Nvidia's newest GPU memory: 22 terabytes a second.
+
+10
+00:00:44,844 --> 00:00:47,644
+Second trick: plan the beat ahead.
+
+11
+00:00:47,813 --> 00:00:51,197
+The compiler schedules every step ahead of time.
+
+12
+00:00:51,875 --> 00:00:54,972
+No juggling on the fly, so no stutter.
+
+13
+00:00:59,063 --> 00:01:05,731
+The catch: the stove is tiny.
+One chip: 500 MB. A big model needs hundreds.
+
+14
+00:01:05,781 --> 00:01:08,333
+And long chats won't fit in memory.
+
+15
+00:01:10,313 --> 00:01:13,388
+So Nvidia pairs the two kinds of chip.
+
+16
+00:01:13,594 --> 00:01:19,060
+Reading and memory go to the GPU;
+the weight-heavy part goes to the LPU.
+
+17
+00:01:20,000 --> 00:01:22,679
+Often it's not the math. It's the moving.
