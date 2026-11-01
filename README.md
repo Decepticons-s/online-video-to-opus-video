@@ -47,6 +47,7 @@ $P brief runs/yashan --question "…"                # 在普通终端里运行�
 | `films/lingyike-xin/` | 另一颗芯（AI-01） | `runs/not-only-gpu/` | 蓝图 / 工程制图 |
 | `films/bukai-bingxiang/` | 不开冰箱的厨房（AI-02） | `runs/not-only-gpu-2/` | 蓝图 / 工程制图 |
 | `films/buqie-jingyuan/` | 不切的晶圆（AI-03） | `runs/not-only-gpu-3/` | 蓝图 / 工程制图 |
+| `films/buban-canshu/` | 不搬的参数（AI-04） | `runs/not-only-gpu-4/` | 蓝图 / 工程制图 |
 
 重建（以第一支为例）：
 
