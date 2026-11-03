@@ -1,0 +1,59 @@
+1
+00:00:00,938 --> 00:00:07,606
+Light through gray glass: half as bright.
+Brightness times transparency: that's one multiplication.
+
+2
+00:00:07,656 --> 00:00:09,706
+Can light do the math?
+
+3
+00:00:11,875 --> 00:00:19,012
+Inputs as brightness, weights as transparency.
+A lens gathers the beams to one point, and they add up.
+
+4
+00:00:19,063 --> 00:00:22,909
+One pass of light: multiply and add, done.
+
+5
+00:00:23,125 --> 00:00:29,315
+Different colors can share one path
+without mixing: several problems at once.
+
+6
+00:00:40,625 --> 00:00:45,332
+Last year, a light processor ran real image and language models.
+
+7
+00:00:50,313 --> 00:00:56,200
+But the company's founder said:
+a chip infinitely fast, using no energy,
+
+8
+00:00:56,250 --> 00:01:00,903
+would not make AI twice as fast.
+The machine mostly waits for data.
+
+9
+00:01:01,563 --> 00:01:09,560
+And before light computes, numbers become light,
+then electricity again. Each conversion costs energy and precision.
+
+10
+00:01:10,781 --> 00:01:14,716
+So today, light does another job first: moving data.
+
+11
+00:01:14,844 --> 00:01:21,356
+Fiber already moves it between racks.
+But from chip to optics, it still runs on long copper.
+
+12
+00:01:21,406 --> 00:01:30,561
+This year, the optics moved right beside the switch chip.
+Copper shrinks to millimeters. Nvidia says: five times the efficiency.
+
+13
+00:01:33,750 --> 00:01:37,578
+Yes, light can do the math. Today, it carries first.

@@ -1,0 +1,91 @@
+[
+ {
+  "id": "L1",
+  "text": "Light through gray glass: half as bright."
+ },
+ {
+  "id": "L2",
+  "text": "Brightness times transparency: that's one multiplication.",
+  "rate": "+10%"
+ },
+ {
+  "id": "L3",
+  "text": "Can light do the math?"
+ },
+ {
+  "id": "L4",
+  "text": "Inputs as brightness, weights as transparency.",
+  "rate": "+10%"
+ },
+ {
+  "id": "L5",
+  "text": "A lens gathers the beams to one point, and they add up."
+ },
+ {
+  "id": "L6",
+  "text": "One pass of light: multiply and add, done."
+ },
+ {
+  "id": "L7",
+  "text": "Different colors can share one path"
+ },
+ {
+  "id": "L8",
+  "text": "without mixing: several problems at once."
+ },
+ {
+  "id": "L9",
+  "text": "Last year, a light processor ran real image and language models."
+ },
+ {
+  "id": "L10",
+  "text": "But the company's founder said:"
+ },
+ {
+  "id": "L11",
+  "text": "a chip infinitely fast, using no energy,",
+  "rate": "+9%"
+ },
+ {
+  "id": "L12",
+  "text": "would not make AI twice as fast.",
+  "rate": "+8%"
+ },
+ {
+  "id": "L13",
+  "text": "The machine mostly waits for data."
+ },
+ {
+  "id": "L14",
+  "text": "And before light computes, numbers become light,"
+ },
+ {
+  "id": "L15",
+  "text": "then electricity again. Each conversion costs energy and precision."
+ },
+ {
+  "id": "L16",
+  "text": "So today, light does another job first: moving data."
+ },
+ {
+  "id": "L17",
+  "text": "Fiber already moves it between racks."
+ },
+ {
+  "id": "L18",
+  "text": "But from chip to optics, it still runs on long copper."
+ },
+ {
+  "id": "L19",
+  "text": "This year, the optics moved right beside the switch chip."
+ },
+ {
+  "id": "L20",
+  "text": "Copper shrinks to millimeters. Nvidia says: five times the efficiency.",
+  "asr": "Copper shrinks to millimeters. Invidia says five times the efficiency."
+ },
+ {
+  "id": "L21",
+  "text": "Yes, light can do the math. Today, it carries first."
+ }
+]

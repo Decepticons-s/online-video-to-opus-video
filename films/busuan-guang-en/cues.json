@@ -1,0 +1,80 @@
+[
+ {
+  "id": "L1",
+  "t0": 0.938,
+  "t1": 7.606,
+  "text": "Light through gray glass: half as bright.\nBrightness times transparency: that's one multiplication."
+ },
+ {
+  "id": "L3",
+  "t0": 7.656,
+  "t1": 9.706,
+  "text": "Can light do the math?"
+ },
+ {
+  "id": "L4",
+  "t0": 11.875,
+  "t1": 19.012,
+  "text": "Inputs as brightness, weights as transparency.\nA lens gathers the beams to one point, and they add up."
+ },
+ {
+  "id": "L6",
+  "t0": 19.063,
+  "t1": 22.909,
+  "text": "One pass of light: multiply and add, done."
+ },
+ {
+  "id": "L7",
+  "t0": 23.125,
+  "t1": 29.315,
+  "text": "Different colors can share one path\nwithout mixing: several problems at once."
+ },
+ {
+  "id": "L9",
+  "t0": 40.625,
+  "t1": 45.332,
+  "text": "Last year, a light processor ran real image and language models."
+ },
+ {
+  "id": "L10",
+  "t0": 50.313,
+  "t1": 56.2,
+  "text": "But the company's founder said:\na chip infinitely fast, using no energy,"
+ },
+ {
+  "id": "L12",
+  "t0": 56.25,
+  "t1": 60.903,
+  "text": "would not make AI twice as fast.\nThe machine mostly waits for data."
+ },
+ {
+  "id": "L14",
+  "t0": 61.563,
+  "t1": 69.56,
+  "text": "And before light computes, numbers become light,\nthen electricity again. Each conversion costs energy and precision."
+ },
+ {
+  "id": "L16",
+  "t0": 70.781,
+  "t1": 74.716,
+  "text": "So today, light does another job first: moving data."
+ },
+ {
+  "id": "L17",
+  "t0": 74.844,
+  "t1": 81.356,
+  "text": "Fiber already moves it between racks.\nBut from chip to optics, it still runs on long copper."
+ },
+ {
+  "id": "L19",
+  "t0": 81.406,
+  "t1": 90.561,
+  "text": "This year, the optics moved right beside the switch chip.\nCopper shrinks to millimeters. Nvidia says: five times the efficiency."
+ },
+ {
+  "id": "L21",
+  "t0": 93.75,
+  "t1": 97.578,
+  "text": "Yes, light can do the math. Today, it carries first."
+ }
+]
