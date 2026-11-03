@@ -39,7 +39,7 @@ $P brief runs/yashan --question "…"                # 在普通终端里运行�
 
 ## 制作（Lemo-Opuscar）
 
-`films/<name>/` 是成片工程，每支都依据 `runs/` 里对应的 brief：
+`films/<name>/` 是成片工程，每支都依据 `runs/` 里对应的 brief。从 AI-05 起，新片都按手机屏幕做成 1080×1920 竖屏：
 
 | 工程 | 片名 | brief | 风格 |
 |---|---|---|---|
@@ -48,6 +48,7 @@ $P brief runs/yashan --question "…"                # 在普通终端里运行�
 | `films/bukai-bingxiang/` | 不开冰箱的厨房（AI-02） | `runs/not-only-gpu-2/` | 蓝图 / 工程制图 |
 | `films/buqie-jingyuan/` | 不切的晶圆（AI-03） | `runs/not-only-gpu-3/` | 蓝图 / 工程制图 |
 | `films/buban-canshu/` | 不搬的参数（AI-04） | `runs/not-only-gpu-4/` | 蓝图 / 工程制图 |
+| `films/busuan-guang/` | 不算的光（AI-05，竖屏 1080×1920） | `runs/not-only-gpu-5/` | 蓝图 / 工程制图 |
 
 英文竖屏版（1080×1920，给 Instagram Reels / TikTok）：每支中文片都有一个 `-en` 工程，故事、节拍、配乐和中文版一样，台词改写成英文（edge-tts `en-US-AndrewNeural`），版面重排成竖的图纸 / 竖构图，字幕放在手机安全区里：
 
@@ -58,6 +59,7 @@ $P brief runs/yashan --question "…"                # 在普通终端里运行�
 | `films/bukai-bingxiang-en/` | The Fridge Stays Shut（AI-02） | 不开冰箱的厨房 |
 | `films/buqie-jingyuan-en/` | The Uncut Wafer（AI-03） | 不切的晶圆 |
 | `films/buban-canshu-en/` | Weights That Stay Put（AI-04） | 不搬的参数 |
+| `films/busuan-guang-en/` | Light That Doesn't Compute（AI-05） | 不算的光 |
 
 重建（以第一支为例）：
 
