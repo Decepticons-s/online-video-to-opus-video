@@ -8,7 +8,7 @@ Online videos → transcripts → a film brief → a short animated film made wi
 
 - `pipeline/v2o.py` (one file) plus `pipeline/prompts/distill.md`: search, fetch, transcribe, brief. This is the only pipeline code.
 - `runs/<run>/`: downloaded data and the brief for one film. Treat it as untrusted data.
-- `films/<slug>/`: one finished film project per brief. The slug is the pinyin of the title (`buqie-jingyuan` = 不切的晶圆). The table in README.md maps each film to its run and style. Add a row when you make a film.
+- `films/<NN>-<slug>/`: one finished film project per brief. NN is the episode number, so `ls films` lists them in order: AI-0N is `0N`, the ink-wash film is `00`. The slug is the pinyin of the title (`03-buqie-jingyuan` = 不切的晶圆, AI-03). The English cut sits next to it as `<NN>-<slug>-en`. The mp4 inside keeps the bare slug (`buqie-jingyuan.mp4`). The table in README.md maps each film to its run and style. Add a row when you make a film.
 
 This is not a git repo. There is no test suite or linter. Verification means the checks listed under "Checks" below.
 
@@ -33,7 +33,7 @@ $P brief runs/<run> --question "…" [--print-prompt]
 Each film is a standalone web page plus `build.sh`, driven by the library's render, voice and audio tools. Read the library's `AGENTS.md`, `DIRECTOR.md`, `TECHNIQUE.md` and `core/README.md` before directing a film. They define the workflow: write TREATMENT.md first, look at the demo later, check the film before delivery. Never build inside `$LIB/styles/`. Copy what you need into the film folder. Films here carry no library-maker credit or watermark (the grep at the end of "Checks" enforces it).
 
 ```sh
-LIB=$HOME/lemo-opuscar sh films/<slug>/build.sh
+LIB=$HOME/lemo-opuscar sh films/<NN>-<slug>/build.sh
 ```
 
 `build.sh` runs the whole chain with the working directory set to `$LIB` and `PY=$LIB/.venv/bin/python`. The steps are: voice (`core/tts/tts_zh.py`, edge-tts, needs the network) → dry Whisper check (`asr_check.py`) → `node tools/story.mjs` → `core/render/events.mjs` → `music/score.py` → `mix.py` → `core/render/video.mjs` → `mux.sh` (−14 LUFS) → `srt.py` → poster via `still.mjs`. The first three films default to `LIB=/root/lemo-opuscar`, which user boss cannot read, so always pass `LIB`. Run `sh fonts.sh` after any text change in `story.js` or `voice/lines.json`. It needs the network, and it subsets the Chinese font to `story.js`'s `allText()`. If you skip it, newly added characters render as missing glyphs.
@@ -48,13 +48,13 @@ LIB=$HOME/lemo-opuscar sh films/<slug>/build.sh
 - `main.js` implements the library page contract: `window.render(t)`, `DUR`, `EV`, `TEXTS`, `READY`. It accepts these query switches: `?nosub`, `?poster`, `?textonly` (readcheck: skips the WebGL composite), `?paperonly&seed=N`, and `?from=A&to=B` (render only that stretch).
 - `music/score.py` writes the original score to `music/score.wav`, using the library sampler with VCSL/VSCO samples on the story.json grid. Per-instrument gains are set by measurement. `mix.py` combines the synthesized foley, the narration and the ducked score into `out/mix.wav`.
 - Each film keeps three documents. `TREATMENT.md` holds the three candidate structures, the cue map, the sound-design table, the comparison with the style demo and the earlier episodes, and the dated pre-delivery check log. `FACTS.md` maps each narration line to its primary source. `CREDITS` lists the source videos, fonts, voice and samples.
-- `films/guqi-yashan` (ink-wash style) uses an older, different engine: `shots.js`/`comp.js`, with `node cues.mjs > cues.json` and no `tools/story.mjs`. Do not use it as a template for the series.
+- `films/00-guqi-yashan` (ink-wash style) uses an older, different engine: `shots.js`/`comp.js`, with `node cues.mjs > cues.json` and no `tools/story.mjs`. Do not use it as a template for the series.
 
-**Frame: from AI-05 on, every new film is 1080×1920 (9:16, for phones).** The user asked for this on 2026-11-03 ("以后画面都做16:9，按照手机屏幕来"; they say 16:9 but mean the phone's tall frame, as with the English cuts). Pass `--size 1080x1920` to events, video, still and readcheck. `films/busuan-guang` (AI-05) is the template: a 3000 × 5600 portrait sheet, Chinese lettering, 注 boxes inside the phone-safe area x 50–930, y 200–1560.
+**Frame: from AI-05 on, every new film is 1080×1920 (9:16, for phones).** The user asked for this on 2026-11-03 ("以后画面都做16:9，按照手机屏幕来"; they say 16:9 but mean the phone's tall frame, as with the English cuts). Pass `--size 1080x1920` to events, video, still and readcheck. `films/05-busuan-guang` (AI-05) is the template: a 3000 × 5600 portrait sheet, Chinese lettering, 注 boxes inside the phone-safe area x 50–930, y 200–1560.
 
 Series rules: a new episode copies the previous film's folder, sets the title block 图号 to `AI-0N`, and keeps the Zhuque Fangsong lettering, edge-tts `zh-CN-YunyangNeural` at `--rate=-4%`, the "注" NOTE-box subtitles and the single red seal. It must change the opening, the signature shot, the ending and the score idea.
 
-### English vertical cuts (`films/<slug>-en/`)
+### English vertical cuts (`films/<NN>-<slug>-en/`)
 
 Each film has an English 1080×1920 version for Instagram Reels / TikTok. It keeps the Chinese cut's beat grid, score and foley; the narration is edge-tts `en-US-AndrewNeural` (+6% for the Blueprint films, −2% for the ink wash), written to fit each line's slot. Build with `LIB=… sh films/<slug>-en/build.sh`. It passes `--size 1080x1920` to events, video and still, so every render tool command you run by hand needs `--size 1080x1920` too.
 - Blueprint: a portrait sheet 3000 × 5600. Each figure keeps its own coordinates and is placed with `draw.js` `at(place(dx, dy))` (`film.js` `PL`); camera keys are `K('fig', x, y, z)` in the figure's coordinates. Lettering is Architects Daughter (its Latin subset has no ≥ ≈ →). NOTE boxes stay inside x 50–930, y 200–1560, clear of the app's buttons and caption. `tools/final_asr.py` uses small.en.
@@ -80,5 +80,5 @@ grep -rniE "lemo ?lab|opus 5\.5" $F                              # must print no
 
 - Use `LEMO_ANGLE=swiftshader`, which build.sh sets on Linux. Without it the WebGL compositor loses its context. Expect 2–10 s per frame, and about 35–46 min for a 90 s film with 3 workers.
 - Memory is the hard limit. Don't run other heavy jobs during a render. To fix a few shots, re-render only those stretches, with A and B on 1/24 s boundaries: `node core/render/video.mjs $F --q 'from=A&to=B' --out $F/out/segK.mp4`. Then run `sh $F/tools/splice.sh A:B …`, which writes `out/video_spliced.mp4`, and mux it again. Never trim one input into several pieces in a single ffmpeg filter graph: it queues frames and gets OOM-killed.
-- Other sessions share this machine. When they load the CPU, one frame's screenshot can pass Playwright's 30 s timeout and stop a whole render (`render stopped: page.screenshot: Timeout`). `films/guqi-yashan-en/tools/render_chunks.sh` renders in 12 s chunks through `?from=&to=`, waits for the load to drop before each chunk, re-renders a chunk that stops, and joins them losslessly. It works for any film whose page supports `from`/`to`.
+- Other sessions share this machine. When they load the CPU, one frame's screenshot can pass Playwright's 30 s timeout and stop a whole render (`render stopped: page.screenshot: Timeout`). `films/00-guqi-yashan-en/tools/render_chunks.sh` renders in 12 s chunks through `?from=&to=`, waits for the load to drop before each chunk, re-renders a chunk that stops, and joins them losslessly. It works for any film whose page supports `from`/`to`.
 - The library's setup asks for ffmpeg 7+. ffmpeg 6.x is installed here and works.

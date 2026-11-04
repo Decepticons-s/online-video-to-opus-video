@@ -1,0 +1,32 @@
+The Fridge Stays Shut · CREDITS
+(the English, vertical 1080×1920 cut of 不开冰箱的厨房 ../02-bukai-bingxiang, AI-02 of the 另一颗芯 series)
+
+Picture, animation, titles and score: original, made in code for this film. No footage, image or sound from the videos below is used.
+No company logo or real product appearance is drawn; the chips are schematic block diagrams. The music box, the kitchen and the
+fridge are this film's own metaphors (the "chefs" carry over from the previous film, where the metaphor was credited to Henry Zhu).
+
+Content references (ideas and facts retold in the film's own words; see ../../runs/not-only-gpu-2/brief.md and FACTS.md):
+- 大刘科普《LPU vs GPU：黄仁勋怒砸200亿买来的芯片，到底有多强？》, 2026-07-04, https://www.youtube.com/watch?v=MjGMyyBhrUM
+- 硅谷101 E228《谷歌TPU能撼动英伟达吗？前TPU工程师首次揭秘》, guest Henry Zhu, 2026-03-13, https://www.youtube.com/watch?v=0h4hPRBgsVA
+- 白呀白Talk《绕开GPU！DeepSeek+LPU芯片，能否彻底打破英伟达的算力垄断？深度解读LPU芯片的关键技术细节》, 2025-02-19, https://www.youtube.com/watch?v=xphGbgPrZVo
+- 最佳拍档 (Best Partners TV)《【回答】Etched Sohu和Groq LPU的区别 | Transformer ASIC | TSP LPU | 主打推理场景》, 2024-07-04, https://www.youtube.com/watch?v=V3pv0le0cy8
+- 科技马前卒《为什么 GPU 算得这么快，却被 内存拖死？揭秘 AI 时代的万恶之源内存墙（HBM 与算术强度深度拆解）》, 2026-10-17, https://www.youtube.com/watch?v=1ObDezIM8xg
+- Primary sources for every on-screen fact (NVIDIA technical and developer blogs, Gholami et al. 2024, Groq): FACTS.md
+
+Fonts (all SIL Open Font License 1.1, files and licences in fonts/):
+- Architects Daughter (Kimberly Geswein), via Google Fonts
+- B612 (Airbus / Intactile Design), via Google Fonts
+
+Voice:
+- Narration synthesised with Microsoft's neural voice en-US-AndrewNeural through the edge-tts client (https://github.com/rany2/edge-tts, an online service).
+  The voice itself is Microsoft's and is used under Microsoft's terms for that service; it is not covered by an open licence.
+  Before publishing commercially, re-voice with a voice you have the rights to (your own recording, or Kokoro: core/tts/tts.py).
+
+Music and sound:
+- Samples (CC0): VS Chamber Orchestra: Community Edition (Versilian Studios), Versilian Community Sample Library (Versilian Studios)
+  instruments used: harpsichord, harp, glockenspiel, mbira / Tanzanian kalimba (the music box) (VCSL); bassoon, violins, violas, cellos,
+  double bass (pizzicato, spiccato, sustained), timpani (VSCO 2 CE)
+- Foley and room tone: synthesised in code (mix.py)
+
+Speech check: faster-whisper (MIT) with the Whisper "base.en" and "small.en" models (MIT).
+Toolkit: Lemo-Opuscar (MIT), Blueprint style; draw.js and paper.js and the foley recipes in mix.py adapted from its demo (via 另一颗芯).

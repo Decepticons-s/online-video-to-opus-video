@@ -39,32 +39,32 @@ $P brief runs/yashan --question "…"                # 在普通终端里运行�
 
 ## 制作（Lemo-Opuscar）
 
-`films/<name>/` 是成片工程，每支都依据 `runs/` 里对应的 brief。从 AI-05 起，新片都按手机屏幕做成 1080×1920 竖屏：
+`films/<编号>-<name>/` 是成片工程，编号就是集数（AI-0N 是 `0N`，水墨片是 `00`），英文版 `-en` 紧挨着原片；每支都依据 `runs/` 里对应的 brief。从 AI-05 起，新片都按手机屏幕做成 1080×1920 竖屏：
 
 | 工程 | 片名 | brief | 风格 |
 |---|---|---|---|
-| `films/guqi-yashan/` | 骨气没有沉在崖山 | `runs/yashan/` | 中国水墨 |
-| `films/lingyike-xin/` | 另一颗芯（AI-01） | `runs/not-only-gpu/` | 蓝图 / 工程制图 |
-| `films/bukai-bingxiang/` | 不开冰箱的厨房（AI-02） | `runs/not-only-gpu-2/` | 蓝图 / 工程制图 |
-| `films/buqie-jingyuan/` | 不切的晶圆（AI-03） | `runs/not-only-gpu-3/` | 蓝图 / 工程制图 |
-| `films/buban-canshu/` | 不搬的参数（AI-04） | `runs/not-only-gpu-4/` | 蓝图 / 工程制图 |
-| `films/busuan-guang/` | 不算的光（AI-05，竖屏 1080×1920） | `runs/not-only-gpu-5/` | 蓝图 / 工程制图 |
+| `films/00-guqi-yashan/` | 骨气没有沉在崖山 | `runs/yashan/` | 中国水墨 |
+| `films/01-lingyike-xin/` | 另一颗芯（AI-01） | `runs/not-only-gpu/` | 蓝图 / 工程制图 |
+| `films/02-bukai-bingxiang/` | 不开冰箱的厨房（AI-02） | `runs/not-only-gpu-2/` | 蓝图 / 工程制图 |
+| `films/03-buqie-jingyuan/` | 不切的晶圆（AI-03） | `runs/not-only-gpu-3/` | 蓝图 / 工程制图 |
+| `films/04-buban-canshu/` | 不搬的参数（AI-04） | `runs/not-only-gpu-4/` | 蓝图 / 工程制图 |
+| `films/05-busuan-guang/` | 不算的光（AI-05，竖屏 1080×1920） | `runs/not-only-gpu-5/` | 蓝图 / 工程制图 |
 
 英文竖屏版（1080×1920，给 Instagram Reels / TikTok）：每支中文片都有一个 `-en` 工程，故事、节拍、配乐和中文版一样，台词改写成英文（edge-tts `en-US-AndrewNeural`），版面重排成竖的图纸 / 竖构图，字幕放在手机安全区里：
 
 | 工程 | 片名 | 原片 |
 |---|---|---|
-| `films/guqi-yashan-en/` | The Backbone Did Not Sink at Yashan | 骨气没有沉在崖山 |
-| `films/lingyike-xin-en/` | The Other Chip（AI-01） | 另一颗芯 |
-| `films/bukai-bingxiang-en/` | The Fridge Stays Shut（AI-02） | 不开冰箱的厨房 |
-| `films/buqie-jingyuan-en/` | The Uncut Wafer（AI-03） | 不切的晶圆 |
-| `films/buban-canshu-en/` | Weights That Stay Put（AI-04） | 不搬的参数 |
-| `films/busuan-guang-en/` | Light That Doesn't Compute（AI-05） | 不算的光 |
+| `films/00-guqi-yashan-en/` | The Backbone Did Not Sink at Yashan | 骨气没有沉在崖山 |
+| `films/01-lingyike-xin-en/` | The Other Chip（AI-01） | 另一颗芯 |
+| `films/02-bukai-bingxiang-en/` | The Fridge Stays Shut（AI-02） | 不开冰箱的厨房 |
+| `films/03-buqie-jingyuan-en/` | The Uncut Wafer（AI-03） | 不切的晶圆 |
+| `films/04-buban-canshu-en/` | Weights That Stay Put（AI-04） | 不搬的参数 |
+| `films/05-busuan-guang-en/` | Light That Doesn't Compute（AI-05） | 不算的光 |
 
 重建（以第一支为例）：
 
 ```sh
-sh films/guqi-yashan/build.sh      # 配音 → Whisper 校验 → 配乐 → 混音 → 逐帧渲染 → 合成 → 字幕 → 海报
+sh films/00-guqi-yashan/build.sh      # 配音 → Whisper 校验 → 配乐 → 混音 → 逐帧渲染 → 合成 → 字幕 → 海报
 ```
 
 风格库在 `~/lemo-opuscar`（`LIB` 可改；前三支的 `build.sh` 默认 `/root/lemo-opuscar`，第三集起默认 `$HOME/lemo-opuscar`）。这台机器上遇到的两个问题，已在工程里处理：
