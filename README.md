@@ -78,3 +78,18 @@ sh films/00-guqi-yashan/build.sh      # 配音 → Whisper 校验 → 配乐 →
 - YouTube 不给中文视频生成自动字幕，没有上传者字幕的视频都要走 Whisper。small 模型在 4 核 CPU 上是 1.8–2.4 倍速（13 分钟的音频转了 330 秒，18 分钟的转了 618 秒），错字不少（"士大夫"会转成"四代夫"），人名和书名尤其多，brief 这一步会按上下文改正并标出没把握的地方。
 - `brief` 在 Claude Code 会话里不会再启动一个嵌套的 `claude`，只写出 `prompt.md`。
 - 版权：只用来源里的观点和公开史实，不用原视频的画面和声音；平台条款和来源的授权需要自己把关。
+
+## 仓库组成
+
+这个仓库由三个项目合并而成：
+
+| 目录 | 内容 |
+|---|---|
+| 根目录（`pipeline/`、`films/`） | 流水线和成片工程 |
+| `lemo-opuscar/` | [上游公开仓库](https://github.com/lemomo-ai/lemo-opuscar) 的快照（f171360），许可见其中的 LICENSE |
+| `v2o-setup/` | 早期的准备脚本和参考资料 |
+
+- 用仓库里的风格库：运行 `brief` 时加 `--lib lemo-opuscar`。
+- 更新上游：`git subtree pull --prefix=lemo-opuscar https://github.com/lemomo-ai/lemo-opuscar.git main --squash`。
+- 模型和音色不在 git 里，在 `lemo-opuscar/` 下运行 `sh tools/fetch.sh` 重新下载。
+- 剧照、配音和配乐在本仓库的 Release `local-media-20261221`，在仓库根目录解压 `films-media.tar` 即可还原。
