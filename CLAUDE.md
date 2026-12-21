@@ -2,6 +2,20 @@
 
 This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
 
+## 日常工作流程（每次变更都必须遵守）
+
+GitHub 私有仓库的 `main` 是唯一的正式版本，线上只能由它更新。
+
+1. **打开工作区**：在 `/data/workspaces/online-video-to-opus-video` 里改，本地没有就从 GitHub 克隆到这里。先 `git pull --ff-only`；有别人没提交的改动，先弄清楚再动。除非用户要求，不建 worktree。
+2. **修改**：改完先在本地做检查，只提交本次相关的文件。
+3. **推送**：提交后推到 GitHub 的 `main`。没做完或要先给用户看的，推到分支，分支不会上线。不 force push。
+4. **等 CI**：这个仓库没有 CI，推送前先在本地检查。
+5. **等自动部署**：这个项目没有线上服务，推送到 GitHub 就完成了。
+
+**不要跳过 GitHub 直接部署到 `/srv`**：不直接改 `/srv` 里的程序和配置，不手动复制文件过去，不在那里手动换版本，不手动运行 `deploy.sh`（`--dry-run` 预览可以），也不用 `DEPLOY_FORCE=1`。自动部署没接通或失败时，修好它或告诉用户，不要绕过。只有用户明确要求紧急处理时例外，事后马上把改动补回仓库。
+
+密钥、`.env`、数据库和上传文件只留在服务器，不进 GitHub。
+
 ## What this is
 
 Online videos → transcripts → a film brief → a short animated film made with the Lemo-Opuscar style library (`$LIB`, `~/lemo-opuscar`). The pipeline never reuses the source videos' picture or sound. It only distills their facts and opinions, and the film retells them in its own words.
