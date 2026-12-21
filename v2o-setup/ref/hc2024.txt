@@ -1,0 +1,1197 @@
+Wafer-Scale AI:
+GPU Impossible Performance
+Sean Lie, Co-founder and CTO, Cerebras Systems
+Hot Chips 2024
+Cerebras Systems
+                   Founded in 2016
+
+                   400 Employees
+
+                   Offices
+                   Silicon Valley | San Diego | Toronto | Bangalore
+
+                   Customers
+                   North America | Asia | Europe
+Cerebras Wafer-Scale Engine
+The largest chip ever produced
+
+46,225 mm2 silicon
+
+4 trillion transistors
+
+900,000 AI cores
+
+125 Petaflops of AI compute
+
+44 Gigabytes of on-chip memory
+
+21 PByte/s memory bandwidth
+
+214 Pbit/s fabric bandwidth
+
+5nm TSMC process
+Cerebras Wafer-Scale Engine Versus the H100
+
+
+
+
+           Cerebras WSE-3              Largest GPU
+          4 Trillion Transistors   80 Billion Transistors
+          46,225 mm2 Silicon         814 mm2 Silicon
+       Cerebras CS-3
+CS 2
+• Click to edit Master text styles
+    • Second level
+        • Third level
+             • Fourth level
+                  •   Fifth level
+
+
+
+
+                                     Condor Galaxy 1 - 4 Exaflops
+                                         Santa Clara, California
+Condor Galaxy 2 - 4 Exaflops
+     Stockton, California
+Condor Galaxy 3-5 - 20 Exaflops
+          Dallas, Texas
+Condor Galaxy 6-9 - 32 Exaflops
+        Minneapolis, MN
+Designed end-to-end for large-scale Training
+Co-designed cluster architecture to scale using
+data-parallelism only                                                                          CS-3
+
+• WSE large enough to run even the largest                                SwarmX   Weights
+  models on a single chip
+                                                                                   Gradients
+• Avoid hybrid model parallelism complexity       MemoryX
+
+• MemoryX store streams weights to CS-3s          Weight
+                                                  Memory      Weights
+• SwarmX fabric performs broadcast/reduce
+                                                              Gradients
+• Multi-system scaling with the same execution
+  model as single system
+                                                  Optimizer
+                                                  Compute
+
+The only architecture with
+Exaflop-scale training performance
+But programs like a single device
+Training SOTA large models everyday
+Sample of open-source models trained on Cerebras
+From multi-lingual LLMs to healthcare chatbots to code models
+But also designed for inference…
+The Generative Inference Problem
+         Generative inference today is really slow
+
+                                                                                          Generative Inference Speed Landscape
+                                                           Mixtral 8x7B
+                                                         Mixtral 8x22B
+                                                          Mistral Small
+                                                          Mistral NeMo
+                                                       Mistral Medium
+                                                        Mistral Large2
+                                                          Mistral Large
+                                             Mistral Codestral Mamba
+                                                      Mistral Codestral
+                                                             Mistral 7B
+                                                          Llama3.1 8B
+                                                         Llama3.1 70B
+                                                       Llama3.1 405B
+                                                            Llama2 7B
+                                                           Llama2 70B
+                                                           Llama2 13B
+                                                          GPT-4o mini
+                                                                GPT-4o
+                                                          GPT-4 Turbo
+                                                                 GPT-4
+                                                        GPT-3.5 Turbo
+                                                   Gemma 7B Instruct
+                                                          Gemma 2 9B
+                                                        Gemma 2 27B
+                                                        Gemini 1.5 Pro
+                                                     Gemini 1.5 Flash
+                                                        Gemini 1.0 Pro
+                                                         Command-R+
+                                                          Command-R
+                                                       Command Light
+                                                             Command
+                                                            Clause 2.1
+                                                        Claude Instant
+                                                   Claude 3.5 Sonnet
+                                                      Claude 3 Sonnet
+                                                        Claude 3 Opus
+                                                       Claude 3 Haiku
+                                                              Claude 2
+
+                                                                          0   200   400      600      800         1000           1200   1400   1600   1800   2000
+                                                                                                        Single user output token/s
+
+
+Source: Artificial Analysis https://artificialanalysis.ai/
+         Generative inference today is really slow
+               Different ML model architectures
+           Different hardware: H100, MI300, TPU, …
+                 Similar performance. Why?                                                Generative Inference Speed Landscape
+                                                           Mixtral 8x7B
+                                                         Mixtral 8x22B
+                                                          Mistral Small
+                                                          Mistral NeMo
+                                                       Mistral Medium
+                                                        Mistral Large2
+                                                          Mistral Large
+                                             Mistral Codestral Mamba
+                                                      Mistral Codestral
+                                                             Mistral 7B
+                                                          Llama3.1 8B
+                                                         Llama3.1 70B
+                                                       Llama3.1 405B
+                                                            Llama2 7B
+                                                           Llama2 70B
+                                                           Llama2 13B
+                                                          GPT-4o mini
+                                                                GPT-4o
+                                                          GPT-4 Turbo
+                                                                 GPT-4
+                                                        GPT-3.5 Turbo
+                                                   Gemma 7B Instruct
+                                                          Gemma 2 9B
+                                                        Gemma 2 27B
+                                                        Gemini 1.5 Pro
+                                                     Gemini 1.5 Flash
+                                                        Gemini 1.0 Pro
+                                                         Command-R+
+                                                          Command-R
+                                                       Command Light
+                                                             Command
+                                                            Clause 2.1
+                                                        Claude Instant
+                                                   Claude 3.5 Sonnet
+                                                      Claude 3 Sonnet
+                                                        Claude 3 Opus
+                                                       Claude 3 Haiku
+                                                              Claude 2
+
+                                                                          0   200   400      600      800         1000           1200   1400   1600   1800   2000
+                                                                                                        Single user output token/s
+
+
+Source: Artificial Analysis https://artificialanalysis.ai/
+         Generative inference today is really slow
+               Different ML model architectures
+           Different hardware: H100, MI300, TPU, …
+                 Similar performance. Why?                                                 Generative Inference Speed Landscape
+                                                           Mixtral 8x7B
+                                                         Mixtral 8x22B
+                                                          Mistral Small             HBM
+                                                                                    Memory
+                                                          Mistral NeMo
+                                                       Mistral Medium
+                                                        Mistral Large2
+                                                          Mistral Large
+                                             Mistral Codestral Mamba                Wall
+                                                      Mistral Codestral
+                                                             Mistral 7B
+                                                          Llama3.1 8B
+                                                         Llama3.1 70B
+                                                       Llama3.1 405B
+                                                            Llama2 7B
+                                                           Llama2 70B
+                                                           Llama2 13B
+                                                          GPT-4o mini
+                                                                GPT-4o
+                                                          GPT-4 Turbo
+                                                                 GPT-4
+                                                        GPT-3.5 Turbo
+                                                   Gemma 7B Instruct
+                                                          Gemma 2 9B
+                                                        Gemma 2 27B
+                                                        Gemini 1.5 Pro
+                                                     Gemini 1.5 Flash
+                                                        Gemini 1.0 Pro
+                                                         Command-R+
+                                                          Command-R
+                                                       Command Light
+                                                             Command
+                                                            Clause 2.1
+                                                        Claude Instant
+                                                   Claude 3.5 Sonnet
+                                                      Claude 3 Sonnet
+                                                        Claude 3 Opus
+                                                       Claude 3 Haiku
+                                                              Claude 2
+
+                                                                          0   200    400      600      800         1000           1200   1400   1600   1800   2000
+                                                                                                         Single user output token/s
+
+
+Source: Artificial Analysis https://artificialanalysis.ai/
+         Generative inference today is really slow
+               Different ML model architectures
+           Different hardware: H100, MI300, TPU, …
+                 Similar performance. Why?                                                 Generative Inference Speed Landscape
+                                                           Mixtral 8x7B
+                                                         Mixtral 8x22B
+                                                          Mistral Small             HBM
+                                                                                    Memory
+                                                          Mistral NeMo
+                                                       Mistral Medium
+                                                        Mistral Large2
+                                                          Mistral Large
+                                             Mistral Codestral Mamba                Wall
+                                                      Mistral Codestral
+                                                             Mistral 7B
+                                                          Llama3.1 8B
+                                                         Llama3.1 70B
+                                                       Llama3.1 405B
+                                                            Llama2 7B
+                                                           Llama2 70B
+                                                           Llama2 13B
+                                                          GPT-4o mini
+                                                                GPT-4o
+                                                          GPT-4 Turbo
+                                                                 GPT-4
+                                                        GPT-3.5 Turbo
+                                                   Gemma 7B Instruct
+                                                          Gemma 2 9B
+                                                        Gemma 2 27B
+                                                        Gemini 1.5 Pro
+                                                     Gemini 1.5 Flash
+                                                        Gemini 1.0 Pro
+                                                         Command-R+
+                                                          Command-R
+                                                       Command Light
+                                                             Command
+                                                            Clause 2.1
+                                                        Claude Instant
+                                                   Claude 3.5 Sonnet
+                                                      Claude 3 Sonnet
+                                                        Claude 3 Opus
+                                                       Claude 3 Haiku
+                                                              Claude 2
+
+                                                                          0   200    400      600      800         1000           1200   1400   1600   1800   2000
+                                                                                                         Single user output token/s
+
+
+Source: Artificial Analysis https://artificialanalysis.ai/
+           Cerebras CS-3   DGX-H100
+Llama3.1
+8B
+The fastest inference on the planet on Llama3.1-8B
+20x faster than hyperscale clouds             1,800
+
+
+
+
+                                                                750
+
+ Single user
+ output token/s
+                                        225   257
+                            164   165
+    72            79   93
+
+
+
+
+                                                    Source: Artificial Analysis, Llama3 & 3.1 Results.
+What 20x speed enables…
+Today GenAI applications are promising but…
+
+
+
+                                    They are slow
+
+                                    Limited user engagement
+
+                                    Still primitive
+20x speed eliminates the wait
+Unlocks AI agent and copilot capabilities
+20x Speed enables
+• 20x more interactive response for higher user engagement
+• 20x more model calls for chain-of-thought reasoning and more accurate responses
+
+
+Industry trying to move to agentic frameworks that need many LLM calls
+• GraphRAG (MS Research) : 5 calls per page, 100s per user request
+• GIST (DeepMind) : 5 calls per page, several calls per user request
+• ReAct : 2 calls per turn, 8 calls per user request
+
+
+This will lead to the most powerful, most sophisticated, most engaging applications
+
+
+The need for speed is even more evident with larger models
+           Cerebras CS-3           DGX-H100
+Llama3.1
+70B
+
+
+                           Imagine agents waiting for the GPU
+                               output in the background,
+                                    multiple times,
+                            before any response to the user.
+
+                           Such a product would not be viable.
+The fastest inference on the planet on Llama3.1-70B
+20x faster than hyperscale clouds               450
+5x faster than the fastest DGX-H100 solution
+
+                                                                   250
+
+
+
+Single user
+output token/s                                 86
+                      52   54   57   58   66
+                 50
+    20
+
+
+
+
+                                               Source: Artificial Analysis, Llama3 & 3.1 Results.
+The GPU Impossible
+
+  5x faster than the      No number of GPUs
+                          can do this.
+  fastest GPU solution.
+Memory Bandwidth
+GenAI inference is a memory bandwidth problem
+• Generating 1000 tokens takes 1000 serial passes through the model
+• Each pass requires reading all model parameters from memory
+• Low memory bandwidth is the bottleneck for generation performance
+
+
+       The quick brown                The quick brown fox             The quick brown fox jumps
+
+
+            Layer 1                          Layer 1                           Layer 1
+
+            Layer 2                          Layer 2                           Layer 2
+
+            Layer 3                          Layer 3                           Layer 3
+
+            Layer n                          Layer n                           Layer n
+
+
+              fox                            jumps                               over
+
+                                              Time
+   Why Wafer Scale Matters
+
+
+                   Cerebras WSE-3               Nvidia H100            Cerebras Advantage
+
+
+Chip size            46,225 mm2                  814 mm2                       57x
+
+                                              16,896 FP32 +
+Cores                  900,000                                                 52x
+                                               528 Tensor
+
+On-chip memory       44 Gigabytes             0.05 Gigabytes                  880x
+
+
+Memory bandwidth    21 Petabytes/s           0.003 Petabytes/s               7,000x
+
+
+
+                                  Completely removes the memory bandwidth bottleneck
+WSE-3 Core
+Tightly coupled compute and memory                        WSE-3 Core
+
+                                                               Fabric
+High performance for AI compute
+                                                              Memory
+• High performance tensor operations
+                                                         SRAM                       Cache
+    • 8-way SIMD for 16b data (FP/BF16)                  48kB                        512B
+    • 16-way SIMD for 8b data (Fixed/INT8)
+• Fast non-linear functions instructions
+• Fine-grained dataflow scheduling                           Registers
+
+                                              16 General Purpose        48 Data Structure
+• Native unstructured sparsity acceleration
+                                                          8-way 16b SIMD
+
+High bandwidth memory and cache
+• 48kB SRAM per core                                      16-way 8b SIMD
+
+• 512B local cache per core
+• Full bandwidth for full SIMD performance
+From Small Core to Massive Wafer
+                                     WSE-3
+                   Die
+
+
+
+
+   Core
+
+
+
+
+                10.7k Cores          84 Die
+                                   900k Cores
+WSE-3 Interconnect
+
+Connection between dies crossing reticle boundaries
+• Invented process in first generation WSE
+• Extended to 5nm in collaboration with TSMC
+
+
+Co-designed with die-level fabric and system software
+• Each die has 2D mesh fabric connecting all cores
+• Extend across die boundaries at full performance
+• Uniform fabric at die level and wafer level
+• Built-in redundancy to route around failures
+• Software always sees a fully uniform 2D mesh
+Wafer Scale, SRAM based, Compute-in-Memory
+7,000x more memory bandwidth than the GPU
+              Nvidia H100                   Cerebras Wafer Scale Engine 3
+
+
+ HBM Memory                               SRAM Memory
+
+
+                                              LLM
+    LLM
+
+                                             Layer 1
+   Layer 1
+
+
+                                Compute      Layer 2
+   Layer 2                                                         Compute Cores
+                                 Cores
+                                             Layer 3
+   Layer 3
+                3 Terabytes/s
+                                               ...
+     ...
+
+
+                                             Layer n
+   Layer n
+
+
+
+
+                                                       21 Petabytes/s
+Multi-GPU memory bandwidth aggregation
+                         DGX-H100
+
+                                                 To achieve higher aggregate memory
+                                                 bandwidth…
+                                                 • Integrate 8 GPUs into a single server
+                8xH100
+
+                                                 • Accessed with tensor parallel execution
+                GPUS
+
+
+
+
+                                                 • 8x higher aggregate memory bandwidth
+
+
+
+
+                         Each H100   8xH100
+
+
+Mem Bandwidth            3.35 TB/s   26.8 TB/s
+   Multi-GPU memory bandwidth aggregation
+                                                    DGX-H100
+
+                                                                                                                  To achieve higher aggregate memory
+                                                                         NV
+                                                                         link                                     bandwidth…
+                                                                         NV
+                                                                         link    4xNVLink
+                                                                                                                  • Integrate 8 GPUs into a single server
+                                     8xH100
+                                                                                 switches
+                                                                                                                  • Accessed with tensor parallel execution
+                                     GPUS
+                                                                         NV
+                                                                         link
+
+
+
+                                                                         NV
+                                                                                                                  • 8x higher aggregate memory bandwidth
+                                                                         link
+
+
+
+
+                                                                                                                  But it comes at a cost
+                                                    Each H100                                    8xH100
+                                                                                                                  • Hundreds of high speed serial links
+                                                                                                                  • Multiple interconnect switch chips
+      Mem Bandwidth                                   3.35 TB/s                                 26.8 TB/s         • High cost
+                                                  9000GB/s                                       7.2 TB/s         • High power – 0.5 kW
+        IO Bandwidth
+                                              36x 100Gb/s serial                            288x 100Gb/s serial
+
+                                                       36W                             288W IO + 300 Switch
+              Power
+                                                   (5.0 pJ/bit*2)                          588W Total
+*GPU estimate based on 5nm 100G serdes power with Nvidia H100 NVLink bandwidth
+   Multi-GPU vs. Wafer-Scale Integration
+                                                    DGX-H100                                                                                 Wafer Scale Engine
+
+                                                                         NV
+                                                                         link
+
+
+
+                                                                         NV
+                                                                         link    4xNVLink
+                                     8xH100
+                                     GPUS                                        switches
+
+                                                                         NV
+                                                                         link
+
+
+
+                                                                         NV
+                                                                         link
+
+
+
+
+                                                    Each H100                                    8xH100                                Each Die                 84xDie
+
+                                                                                                                    800x more
+      Mem Bandwidth                                   3.35 TB/s                                 26.8 TB/s                              255 TB/s                 21 PB/s
+                                                                                                                  Mem bandwidth
+
+                                                  9000GB/s                                       7.2 TB/s           33x more           2880GB/s                242TB/s
+        IO Bandwidth
+                                              36x 100Gb/s serial                            288x 100Gb/s serial    Inter-Die IO   480x 24Gb/s parallel   40320x 24Gb/s parallel
+
+                                                       36W                             288W IO + 300 Switch            6x                1.1W
+              Power                                                                                                                                              97W
+                                                   (5.0 pJ/bit*2)                          588W Total              Lower Power       (0.05 pJ/bit*2)
+*GPU estimate based on 5nm 100G serdes power with Nvidia H100 NVLink bandwidth
+   Multi-GPU vs. Wafer-Scale Integration
+                                                    DGX-H100                                                                       Wafer Scale Engine
+
+                                                                         NV
+                                                                         link
+
+
+
+
+                                       Hundreds of serdes serial
+                                                            4xNVLink
+                                                                         NV
+                                                                         link
+                                     8xH100
+                                      links, multiple connectors,
+                                     GPUS                   switches
+                                                                                                                                 Connect <1mm on silicon
+                                          PCBs, switch chips             NV
+                                                                         link
+
+
+
+                                                                         NV
+                                                                         link
+
+
+
+
+                                                    Each H100                          8xH100                                Each Die                 84xDie
+
+                                                                                                          800x more
+      Mem Bandwidth                                   3.35 TB/s                       26.8 TB/s                              255 TB/s                 21 PB/s
+                                                                                                        Mem bandwidth
+
+                                                  9000GB/s                             7.2 TB/s           33x more           2880GB/s                242TB/s
+        IO Bandwidth
+                                              36x 100Gb/s serial                  288x 100Gb/s serial    Inter-Die IO   480x 24Gb/s parallel   40320x 24Gb/s parallel
+
+                                                       36W                       288W IO + 300 Switch        6x                1.1W
+              Power                                                                                                                                    97W
+                                                   (5.0 pJ/bit*2)                    588W Total          Lower Power       (0.05 pJ/bit*2)
+*GPU estimate based on 5nm 100G serdes power with Nvidia H100 NVLink bandwidth
+Multi-GPU memory bandwidth does not scale well
+Higher memory bandwidth on paper only
+• In reality, tensor parallel scales poorly due to                                       Llama 70B Batch=1 Inference
+  interconnect bandwidth and latency overhead                                           Tensor Parallel Scaling on H100
+• Measured memory bandwidth utilization drops                100%
+  from 60% on 2 H100s to 25% on 8 H100s
+• That’s even on the highest performance                      80%
+  interconnect within a DGX
+                                                      Memory
+Multi-GPU architecture has poor scaling              bandwidth 60%
+                                                     utilization
+• 4x theoretical higher memory bandwidth
+                                                              40%
+• 1.7x performance only
+• 42% scaling efficiency                                      20%
+
+
+                                                               0%
+This is why GPU cannot scale inference                               2                                  4                                 6                     8
+generation performance beyond DGX
+                                                                                                            Number of H100s in DGX
+Lower IO limits performance scaling                                                                   Linear                Measured
+                                                                         Source: Databricks inference performance results
+                                                                         https://www.databricks.com/blog/llm-inference-performance-engineering-best-practices
+         Real world low memory bandwidth utilization on
+         Llama3.1-70B
+                                  500
+                                                                                                                    450
+
+
+                                  400
+
+
+    Single user
+      output                      300
+      token/s
+
+                                                        DGX-H100 Peak Aggregate
+                                  200                   Memory Bandwidth Roofline
+                                                                                         <30% Memory
+                                                                                         Bandwidth Utilization 86
+                                  100
+                                                                           52       52   57        59
+                                                         34      35
+
+                                       0
+
+Source: Artificial Analysis https://artificialanalysis.ai/
+Lowest Latency Generation
+Pipeline execution on a single chip
+Massive memory bandwidth enables opposite
+execution model
+• GPU: multiple chips to run a single layer
+• Cerebras: fraction of a chip to run a single layer
+               Layer 1
+
+                         Layer 2
+
+                                   Layer 3
+
+                                             Layer 4
+Pipeline execution on a single chip
+Massive memory bandwidth enables opposite
+execution model
+• GPU: multiple chips to run a single layer
+                                                       Layer 1   Layer 2   Layer 3   Layer 4
+• Cerebras: fraction of a chip to run a single layer
+
+Pipeline mapping of model
+• Model layers are mapped to wafer regions
+• Size of wafer region determined based on
+  memory and compute requirements
+• Model weights and KV cache stored locally in
+  the region memory close to the compute
+Pipeline execution
+A low latency pipeline
+• Each wafer region processes 1 token
+    •   Enough memory bandwidth to run local batch size 1
+                                                            Layer 1    Layer 2   Layer 3   Layer 4
+    •   Memory to feed compute datapath at full speed
+    •   Enabling optimized performance for matrix*vector
+    •   Local fabric interconnect to maintain low latency
+
+
+
+
+                                                                      Token
+Pipeline execution
+A low latency pipeline
+• Each wafer region processes 1 token
+    •   Enough memory bandwidth to run local batch size 1
+                                                            Layer 1    Layer 2   Layer 3   Layer 4
+    •   Memory to feed compute datapath at full speed
+    •   Enabling optimized performance for matrix*vector
+    •   Local fabric interconnect to maintain low latency
+• Regions are placed to reduce latency
+    • The next region is physically adjacent
+    • Virtually no latency between pipe stages
+    • Possible because it’s all done on-chip
+
+
+
+
+                                                                      Token
+Pipeline execution
+A low latency pipeline
+• Each wafer region processes 1 token
+    •   Enough memory bandwidth to run local batch size 1
+                                                            Layer 1    Layer 2   Layer 3   Layer 4
+    •   Memory to feed compute datapath at full speed
+    •   Enabling optimized performance for matrix*vector
+    •   Local fabric interconnect to maintain low latency
+• Regions are placed to reduce latency
+    • The next region is physically adjacent
+    • Virtually no latency between pipe stages
+    • Possible because it’s all done on-chip
+
+
+
+
+                                                                      Token
+Pipeline execution
+A low latency pipeline
+• Each wafer region processes 1 token
+    •   Enough memory bandwidth to run local batch size 1
+                                                            Layer 1    Layer 2   Layer 3   Layer 4
+    •   Memory to feed compute datapath at full speed
+    •   Enabling optimized performance for matrix*vector
+    •   Local fabric interconnect to maintain low latency
+• Regions are placed to reduce latency
+    • The next region is physically adjacent
+    • Virtually no latency between pipe stages
+    • Possible because it’s all done on-chip
+
+
+
+
+                                                                      Token
+Pipeline execution                                                        New token
+
+A low latency pipeline
+• Each wafer region processes 1 token
+    •   Enough memory bandwidth to run local batch size 1
+                                                            Layer 1    Layer 2   Layer 3   Layer 4
+    •   Memory to feed compute datapath at full speed
+    •   Enabling optimized performance for matrix*vector
+    •   Local fabric interconnect to maintain low latency
+• Regions are placed to reduce latency
+    • The next region is physically adjacent
+    • Virtually no latency between pipe stages
+    • Possible because it’s all done on-chip
+• Last region output cycled back to generate next token
+
+
+Pipelined execution enables
+super-fast token generation
+
+                                                                      Token
+Scalability
+Large models fit on our large on-chip memory
+
+                                                            Llama3.1-8B
+                                                            8 billion parameters
+                                                            16 GB of memory (FP16)
+
+
+
+
+                                                 Layer 32
+                       Layer 1
+
+
+                                 Layer 2
+
+
+                                           ...              WSE-3
+                                                            44GB of SRAM
+Large models fit on our large on-chip memory
+• Models that fit entirely on the wafer are mapped directly
+
+
+
+
+                                                                               Llama3.1-8B
+                                                                               8 billion parameters
+                                                                               16 GB of memory (FP16)
+
+
+
+
+                                                                    Layer 32
+                                          Layer 1
+
+
+                                                    Layer 2
+
+
+                                                              ...              WSE-3
+                                                                               44GB of SRAM
+Naturally scales to multiple wafers
+
+                                                                                                                                                            Llama3.1-70B
+                                                                                                                                                            70 billion parameters
+                                                                                                                                                            140 GB of memory (FP16)
+
+                                       Layer 21
+
+
+
+
+                                                                   Layer 40
+                            Layer 20
+
+
+
+
+                                                  Layer 22
+
+
+
+
+                                                                              Layer 41
+
+
+                                                                                         Layer 42
+
+
+
+
+                                                                                                          Layer 60
+
+
+
+                                                                                                                     Layer 61
+
+
+                                                                                                                                Layer 62
+
+
+
+
+                                                                                                                                                 Layer 80
+  Layer 1
+
+
+            Layer 2
+
+
+                      ...
+
+
+
+
+                                                             ...
+
+
+
+
+                                                                                                    ...
+
+
+
+
+                                                                                                                                           ...
+                                                                                                                                                            4x WSE-3
+                                                                                                                                                            176GB of SRAM
+Naturally scales to multiple wafers
+• Models that require more memory are mapped to multiple wafers
+• Keep almost all high communication on wafer, using internal high bandwidth fabric
+• Transfer only activations between wafers, requiring relatively lower bandwidth
+• Using CS-3 low latency RDMA over Ethernet interconnect between systems
+
+                                                              Latency:                                 Bandwidth:
+                                                              CS-3 IO is <5us                          CS-3 IO is 1.2Tbps
+                                                              4 hops required                          100Gbps required
+                                                              <1% impact to latency                    <10% of available
+
+
+                                                                                                                                                              Llama3.1-70B
+                                                                                                                                                              70 billion parameters
+                                                                                                                                                              140 GB of memory (FP16)
+                                        Layer 21
+
+
+
+
+                                                                     Layer 40
+                             Layer 20
+
+
+
+
+                                                   Layer 22
+
+
+
+
+                                                                                Layer 41
+
+
+                                                                                           Layer 42
+
+
+
+
+                                                                                                            Layer 60
+
+
+
+                                                                                                                       Layer 61
+
+
+                                                                                                                                  Layer 62
+
+
+
+
+                                                                                                                                                   Layer 80
+   Layer 1
+
+
+             Layer 2
+
+
+                       ...
+
+
+
+
+                                                               ...
+
+
+
+
+                                                                                                      ...
+
+
+
+
+                                                                                                                                             ...
+                                                                                                                                                              4x WSE-3
+                                                                                                                                                              176GB of SRAM
+High Throughput
+The nasty GPU latency vs. throughput tradeoff
+
+GPUs are designed for high throughput                              Llama 70B Throughput vs. Single User Speed
+                                                                      128 Prompt Tokens, 20 Output Tokens
+• High throughput requires high batch size
+                                                         3,000                                                                                    GPUs
+• Batch size = concurrent users                                                                batch=8                                            cannot
+• But high batch size results in worse latency                                                                                                    play here
+
+Latency is critical in generative inference              2,000
+
+• Latency = single user speed                       Throughput
+                                                  prompt+output                                                       batch=4
+• Better latency enables better user experience       token/s
+                                                         1,000
+• Better latency enables agentic workflows                                                                                              batch=2
+
+The GPU latency vs. throughput tradeoff                                                                                                           batch=1
+
+• Single user speed low to start, even at low batch         0
+• To achieve higher throughput requires higher                   300                     350              400                                        450
+                                                                                   Single user prompt+output token/s
+  batch, resulting in even lower single user speed
+                                                                                                      DGX-H100
+                                                             Source: Nvidia published Nemo results
+                                                             https://docs.nvidia.com/nemo-framework/user-guide/latest/performance/llama.html
+Cerebras enables low latency and high throughput
+
+More than enough memory bandwidth for
+single user enables high multi-user throughput
+                                                      Layer 1   Layer 2   Layer 3   Layer 4
+• Single user is using only a fraction of the total
+  memory bandwidth
+• We can use the extra bandwidth to support
+  multiple users
+                                                         1
+Cerebras enables low latency and high throughput
+
+More than enough memory bandwidth for
+single user enables high multi-user throughput
+                                                      Layer 1   Layer 2   Layer 3   Layer 4
+• Single user is using only a fraction of the total
+  memory bandwidth
+• We can use the extra bandwidth to support
+  multiple users
+• Additional users all run in parallel                   2        1
+
+• Each accessing the model simultaneously
+Cerebras enables low latency and high throughput
+
+More than enough memory bandwidth for
+single user enables high multi-user throughput
+                                                      Layer 1   Layer 2   Layer 3   Layer 4
+• Single user is using only a fraction of the total
+  memory bandwidth
+• We can use the extra bandwidth to support
+  multiple users
+• Additional users all run in parallel                   3         2         1
+
+• Each accessing the model simultaneously
+• Every user gets full performance
+• All pipe stages to run at the same time
+Cerebras enables low latency and high throughput
+
+More than enough memory bandwidth for
+single user enables high multi-user throughput
+                                                      Layer 1   Layer 2   Layer 3   Layer 4
+• Single user is using only a fraction of the total
+  memory bandwidth
+• We can use the extra bandwidth to support
+  multiple users
+• Additional users all run in parallel                   4         3         2         1
+
+• Each accessing the model simultaneously
+• Every user gets full performance
+• All pipe stages to run at the same time
+
+Full pipeline model parallelism
+on single chip
+High performance prompt processing
+
+Prompt tokens can be processed in parallel
+• Prompt is known upfront so no need to wait for   Layer 1   Layer 2   Layer 3   Layer 4
+  full pipeline execution for next token
+                                                      1
+High performance prompt processing
+
+Prompt tokens can be processed in parallel
+• Prompt is known upfront so no need to wait for   Layer 1   Layer 2   Layer 3   Layer 4
+  full pipeline execution for next token
+• Run multiple single user prompt tokens in the       1
+  same pipe stages
+High performance prompt processing
+
+Prompt tokens can be processed in parallel
+• Prompt is known upfront so no need to wait for   Layer 1   Layer 2   Layer 3   Layer 4
+  full pipeline execution for next token
+• Run multiple single user prompt tokens in the                 1
+  same pipe stages
+• Run multiple single user prompt tokens in
+  multiple pipe stages
+High performance prompt processing
+
+Prompt tokens can be processed in parallel
+• Prompt is known upfront so no need to wait for   Layer 1   Layer 2   Layer 3   Layer 4
+  full pipeline execution for next token
+• Run multiple single user prompt tokens in the       2                   1
+  same pipe stages
+• Run multiple single user prompt tokens in
+  multiple pipe stages
+• Can achieve higher single user prompt speed
+  using empty pipe stages when fewer users
+High performance prompt processing
+
+Prompt tokens can be processed in parallel
+• Prompt is known upfront so no need to wait for   Layer 1   Layer 2   Layer 3   Layer 4
+  full pipeline execution for next token
+• Run multiple single user prompt tokens in the       3         2                   1
+  same pipe stages
+• Run multiple single user prompt tokens in
+  multiple pipe stages
+• Can achieve higher single user prompt speed
+  using empty pipe stages when fewer users
+
+
+
+Flexible faster prompt processing
+driving maximum throughput
+   The latency vs. throughput tradeoff
+
+                 Llama 70B Throughput vs. Single User Speed
+                    128 Prompt Tokens, 20 Output Tokens
+       3,000                                                  GPUs
+                                batch=8                       cannot
+                                                              play here
+
+        2,000
+  Throughput
+prompt+output                                batch=4
+                                                                            Where is Cerebras on this graph?
+    token/s
+
+       1,000
+                                                        batch=2
+
+                                                                  batch=1
+
+           0
+               300             350              400                  450
+                         Single user prompt+output token/s
+
+                                    DGX-H100
+Zoom out 10x because Cerebras is so much faster…
+
+
+
+
+                               Where is Cerebras on this graph?
+Zoom out 10x because Cerebras is so much faster…
+
+
+
+
+                               Where is Cerebras on this graph?
+   Wafer-scale architecture enables
+   highest single user speed and high throughput
+                                       Llama70B Throughput vs. Single User Speed
+                                          128 Prompt Tokens, 20 Output Tokens
+      75,000                                                                                                                        With these throughput
+                                                                                                                                    techniques, we expect
+                                                                                                       batch=32
+
+
+                                                                                                                                    20-40x higher throughput
+      50,000
+  Throughput
+                                                                                                            batch=16
+prompt+output                                                                                                                       5-20x single user speed
+    token/s
+      25,000                                                                                                  batch=8
+                                                                                                                                    lower cost per token
+                                                                                                                  batch=4
+                             batch=8
+                                 batch=4                                                                          batch=2
+                                   batch=2                                                                        batch=1
+           0                          batch=1
+               256                             512                     1,024              2,048                             4,096
+                                                        Single user prompt+output token/s
+
+                                                              DGX-H100                      Cerebras
+          Source: Nvidia published Nemo results
+          https://docs.nvidia.com/nemo-framework/user-guide/latest/performance/llama.html
+And this is just the beginning…
+We are already working on many techniques to improve further:
+
+
+   Technique                      Speed                   Footprint & Throughput
+
+   Speculative decoding             ✓
+   KV cache optimizations                                          ✓
+   Quantization                     ✓                              ✓
+   Sparsity                         ✓                              ✓
+   More to come…                    ✓                              ✓
+
+We are continually improving performance
+and supporting larger models everyday
+Cerebras Inference Service
+Cerebras Inference Service Launching Today!
+      Go to inference.cerebras.ai to try it out!
+Cerebras Inference Service Launching Today!
+        Llama3.1-8B                   Llama3.1-70B           Coming Soon
+
+   1,800 tokens/s                 450 tokens/s           Llama-405B
+                                                         Mistral Large 2
+   Free tier                      Free tier
+                                                         Cohere Command R
+   30 requests/m                  30 requests/m
+                                              f                      f
+   1M daily token limit           1M daily token limit   Whisper
+                                                         Custom fine-tunes
+   Paid tier                      Paid tier
+   10¢ per M tokens               60¢ per M tokens
+
+
+
+
+                                inference.cerebras.ai
+                          to experience the GPU impossible
+Thank you
+
