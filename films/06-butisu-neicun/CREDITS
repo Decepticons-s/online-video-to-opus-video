@@ -1,0 +1,30 @@
+不提速的内存 · CREDITS
+(the sixth sheet of 另一颗芯, after 不算的光 ../05-busuan-guang; 1080×1920)
+
+Picture, animation, titles and score: original, made in code for this film. No footage, image or sound from the videos below is used.
+No company logo or real product appearance is drawn; the roads, the interposer, the memory tower and the wafers are schematic drawings.
+
+Content references (ideas and facts retold in the film's own words; see ../../runs/hbm/brief.md and FACTS.md):
+- 大刘科普《能卡住英伟达的脖子？深度解析AI时代「存力」技术——HBM！》, https://www.youtube.com/watch?v=f1m7gWyQ9Pw
+- Redknot-乔红《用最好的动画为你讲解--HBM的原理》, https://www.youtube.com/watch?v=yF2BY8kQfyo
+- OneChipTW《AI 晶片為什麼非用 HBM 不可？》, https://www.youtube.com/watch?v=9XzrmwRvSZQ
+- Primary sources for the on-screen facts (Samsung, JEDEC, Micron, O'Connor et al. MICRO 2017, TrendForce): FACTS.md
+
+Fonts (all SIL Open Font License 1.1, files and licences in fonts/):
+- Zhuque Fangsong 朱雀仿宋 v0.212 (TrionesType / Zhejiang JadeFoci), https://github.com/TrionesType/zhuque, subset to the characters used
+- Architects Daughter (Kimberly Geswein), via Google Fonts
+- B612 (Airbus / Intactile Design), via Google Fonts
+
+Voice:
+- Narration synthesised with Microsoft's neural voice zh-CN-YunyangNeural through the edge-tts client (https://github.com/rany2/edge-tts, an online service).
+  The voice itself is Microsoft's and is used under Microsoft's terms for that service; it is not covered by an open licence.
+  Before publishing commercially, re-voice with a voice you have the rights to (your own recording, or Kokoro: core/tts/tts.py).
+
+Music and sound:
+- Samples (CC0): VS Chamber Orchestra: Community Edition (Versilian Studios), Versilian Community Sample Library (Versilian Studios)
+  instruments used: xylophone, marimba, harp, vibraphone, glockenspiel, tubular bells (VCSL); organ, clarinet, oboe, horn, bassoon,
+  violins, violas, cellos, double bass (sustained, pizzicato), timpani (VSCO 2 CE)
+- Foley and room tone: synthesised in code (mix.py)
+
+Speech check: faster-whisper (MIT) with the Whisper "small" model (MIT).
+Toolkit: Lemo-Opuscar (MIT), Blueprint style; draw.js and paper.js and the foley recipes in mix.py adapted from its demo (via 另一颗芯).

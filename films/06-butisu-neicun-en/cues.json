@@ -1,0 +1,92 @@
+[
+ {
+  "id": "L1",
+  "t0": 0.667,
+  "t1": 7.15,
+  "text": "A chip gets its data over wires.\nThis one carries thirty-two billion bits a second."
+ },
+ {
+  "id": "L3",
+  "t0": 8,
+  "t1": 11.395,
+  "text": "Each wire next door runs at a quarter of that speed."
+ },
+ {
+  "id": "L4",
+  "t0": 12.667,
+  "t1": 15.936,
+  "text": "Slower wires. So why does more get through?"
+ },
+ {
+  "id": "L5",
+  "t0": 16.667,
+  "t1": 24.837,
+  "text": "On the left, graphics memory: 32 wires.\nOn the right, HBM for AI chips: 2,048."
+ },
+ {
+  "id": "L7",
+  "t0": 26,
+  "t1": 33.849,
+  "text": "A quarter of the speed, 64 times the wires.\nThat's 2 terabytes a second per stack: 16 times the left."
+ },
+ {
+  "id": "L9",
+  "t0": 35.333,
+  "t1": 38.699,
+  "text": "But a circuit board can't fit that many wires."
+ },
+ {
+  "id": "L10",
+  "t0": 39.333,
+  "t1": 47.025,
+  "text": "So a sheet of silicon goes underneath, with wires packed far tighter.\nAnd the memory moves in, right beside the chip."
+ },
+ {
+  "id": "L12",
+  "t0": 47.667,
+  "t1": 51.716,
+  "text": "Space is tight there. More capacity? Build up."
+ },
+ {
+  "id": "L13",
+  "t0": 52.333,
+  "t1": 59.105,
+  "text": "Each memory die is ground down to tens of microns,\ndrilled with thousands of holes, and filled with copper."
+ },
+ {
+  "id": "L15",
+  "t0": 59.333,
+  "t1": 62.058,
+  "text": "Twelve floors, wired straight through."
+ },
+ {
+  "id": "L16",
+  "t0": 70.333,
+  "t1": 75.32,
+  "text": "Shorter trips, too. Nvidia's math: under a third of the energy per bit."
+ },
+ {
+  "id": "L17",
+  "t0": 78.333,
+  "t1": 82.332,
+  "text": "The price: the taller the tower, the harder it is to cool."
+ },
+ {
+  "id": "L18",
+  "t0": 82.667,
+  "t1": 90.283,
+  "text": "Micron says the same capacity takes three times the wafers.\nWafers spent on towers don't become ordinary memory."
+ },
+ {
+  "id": "L20",
+  "t0": 90.333,
+  "t1": 92.877,
+  "text": "That's one reason your RAM costs more."
+ },
+ {
+  "id": "L21",
+  "t0": 99.333,
+  "t1": 102.33,
+  "text": "It doesn't run faster. It runs wider."
+ }
+]
