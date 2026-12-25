@@ -353,7 +353,7 @@ if msr != SR: mus = soxr.resample(mus, msr, SR)
 M = np.zeros((N, 2)); M[:min(N, len(mus))] = mus[:N]
 duck = np.ones(N)
 for a, b in spans:
-    i0, i1 = int((a - .15) * SR), int((b + .25) * SR); duck[max(0, i0):i1] = .3
+    i0, i1 = int((a - .15) * SR), int((b + .25) * SR); duck[max(0, i0):i1] = .24
 duck = uniform_filter1d(duck, int(.25 * SR))
 M *= duck[:, None]
 fxd = 1 - (1 - duck) * 1.07         # foley drops to about a quarter under the voice (pen noise masks Chinese initials)

@@ -1,0 +1,65 @@
+1
+00:00:00,667 --> 00:00:07,150
+A chip gets its data over wires.
+This one carries thirty-two billion bits a second.
+
+2
+00:00:08,000 --> 00:00:11,395
+Each wire next door runs at a quarter of that speed.
+
+3
+00:00:12,667 --> 00:00:15,936
+Slower wires. So why does more get through?
+
+4
+00:00:16,667 --> 00:00:24,837
+On the left, graphics memory: 32 wires.
+On the right, HBM for AI chips: 2,048.
+
+5
+00:00:26,000 --> 00:00:33,849
+A quarter of the speed, 64 times the wires.
+That's 2 terabytes a second per stack: 16 times the left.
+
+6
+00:00:35,333 --> 00:00:38,699
+But a circuit board can't fit that many wires.
+
+7
+00:00:39,333 --> 00:00:47,025
+So a sheet of silicon goes underneath, with wires packed far tighter.
+And the memory moves in, right beside the chip.
+
+8
+00:00:47,667 --> 00:00:51,716
+Space is tight there. More capacity? Build up.
+
+9
+00:00:52,333 --> 00:00:59,105
+Each memory die is ground down to tens of microns,
+drilled with thousands of holes, and filled with copper.
+
+10
+00:00:59,333 --> 00:01:02,058
+Twelve floors, wired straight through.
+
+11
+00:01:10,333 --> 00:01:15,320
+Shorter trips, too. Nvidia's math: under a third of the energy per bit.
+
+12
+00:01:18,333 --> 00:01:22,332
+The price: the taller the tower, the harder it is to cool.
+
+13
+00:01:22,667 --> 00:01:30,283
+Micron says the same capacity takes three times the wafers.
+Wafers spent on towers don't become ordinary memory.
+
+14
+00:01:30,333 --> 00:01:32,877
+That's one reason your RAM costs more.
+
+15
+00:01:39,333 --> 00:01:42,330
+It doesn't run faster. It runs wider.

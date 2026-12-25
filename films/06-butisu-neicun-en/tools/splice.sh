@@ -9,7 +9,7 @@ set -e
 HERE=$(cd "$(dirname "$0")/.." && pwd)
 FPS=24; W="$HERE/out/.splice"; rm -rf "$W"; mkdir -p "$W"
 ENC="-an -r $FPS -c:v libx264 -preset medium -crf 14 -pix_fmt yuv420p -threads 2"
-count() { ffprobe -v error -count_frames -select_streams v -show_entries stream=nb_read_frames -of csv=p=0 "$1"; }
+count() { ffprobe -v error -count_frames -select_streams v -show_entries stream=nb_read_frames -of csv=p=0 "$1" | tr -dc '0-9'; }
 TOTAL=$(count "$HERE/out/video.mp4")
 piece() {   # source, first frame, end frame (exclusive) → next piece
   i=$((i + 1)); f=$(printf '%s/p%02d.mp4' "$W" $i)

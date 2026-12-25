@@ -47,15 +47,15 @@ export function buildEV() {
   // the hook: packets on one wire, eight a second; then the wide road, a murmur
   ev(0, 'pulses', { d: T(11.5), v: .7, rate: 8 });
   ev(tb(HIT.road), 'stitchrun', { d: T(4), v: .5 }); ev(tb(HIT.road + 1), 'murmur', { d: T(4.6), v: .7 });
-  ev(tb(HIT.header), 'letter', { d: d('L4') * .8, v: .3, pan: -.2 }); ev(tb(HIT.header) + d('L4') * .8 + .1, 'pen', { d: .5, v: .5 });
+  ev(tb(HIT.header), 'letter', { d: d('L4') * .3, v: .3, pan: -.2 }); ev(tb(HIT.header) + d('L4') * .3 + .1, 'pen', { d: .5, v: .5 });
   ev(tb(HIT.fig1), 'letter', { d: .6, v: .2, pan: -.3 });
   ['labL', 'spdL'].forEach(k => ev(tb(HIT[k]), 'letter', { d: .6, v: .1, pan: -.4 })); ['labR', 'spdR'].forEach(k => ev(tb(HIT[k]), 'letter', { d: .6, v: .1, pan: .4 }));
   ev(tb(HIT.fill), 'fillup', { d: T(HIT.full - HIT.fill), v: .55 }); ev(tb(HIT.full), 'thunk', {}); ev(tb(HIT.sum), 'letter', { d: .7, v: .1 }); ev(tb(HIT.full + .3), 'letter', { d: .4, v: .25, pan: .3 });
   // FIG. 2
-  ev(tb(HIT.board), 'pen', { d: .9, v: .5 }); for (let k = 0; k < 14; k++) ev(tb(HIT.traces) + k * T(.13), 'pen', { d: .12, v: .35, pan: -.2 });
+  ev(tb(HIT.board), 'pen', { d: .9, v: .5 }); for (let k = 0; k < 14; k++) ev(tb(HIT.traces) + k * T(.13), 'pen', { d: .12, v: .17, pan: -.2 });
   ev(tb(HIT.strike), 'strike', { v: .7 }); ev(tb(HIT.strike + .6), 'strike', { v: .7 }); ev(tb(HIT.erase), 'erase', { d: T(1), v: .5 });
   ev(tb(HIT.sheet), 'slide', { d: T(1.6), v: .7 }); ev(tb(HIT.sheet + 1.6), 'clack', { v: .6 }); ev(tb(HIT.sheetLab), 'letter', { d: .6, v: .1, pan: -.3 });
-  ev(tb(HIT.move), 'slide', { d: T(1.2), v: .5, pan: -.3 }); ev(tb(HIT.move + 1.2), 'clack', { v: .8 }); ev(tb(HIT.fine), 'stitchrun', { d: T(1.4), v: .4 }); ev(tb(HIT.fineLab), 'letter', { d: .6, v: .15 }); ev(tb(HIT.fine + 1), 'murmur', { d: T(2.4), v: .5 });
+  ev(tb(HIT.move), 'slide', { d: T(1.2), v: .25, pan: -.3 }); ev(tb(HIT.move + 1.2), 'clack', { v: .8 }); ev(tb(HIT.fine), 'stitchrun', { d: T(1.4), v: .20 }); ev(tb(HIT.fineLab), 'letter', { d: .6, v: .07 }); ev(tb(HIT.fine + 1), 'murmur', { d: T(2.4), v: .5 });
   // FIG. 3
   ev(tb(HIT.base), 'pen', { d: .9, v: .5 }); ev(tb(HIT.base + 1.2), 'drop', { v: .5 }); ev(tb(HIT.up), 'pen', { d: .8, v: .4 }); ev(tb(HIT.die), 'pen', { d: .5, v: .4 });
   ev(tb(HIT.thin), 'grind', { d: T(2.6), v: .5 }); ev(tb(HIT.thinLab), 'letter', { d: .6, v: .12 });
@@ -86,7 +86,7 @@ export function renderFilm(t, opt = {}) {
   setCam({ x: c.x, y: c.y + bump / c.z, z: c.z, r: 0 });
   clear(); proj.k = 0;
   border(1);
-  header(t, T(HIT.header - .25), (DURS.L4 || 2.5) * .5);
+  header(t, T(HIT.header - .25), (DURS.L4 || 2.5) * .3);
   answer(t, T(HIT.answer), (DURS.L21 || 2.2) * .75);
   notes(VO.map(v => [lineText(v.id), clamp((t - T(v.b) - .2) / 1.4)]), 1);
   sources(SOURCES.map(s => sb(t, s.b, s.b + 2)), 1);

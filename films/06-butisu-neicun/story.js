@@ -32,7 +32,7 @@ export const FLOORS = Array.from({ length: 12 }, (_, k) => 88.5 + (k < 4 ? k : k
 export const HIT = {
   road: 12, chip1: 9, header: 18.5,
   fig1: 24.25, labL: 25, labR: 31, spdL: 39, spdR: 40.25, fill: 44.5, full: 50, sum: 47,
-  fig2: 52, board: 52.25, traces: 52.75, strike: 54.75, erase: 58.5, sheet: 59.25, sheetLab: 61.5, move: 65.75, fine: 66.75, fineLab: 66.25,
+  fig2: 52, board: 52.25, traces: 52.75, strike: 54.75, erase: 58.5, sheet: 59.25, sheetLab: 61.5, move: 65.75, fine: 66.75, fineLab: 65.5,
   fig3: 70.5, base: 70.75, up: 73, die: 77.75, thin: 79, thinLab: 79, holes: 83.5, copper: 86,
   close: 98, pour: 98.5, kick: 100.5, settle: 104, floorsLab: 105.25, pj: 107.5,
   dimmer: 114, heat: 117.5, heatLab: 117.25,
