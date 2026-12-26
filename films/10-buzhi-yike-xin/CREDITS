@@ -1,0 +1,30 @@
+不止一颗芯 · CREDITS
+(the tenth and last sheet of 另一颗芯, after 不用镜头的相机 ../09-buyong-jingtou; 1080×1920)
+
+Picture, animation, titles and score: original, made in code for this film. No footage, image or sound from the videos below is used.
+No company logo or real product appearance is drawn; the phone, the racks, the chips and the road are schematic drawings.
+
+Content references (ideas and facts retold in the film's own words; see ../../runs/journey/brief.md and FACTS.md):
+- 浅若解说《问一次AI耗多少水？答案可能出乎你意料》, https://www.youtube.com/watch?v=zKoWAvL9lmM
+- PWE Studio《问 AI 一句话，电表转了多少？—— 从按下发送，到电表转盘》, https://www.youtube.com/watch?v=pTMOONTxCzA
+- The first nine sheets of this series, and their FACTS.md
+- Primary sources for the new facts (Google, OpenAI, JEDEC): FACTS.md
+
+Fonts (all SIL Open Font License 1.1, files and licences in fonts/):
+- Zhuque Fangsong 朱雀仿宋 v0.212 (TrionesType / Zhejiang JadeFoci), https://github.com/TrionesType/zhuque, subset to the characters used
+- Architects Daughter (Kimberly Geswein), via Google Fonts
+- B612 (Airbus / Intactile Design), via Google Fonts
+
+Voice:
+- Narration synthesised with Microsoft's neural voice zh-CN-YunyangNeural through the edge-tts client (https://github.com/rany2/edge-tts, an online service).
+  The voice itself is Microsoft's and is used under Microsoft's terms for that service; it is not covered by an open licence.
+  Before publishing commercially, re-voice with a voice you have the rights to (your own recording, or Kokoro: core/tts/tts.py).
+
+Music and sound:
+- Samples (CC0): VS Chamber Orchestra: Community Edition (Versilian Studios), Versilian Community Sample Library (Versilian Studios)
+  instruments used: harp, marimba, vibraphone, glockenspiel, tubular bells (VCSL); clarinet, oboe, bassoon, horn,
+  violins, violas, cellos (sustained, pizzicato), double bass pizzicato, timpani (VSCO 2 CE)
+- Foley and room tone: synthesised in code (mix.py)
+
+Speech check: faster-whisper (MIT) with the Whisper "small" model (MIT).
+Toolkit: Lemo-Opuscar (MIT), Blueprint style; draw.js and paper.js and the foley recipes in mix.py adapted from its demo (via 另一颗芯).

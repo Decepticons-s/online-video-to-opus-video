@@ -1,0 +1,376 @@
+{
+ "bpm": 108,
+ "beat": 0.5555555555555556,
+ "dur": 107.7778,
+ "end": 184,
+ "sec": {
+  "hook": [
+   0,
+   16
+  ],
+  "question": [
+   16,
+   23
+  ],
+  "light": [
+   23,
+   38.5
+  ],
+  "gulp": [
+   38.5,
+   57.5
+  ],
+  "words": [
+   57.5,
+   73
+  ],
+  "ways": [
+   73,
+   87
+  ],
+  "print": [
+   87,
+   97.5
+  ],
+  "water": [
+   97.5,
+   107
+  ],
+  "power": [
+   107,
+   115
+  ],
+  "road": [
+   115,
+   131
+  ],
+  "sil1": [
+   131,
+   134
+  ],
+  "cost": [
+   134,
+   167.5
+  ],
+  "sil2": [
+   167.5,
+   170.5
+  ],
+  "answer": [
+   170.5,
+   184
+  ],
+  "end": [
+   184,
+   194
+  ]
+ },
+ "hit": {
+  "type": 0.1,
+  "send": 7,
+  "dots": 8.2,
+  "header": 16.25,
+  "s1": 23.2,
+  "fiber": 24,
+  "fig2": 30,
+  "hall": 30.4,
+  "wake": 31.2,
+  "s2": 37.2,
+  "fig3": 39,
+  "gpu": 39.2,
+  "gulp": 41.5,
+  "read": 43,
+  "mem": 46.5,
+  "wires": 49.5,
+  "wlab": 52,
+  "words": 58,
+  "one": 60.5,
+  "haul": 65.3,
+  "slow": 65.8,
+  "s3": 71.6,
+  "fig4": 73.6,
+  "way1": 74.3,
+  "way2": 78,
+  "way3": 81,
+  "s4": 85.8,
+  "fig5": 87.6,
+  "mirrors": 88,
+  "print": 91,
+  "s5": 96,
+  "fig6": 98,
+  "chipw": 98.5,
+  "pipe": 100,
+  "away": 102,
+  "s6": 106,
+  "fig7": 107.4,
+  "jag": 108,
+  "box": 109.6,
+  "flat": 110.5,
+  "s7": 113.6,
+  "names": 118.5,
+  "settle": 129.5,
+  "fig8": 135,
+  "big": 141,
+  "tv": 148,
+  "drops": 151.5,
+  "many": 158,
+  "count": 161,
+  "home": 170.5,
+  "answer": 172,
+  "reply": 177.6,
+  "stamp": 178.6
+ },
+ "vo": [
+  {
+   "id": "L1",
+   "t": 0.8333,
+   "d": 2.165
+  },
+  {
+   "id": "L2",
+   "t": 4.1667,
+   "d": 3.732
+  },
+  {
+   "id": "L3",
+   "t": 9.1667,
+   "d": 2.537
+  },
+  {
+   "id": "L4",
+   "t": 13.0556,
+   "d": 3.418
+  },
+  {
+   "id": "L5",
+   "t": 17.7778,
+   "d": 1.966
+  },
+  {
+   "id": "L6",
+   "t": 21.9444,
+   "d": 2.324
+  },
+  {
+   "id": "L7",
+   "t": 25.8333,
+   "d": 5.152
+  },
+  {
+   "id": "L8",
+   "t": 32.2222,
+   "d": 2.19
+  },
+  {
+   "id": "L9",
+   "t": 36.1111,
+   "d": 3.054
+  },
+  {
+   "id": "L10",
+   "t": 41.1111,
+   "d": 5.228
+  },
+  {
+   "id": "L11",
+   "t": 48.8889,
+   "d": 4.082
+  },
+  {
+   "id": "L12",
+   "t": 54.7222,
+   "d": 3.503
+  },
+  {
+   "id": "L13",
+   "t": 60,
+   "d": 2.806
+  },
+  {
+   "id": "L14",
+   "t": 75,
+   "d": 5.69
+  },
+  {
+   "id": "L15",
+   "t": 81.9444,
+   "d": 3.62
+  },
+  {
+   "id": "L16",
+   "t": 86.9444,
+   "d": 5.416
+  },
+  {
+   "id": "L17",
+   "t": 95.5556,
+   "d": 1.804
+  }
+ ],
+ "cues": [
+  {
+   "id": "L1",
+   "t0": 0.8333,
+   "t1": 3.8483,
+   "text": "You ask an AI: will it rain tomorrow?",
+   "box": [
+    60,
+    210
+   ]
+  },
+  {
+   "id": "L2",
+   "t0": 4.1667,
+   "t1": 8.7487,
+   "text": "It answers right away. But in that moment, your words went a long way.",
+   "box": [
+    60,
+    210
+   ]
+  },
+  {
+   "id": "L3",
+   "t0": 9.1667,
+   "t1": 12.553700000000001,
+   "text": "One short answer. How many chips does it take?",
+   "box": null
+  },
+  {
+   "id": "L4",
+   "t0": 13.0556,
+   "t1": 17.323600000000003,
+   "text": "First they turn into light, and race down a fiber to a data center.",
+   "box": [
+    60,
+    210
+   ]
+  },
+  {
+   "id": "L5",
+   "t0": 17.7778,
+   "t1": 20.5938,
+   "text": "Inside, rows of chips are waiting.",
+   "box": [
+    60,
+    210
+   ]
+  },
+  {
+   "id": "L6",
+   "t0": 21.9444,
+   "t1": 25.1184,
+   "text": "A GPU reads your whole question in one go.",
+   "box": [
+    60,
+    210
+   ]
+  },
+  {
+   "id": "L7",
+   "t0": 25.8333,
+   "t1": 31.835300000000004,
+   "text": "The model sits next door, in towers of memory. Two thousand wires each, all working at once.",
+   "box": [
+    60,
+    210
+   ]
+  },
+  {
+   "id": "L8",
+   "t0": 32.2222,
+   "t1": 35.2622,
+   "text": "The answer has to be written one word at a time.",
+   "box": [
+    60,
+    210
+   ]
+  },
+  {
+   "id": "L9",
+   "t0": 36.1111,
+   "t1": 40.015100000000004,
+   "text": "And the slow part is often not the math. It's the moving.",
+   "box": [
+    60,
+    210
+   ]
+  },
+  {
+   "id": "L10",
+   "t0": 41.1111,
+   "t1": 47.1891,
+   "text": "So some spread the model across the chip. Some never cut the wafer. Some let the current do the math.",
+   "box": [
+    60,
+    210
+   ]
+  },
+  {
+   "id": "L11",
+   "t0": 48.8889,
+   "t1": 53.8209,
+   "text": "The most advanced chips are printed by a beam of light, bouncing from mirror to mirror.",
+   "box": [
+    60,
+    210
+   ]
+  },
+  {
+   "id": "L12",
+   "t0": 54.7222,
+   "t1": 59.0752,
+   "text": "They run hot, so water carries the heat away, trip after trip.",
+   "box": [
+    60,
+    210
+   ]
+  },
+  {
+   "id": "L13",
+   "t0": 60,
+   "t1": 63.656,
+   "text": "They draw power in step, so something has to smooth it out.",
+   "box": [
+    60,
+    210
+   ]
+  },
+  {
+   "id": "L14",
+   "t0": 75,
+   "t1": 81.53999999999999,
+   "text": "All of that, for one question. How much power? Google measured it: 0.24 watt-hours.",
+   "box": [
+    60,
+    210
+   ]
+  },
+  {
+   "id": "L15",
+   "t0": 81.9444,
+   "t1": 86.4144,
+   "text": "Less than nine seconds of TV. And about five drops of water.",
+   "box": [
+    60,
+    210
+   ]
+  },
+  {
+   "id": "L16",
+   "t0": 86.9444,
+   "t1": 93.21039999999999,
+   "text": "But ChatGPT alone was answering two and a half billion questions a day, in 2025.",
+   "box": [
+    60,
+    210
+   ]
+  },
+  {
+   "id": "L17",
+   "t0": 95.5556,
+   "t1": 97.9596,
+   "text": "Not one chip. A whole road.",
+   "box": null
+  }
+ ]
+}

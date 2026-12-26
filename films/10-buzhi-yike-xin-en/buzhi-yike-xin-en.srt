@@ -1,0 +1,67 @@
+1
+00:00:00,833 --> 00:00:03,848
+You ask an AI: will it rain tomorrow?
+
+2
+00:00:04,167 --> 00:00:08,749
+It answers right away. But in that moment, your words went a long way.
+
+3
+00:00:09,167 --> 00:00:12,554
+One short answer. How many chips does it take?
+
+4
+00:00:13,056 --> 00:00:17,324
+First they turn into light, and race down a fiber to a data center.
+
+5
+00:00:17,778 --> 00:00:20,594
+Inside, rows of chips are waiting.
+
+6
+00:00:21,944 --> 00:00:25,118
+A GPU reads your whole question in one go.
+
+7
+00:00:25,833 --> 00:00:31,835
+The model sits next door, in towers of memory. Two thousand wires each, all working at once.
+
+8
+00:00:32,222 --> 00:00:35,262
+The answer has to be written one word at a time.
+
+9
+00:00:36,111 --> 00:00:40,015
+And the slow part is often not the math. It's the moving.
+
+10
+00:00:41,111 --> 00:00:47,189
+So some spread the model across the chip. Some never cut the wafer. Some let the current do the math.
+
+11
+00:00:48,889 --> 00:00:53,821
+The most advanced chips are printed by a beam of light, bouncing from mirror to mirror.
+
+12
+00:00:54,722 --> 00:00:59,075
+They run hot, so water carries the heat away, trip after trip.
+
+13
+00:01:00,000 --> 00:01:03,656
+They draw power in step, so something has to smooth it out.
+
+14
+00:01:15,000 --> 00:01:21,540
+All of that, for one question. How much power? Google measured it: 0.24 watt-hours.
+
+15
+00:01:21,944 --> 00:01:26,414
+Less than nine seconds of TV. And about five drops of water.
+
+16
+00:01:26,944 --> 00:01:33,210
+But ChatGPT alone was answering two and a half billion questions a day, in 2025.
+
+17
+00:01:35,556 --> 00:01:37,960
+Not one chip. A whole road.

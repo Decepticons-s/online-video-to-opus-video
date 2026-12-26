@@ -1,0 +1,70 @@
+[
+ {
+  "id": "L1",
+  "text": "You ask an AI: will it rain tomorrow?"
+ },
+ {
+  "id": "L2",
+  "text": "It answers right away. But in that moment, your words went a long way."
+ },
+ {
+  "id": "L3",
+  "text": "One short answer. How many chips does it take?"
+ },
+ {
+  "id": "L4",
+  "text": "First they turn into light, and race down a fiber to a data center."
+ },
+ {
+  "id": "L5",
+  "text": "Inside, rows of chips are waiting."
+ },
+ {
+  "id": "L6",
+  "text": "A GPU reads your whole question in one go."
+ },
+ {
+  "id": "L7",
+  "text": "The model sits next door, in towers of memory. Two thousand wires each, all working at once."
+ },
+ {
+  "id": "L8",
+  "text": "The answer has to be written one word at a time."
+ },
+ {
+  "id": "L9",
+  "text": "And the slow part is often not the math. It's the moving."
+ },
+ {
+  "id": "L10",
+  "text": "So some spread the model across the chip. Some never cut the wafer. Some let the current do the math."
+ },
+ {
+  "id": "L11",
+  "text": "The most advanced chips are printed by a beam of light, bouncing from mirror to mirror."
+ },
+ {
+  "id": "L12",
+  "text": "They run hot, so water carries the heat away, trip after trip."
+ },
+ {
+  "id": "L13",
+  "text": "They draw power in step, so something has to smooth it out."
+ },
+ {
+  "id": "L14",
+  "text": "All of that, for one question. How much power? Google measured it: 0.24 watt-hours."
+ },
+ {
+  "id": "L15",
+  "text": "Less than nine seconds of TV. And about five drops of water."
+ },
+ {
+  "id": "L16",
+  "text": "But ChatGPT alone was answering two and a half billion questions a day, in 2025."
+ },
+ {
+  "id": "L17",
+  "text": "Not one chip. A whole road."
+ }
+]

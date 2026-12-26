@@ -53,6 +53,7 @@ $P brief runs/yashan --question "…"                # 在普通终端里运行�
 | `films/07-bubing-de-shui/` | 不冰的水（AI-07，竖屏 1080×1920） | `runs/cooling/` | 蓝图 / 工程制图 |
 | `films/08-budou-de-dian/` | 不抖的电（AI-08，竖屏 1080×1920） | `runs/power/` | 蓝图 / 工程制图 |
 | `films/09-buyong-jingtou/` | 不用镜头的相机（AI-09，竖屏 1080×1920） | `runs/euv/` | 蓝图 / 工程制图 |
+| `films/10-buzhi-yike-xin/` | 不止一颗芯（AI-10，竖屏 1080×1920） | `runs/journey/` | 蓝图 / 工程制图 |
 
 英文竖屏版（1080×1920，给 Instagram Reels / TikTok）：每支中文片都有一个 `-en` 工程，故事、节拍、配乐和中文版一样，台词改写成英文（edge-tts `en-US-AndrewNeural`），版面重排成竖的图纸 / 竖构图，字幕放在手机安全区里：
 
@@ -68,6 +69,7 @@ $P brief runs/yashan --question "…"                # 在普通终端里运行�
 | `films/07-bubing-de-shui-en/` | Hot Water, Cool Chips（AI-07） | 不冰的水 |
 | `films/08-budou-de-dian-en/` | Don't Shake the Grid（AI-08） | 不抖的电 |
 | `films/09-buyong-jingtou-en/` | A Camera, No Lens（AI-09） | 不用镜头的相机 |
+| `films/10-buzhi-yike-xin-en/` | Not Just One Chip（AI-10） | 不止一颗芯 |
 
 重建（以第一支为例）：
 
