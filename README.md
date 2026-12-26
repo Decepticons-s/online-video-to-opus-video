@@ -94,4 +94,4 @@ sh films/00-guqi-yashan/build.sh      # 配音 → Whisper 校验 → 配乐 →
 - 用仓库里的风格库：运行 `brief` 时加 `--lib lemo-opuscar`。
 - 更新上游：`git subtree pull --prefix=lemo-opuscar https://github.com/lemomo-ai/lemo-opuscar.git main --squash`。
 - 模型和音色不在 git 里，在 `lemo-opuscar/` 下运行 `sh tools/fetch.sh` 重新下载。
-- 剧照、配音和配乐在本仓库的 Release `local-media-20261221`，在仓库根目录解压 `films-media.tar` 即可还原。
+- 前五集和水墨片的剧照、配音和配乐在本仓库的 Release `local-media-20261221`，在仓库根目录解压 `films-media.tar` 即可还原。第六集的配音、配乐和混音在同一个 Release 的 `films-media-06.tar`，两个成片（`butisu-neicun.mp4`、`butisu-neicun-en.mp4`）也在那里，放回各自的 `films/06-…/` 目录即可。
