@@ -1,0 +1,84 @@
+[
+ {
+  "id": "L1",
+  "text": "This isn't a heartbeat. It's tens of thousands of AI chips, drawing power."
+ },
+ {
+  "id": "L2",
+  "text": "All up together. Then all down together."
+ },
+ {
+  "id": "L3",
+  "text": "There's enough power. So what's wrong?"
+ },
+ {
+  "id": "L4",
+  "text": "To train a big model, the chips all move in step."
+ },
+ {
+  "id": "L5",
+  "text": "They compute together, then stop together to compare answers."
+ },
+ {
+  "id": "L6",
+  "text": "Computing takes full power. Comparing takes far less."
+ },
+ {
+  "id": "L7",
+  "text": "Every few seconds, the load swings by tens of megawatts."
+ },
+ {
+  "id": "L8",
+  "text": "A city doesn't do this. Some lights go on, others go off, and it evens out."
+ },
+ {
+  "id": "L9",
+  "text": "The grid stores very little. What you use has to be made right then."
+ },
+ {
+  "id": "L10",
+  "text": "So when the load shakes, the generators have to push and ease off with it."
+ },
+ {
+  "id": "L11",
+  "text": "It's like pushing a swing. Hit the right rhythm, and it goes higher and higher."
+ },
+ {
+  "id": "L12",
+  "text": "Stopping all at once is trouble too."
+ },
+ {
+  "id": "L13",
+  "text": "In 2024, sixty data centers in Virginia dropped off the grid, almost together."
+ },
+ {
+  "id": "L14",
+  "text": "Fifteen hundred megawatts, gone at once.",
+  "asr": "1500 megawatts, gone at once."
+ },
+ {
+  "id": "L15",
+  "text": "The crude fix: when the chips rest, make them do fake math, and burn the power anyway."
+ },
+ {
+  "id": "L16",
+  "text": "Nvidia's new power supply gives half its space to capacitors."
+ },
+ {
+  "id": "L17",
+  "text": "They fill up in the dips, and give it back at the peaks."
+ },
+ {
+  "id": "L18",
+  "text": "Nvidia says the peak the grid sees drops by thirty percent.",
+  "asr": "Nvidia says the peak the grid sees drops by 30%."
+ },
+ {
+  "id": "L19",
+  "text": "Data centers are adding rows of big batteries, too."
+ },
+ {
+  "id": "L20",
+  "text": "It's not how much. It's all at once."
+ }
+]

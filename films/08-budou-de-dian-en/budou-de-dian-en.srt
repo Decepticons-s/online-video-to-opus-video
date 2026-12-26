@@ -1,0 +1,79 @@
+1
+00:00:00,500 --> 00:00:05,200
+This isn't a heartbeat. It's tens of thousands of AI chips, drawing power.
+
+2
+00:00:05,250 --> 00:00:08,161
+All up together. Then all down together.
+
+3
+00:00:08,500 --> 00:00:11,357
+There's enough power. So what's wrong?
+
+4
+00:00:11,750 --> 00:00:15,083
+To train a big model, the chips all move in step.
+
+5
+00:00:15,500 --> 00:00:19,237
+They compute together, then stop together to compare answers.
+
+6
+00:00:19,700 --> 00:00:23,560
+Computing takes full power. Comparing takes far less.
+
+7
+00:00:23,950 --> 00:00:27,950
+Every few seconds, the load swings by tens of megawatts.
+
+8
+00:00:36,750 --> 00:00:42,200
+A city doesn't do this. Some lights go on, others go off, and it evens out.
+
+9
+00:00:42,250 --> 00:00:46,541
+The grid stores very little. What you use has to be made right then.
+
+10
+00:00:46,750 --> 00:00:51,094
+So when the load shakes, the generators have to push and ease off with it.
+
+11
+00:00:51,150 --> 00:00:55,950
+It's like pushing a swing. Hit the right rhythm, and it goes higher and higher.
+
+12
+00:00:56,000 --> 00:00:58,517
+Stopping all at once is trouble too.
+
+13
+00:00:58,625 --> 00:01:04,325
+In 2024, sixty data centers in Virginia dropped off the grid, almost together.
+
+14
+00:01:04,375 --> 00:01:07,315
+Fifteen hundred megawatts, gone at once.
+
+15
+00:01:09,750 --> 00:01:15,075
+The crude fix: when the chips rest, make them do fake math, and burn the power anyway.
+
+16
+00:01:15,125 --> 00:01:19,075
+Nvidia's new power supply gives half its space to capacitors.
+
+17
+00:01:19,125 --> 00:01:22,442
+They fill up in the dips, and give it back at the peaks.
+
+18
+00:01:22,500 --> 00:01:26,325
+Nvidia says the peak the grid sees drops by thirty percent.
+
+19
+00:01:26,375 --> 00:01:29,969
+Data centers are adding rows of big batteries, too.
+
+20
+00:01:32,500 --> 00:01:35,197
+It's not how much. It's all at once.

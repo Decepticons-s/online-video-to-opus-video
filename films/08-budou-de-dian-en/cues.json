@@ -1,0 +1,122 @@
+[
+ {
+  "id": "L1",
+  "t0": 0.5,
+  "t1": 5.2,
+  "text": "This isn't a heartbeat. It's tens of thousands of AI chips, drawing power."
+ },
+ {
+  "id": "L2",
+  "t0": 5.25,
+  "t1": 8.161,
+  "text": "All up together. Then all down together."
+ },
+ {
+  "id": "L3",
+  "t0": 8.5,
+  "t1": 11.357,
+  "text": "There's enough power. So what's wrong?"
+ },
+ {
+  "id": "L4",
+  "t0": 11.75,
+  "t1": 15.083,
+  "text": "To train a big model, the chips all move in step."
+ },
+ {
+  "id": "L5",
+  "t0": 15.5,
+  "t1": 19.237,
+  "text": "They compute together, then stop together to compare answers."
+ },
+ {
+  "id": "L6",
+  "t0": 19.7,
+  "t1": 23.56,
+  "text": "Computing takes full power. Comparing takes far less."
+ },
+ {
+  "id": "L7",
+  "t0": 23.95,
+  "t1": 27.95,
+  "text": "Every few seconds, the load swings by tens of megawatts."
+ },
+ {
+  "id": "L8",
+  "t0": 36.75,
+  "t1": 42.2,
+  "text": "A city doesn't do this. Some lights go on, others go off, and it evens out."
+ },
+ {
+  "id": "L9",
+  "t0": 42.25,
+  "t1": 46.541,
+  "text": "The grid stores very little. What you use has to be made right then."
+ },
+ {
+  "id": "L10",
+  "t0": 46.75,
+  "t1": 51.094,
+  "text": "So when the load shakes, the generators have to push and ease off with it."
+ },
+ {
+  "id": "L11",
+  "t0": 51.15,
+  "t1": 55.95,
+  "text": "It's like pushing a swing. Hit the right rhythm, and it goes higher and higher."
+ },
+ {
+  "id": "L12",
+  "t0": 56,
+  "t1": 58.517,
+  "text": "Stopping all at once is trouble too."
+ },
+ {
+  "id": "L13",
+  "t0": 58.625,
+  "t1": 64.325,
+  "text": "In 2024, sixty data centers in Virginia dropped off the grid, almost together."
+ },
+ {
+  "id": "L14",
+  "t0": 64.375,
+  "t1": 67.315,
+  "text": "Fifteen hundred megawatts, gone at once."
+ },
+ {
+  "id": "L15",
+  "t0": 69.75,
+  "t1": 75.075,
+  "text": "The crude fix: when the chips rest, make them do fake math, and burn the power anyway."
+ },
+ {
+  "id": "L16",
+  "t0": 75.125,
+  "t1": 79.075,
+  "text": "Nvidia's new power supply gives half its space to capacitors."
+ },
+ {
+  "id": "L17",
+  "t0": 79.125,
+  "t1": 82.442,
+  "text": "They fill up in the dips, and give it back at the peaks."
+ },
+ {
+  "id": "L18",
+  "t0": 82.5,
+  "t1": 86.325,
+  "text": "Nvidia says the peak the grid sees drops by thirty percent."
+ },
+ {
+  "id": "L19",
+  "t0": 86.375,
+  "t1": 89.969,
+  "text": "Data centers are adding rows of big batteries, too."
+ },
+ {
+  "id": "L20",
+  "t0": 92.5,
+  "t1": 95.197,
+  "text": "It's not how much. It's all at once."
+ }
+]

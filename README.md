@@ -51,6 +51,7 @@ $P brief runs/yashan --question "…"                # 在普通终端里运行�
 | `films/05-busuan-guang/` | 不算的光（AI-05，竖屏 1080×1920） | `runs/not-only-gpu-5/` | 蓝图 / 工程制图 |
 | `films/06-butisu-neicun/` | 不提速的内存（AI-06，竖屏 1080×1920） | `runs/hbm/` | 蓝图 / 工程制图 |
 | `films/07-bubing-de-shui/` | 不冰的水（AI-07，竖屏 1080×1920） | `runs/cooling/` | 蓝图 / 工程制图 |
+| `films/08-budou-de-dian/` | 不抖的电（AI-08，竖屏 1080×1920） | `runs/power/` | 蓝图 / 工程制图 |
 
 英文竖屏版（1080×1920，给 Instagram Reels / TikTok）：每支中文片都有一个 `-en` 工程，故事、节拍、配乐和中文版一样，台词改写成英文（edge-tts `en-US-AndrewNeural`），版面重排成竖的图纸 / 竖构图，字幕放在手机安全区里：
 
@@ -64,6 +65,7 @@ $P brief runs/yashan --question "…"                # 在普通终端里运行�
 | `films/05-busuan-guang-en/` | Light That Doesn't Compute（AI-05） | 不算的光 |
 | `films/06-butisu-neicun-en/` | Wider, Not Faster（AI-06） | 不提速的内存 |
 | `films/07-bubing-de-shui-en/` | Hot Water, Cool Chips（AI-07） | 不冰的水 |
+| `films/08-budou-de-dian-en/` | Don't Shake the Grid（AI-08） | 不抖的电 |
 
 重建（以第一支为例）：
 

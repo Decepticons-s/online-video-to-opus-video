@@ -1,0 +1,390 @@
+{
+ "bpm": 120,
+ "beat": 0.5,
+ "dur": 104.5,
+ "end": 197,
+ "sec": {
+  "hook": [
+   0,
+   16.5
+  ],
+  "question": [
+   16.5,
+   22.9
+  ],
+  "step": [
+   22.9,
+   55
+  ],
+  "alive": [
+   55,
+   72.5
+  ],
+  "city": [
+   72.5,
+   84
+  ],
+  "grid": [
+   84,
+   111.5
+  ],
+  "off": [
+   111.5,
+   135
+  ],
+  "sil1": [
+   135,
+   138.5
+  ],
+  "fix": [
+   138.5,
+   180
+  ],
+  "sil2": [
+   180,
+   184
+  ],
+  "answer": [
+   184,
+   197
+  ],
+  "end": [
+   197,
+   209
+  ]
+ },
+ "hit": {
+  "label": 4.25,
+  "header": 16.5,
+  "fig2": 23,
+  "chips": 23.2,
+  "compute": 32,
+  "compare": 35,
+  "curve": 40,
+  "swing": 49,
+  "real": 56,
+  "settle": 69.5,
+  "fig3": 72.75,
+  "city": 73,
+  "flat": 75,
+  "fig4": 84.25,
+  "gen": 84.75,
+  "eq": 88.5,
+  "push": 94,
+  "pend": 101.5,
+  "fig5": 111.75,
+  "sites": 112,
+  "cut": 121,
+  "minus": 128.75,
+  "fig6": 138.75,
+  "raw": 139,
+  "burn": 142,
+  "burnLab": 143,
+  "psu": 150,
+  "cap": 153,
+  "capOn": 158,
+  "peak": 165.5,
+  "batt": 172.5,
+  "calm": 185,
+  "answer": 185,
+  "stamp": 191
+ },
+ "vo": [
+  {
+   "id": "L1",
+   "t": 0.5,
+   "d": 4.016
+  },
+  {
+   "id": "L2",
+   "t": 5.25,
+   "d": 2.061
+  },
+  {
+   "id": "L3",
+   "t": 8.5,
+   "d": 2.007
+  },
+  {
+   "id": "L4",
+   "t": 11.75,
+   "d": 2.483
+  },
+  {
+   "id": "L5",
+   "t": 15.5,
+   "d": 2.887
+  },
+  {
+   "id": "L6",
+   "t": 19.7,
+   "d": 3.01
+  },
+  {
+   "id": "L7",
+   "t": 23.95,
+   "d": 3.15
+  },
+  {
+   "id": "L8",
+   "t": 36.75,
+   "d": 4.631
+  },
+  {
+   "id": "L9",
+   "t": 42.25,
+   "d": 3.441
+  },
+  {
+   "id": "L10",
+   "t": 46.75,
+   "d": 3.494
+  },
+  {
+   "id": "L11",
+   "t": 51.15,
+   "d": 3.984
+  },
+  {
+   "id": "L12",
+   "t": 56,
+   "d": 1.667
+  },
+  {
+   "id": "L13",
+   "t": 58.625,
+   "d": 5.005
+  },
+  {
+   "id": "L14",
+   "t": 64.375,
+   "d": 2.09
+  },
+  {
+   "id": "L15",
+   "t": 69.75,
+   "d": 4.639
+  },
+  {
+   "id": "L16",
+   "t": 75.125,
+   "d": 3.216
+  },
+  {
+   "id": "L17",
+   "t": 79.125,
+   "d": 2.467
+  },
+  {
+   "id": "L18",
+   "t": 82.5,
+   "d": 3.121
+  },
+  {
+   "id": "L19",
+   "t": 86.375,
+   "d": 2.744
+  },
+  {
+   "id": "L20",
+   "t": 92.5,
+   "d": 2.097
+  }
+ ],
+ "cues": [
+  {
+   "id": "L1",
+   "t0": 0.5,
+   "t1": 5.2,
+   "text": "This isn't a heartbeat. It's tens of thousands of AI chips, drawing power.",
+   "box": [
+    60,
+    210
+   ]
+  },
+  {
+   "id": "L2",
+   "t0": 5.25,
+   "t1": 8.161,
+   "text": "All up together. Then all down together.",
+   "box": [
+    60,
+    210
+   ]
+  },
+  {
+   "id": "L3",
+   "t0": 8.5,
+   "t1": 11.357,
+   "text": "There's enough power. So what's wrong?",
+   "box": null
+  },
+  {
+   "id": "L4",
+   "t0": 11.75,
+   "t1": 15.083,
+   "text": "To train a big model, the chips all move in step.",
+   "box": [
+    60,
+    210
+   ]
+  },
+  {
+   "id": "L5",
+   "t0": 15.5,
+   "t1": 19.237000000000002,
+   "text": "They compute together, then stop together to compare answers.",
+   "box": [
+    60,
+    210
+   ]
+  },
+  {
+   "id": "L6",
+   "t0": 19.7,
+   "t1": 23.560000000000002,
+   "text": "Computing takes full power. Comparing takes far less.",
+   "box": [
+    60,
+    210
+   ]
+  },
+  {
+   "id": "L7",
+   "t0": 23.95,
+   "t1": 27.95,
+   "text": "Every few seconds, the load swings by tens of megawatts.",
+   "box": [
+    60,
+    210
+   ]
+  },
+  {
+   "id": "L8",
+   "t0": 36.75,
+   "t1": 42.2,
+   "text": "A city doesn't do this. Some lights go on, others go off, and it evens out.",
+   "box": [
+    60,
+    210
+   ]
+  },
+  {
+   "id": "L9",
+   "t0": 42.25,
+   "t1": 46.541000000000004,
+   "text": "The grid stores very little. What you use has to be made right then.",
+   "box": [
+    60,
+    210
+   ]
+  },
+  {
+   "id": "L10",
+   "t0": 46.75,
+   "t1": 51.094,
+   "text": "So when the load shakes, the generators have to push and ease off with it.",
+   "box": [
+    60,
+    210
+   ]
+  },
+  {
+   "id": "L11",
+   "t0": 51.15,
+   "t1": 55.95,
+   "text": "It's like pushing a swing. Hit the right rhythm, and it goes higher and higher.",
+   "box": [
+    60,
+    210
+   ]
+  },
+  {
+   "id": "L12",
+   "t0": 56,
+   "t1": 58.517,
+   "text": "Stopping all at once is trouble too.",
+   "box": [
+    60,
+    210
+   ]
+  },
+  {
+   "id": "L13",
+   "t0": 58.625,
+   "t1": 64.325,
+   "text": "In 2024, sixty data centers in Virginia dropped off the grid, almost together.",
+   "box": [
+    60,
+    210
+   ]
+  },
+  {
+   "id": "L14",
+   "t0": 64.375,
+   "t1": 67.315,
+   "text": "Fifteen hundred megawatts, gone at once.",
+   "box": [
+    60,
+    210
+   ]
+  },
+  {
+   "id": "L15",
+   "t0": 69.75,
+   "t1": 75.075,
+   "text": "The crude fix: when the chips rest, make them do fake math, and burn the power anyway.",
+   "box": [
+    60,
+    210
+   ]
+  },
+  {
+   "id": "L16",
+   "t0": 75.125,
+   "t1": 79.075,
+   "text": "Nvidia's new power supply gives half its space to capacitors.",
+   "box": [
+    60,
+    210
+   ]
+  },
+  {
+   "id": "L17",
+   "t0": 79.125,
+   "t1": 82.442,
+   "text": "They fill up in the dips, and give it back at the peaks.",
+   "box": [
+    60,
+    210
+   ]
+  },
+  {
+   "id": "L18",
+   "t0": 82.5,
+   "t1": 86.325,
+   "text": "Nvidia says the peak the grid sees drops by thirty percent.",
+   "box": [
+    60,
+    210
+   ]
+  },
+  {
+   "id": "L19",
+   "t0": 86.375,
+   "t1": 89.969,
+   "text": "Data centers are adding rows of big batteries, too.",
+   "box": [
+    60,
+    210
+   ]
+  },
+  {
+   "id": "L20",
+   "t0": 92.5,
+   "t1": 95.19699999999999,
+   "text": "It's not how much. It's all at once.",
+   "box": null
+  }
+ ]
+}
