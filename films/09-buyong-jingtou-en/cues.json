@@ -1,0 +1,110 @@
+[
+ {
+  "id": "L1",
+  "t0": 0.9,
+  "t1": 4.365,
+  "text": "A beam of light hits a sheet of glass. Gone."
+ },
+ {
+  "id": "L2",
+  "t0": 4.8,
+  "t1": 8.604,
+  "text": "Take the glass away. In plain air, it's gone too."
+ },
+ {
+  "id": "L3",
+  "t0": 9.3,
+  "t1": 13.442,
+  "text": "This light can't even cross glass. So how can it print a chip?"
+ },
+ {
+  "id": "L4",
+  "t0": 13.65,
+  "t1": 17.337,
+  "text": "Chips are printed with light, a bit like developing a photo."
+ },
+ {
+  "id": "L5",
+  "t0": 18,
+  "t1": 21.911,
+  "text": "The finer the lines, the shorter the light's wavelength has to be."
+ },
+ {
+  "id": "L6",
+  "t0": 22.05,
+  "t1": 27.834,
+  "text": "Older machines use 193 nanometers. The new ones use 13.5."
+ },
+ {
+  "id": "L7",
+  "t0": 28.2,
+  "t1": 32.308,
+  "text": "But light that short is absorbed by almost everything it touches."
+ },
+ {
+  "id": "L8",
+  "t0": 33,
+  "t1": 36.438,
+  "text": "So first, the machine is pumped down to a vacuum."
+ },
+ {
+  "id": "L9",
+  "t0": 36.6,
+  "t1": 42.77,
+  "text": "Inside, there are no lenses, only mirrors. One after another, they bounce the light along."
+ },
+ {
+  "id": "L10",
+  "t0": 43.2,
+  "t1": 45.796,
+  "text": "Every bounce loses about a third."
+ },
+ {
+  "id": "L11",
+  "t0": 46.2,
+  "t1": 50.504,
+  "text": "After ten or so bounces, only about one percent reaches the chip."
+ },
+ {
+  "id": "L12",
+  "t0": 61.65,
+  "t1": 64.923,
+  "text": "With so little left, the lamp has to be fierce."
+ },
+ {
+  "id": "L13",
+  "t0": 65.25,
+  "t1": 69.45,
+  "text": "Drops of molten tin fly by, about fifty thousand every second."
+ },
+ {
+  "id": "L14",
+  "t0": 70.2,
+  "t1": 75.976,
+  "text": "A laser hits each one twice: once to flatten it, once to turn it into a glowing fireball."
+ },
+ {
+  "id": "L15",
+  "t0": 76.5,
+  "t1": 81.713,
+  "text": "Blow a mirror up to the size of Germany, and the tallest hill would be a millimeter at most."
+ },
+ {
+  "id": "L16",
+  "t0": 83.4,
+  "t1": 88.411,
+  "text": "This July, a new and sharper generation went into volume production, at Intel."
+ },
+ {
+  "id": "L17",
+  "t0": 88.8,
+  "t1": 92.024,
+  "text": "Only one company in the world makes these machines."
+ },
+ {
+  "id": "L18",
+  "t0": 95.4,
+  "t1": 97.711,
+  "text": "If it can't go through, bounce it."
+ }
+]

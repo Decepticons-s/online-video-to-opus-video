@@ -1,0 +1,30 @@
+不用镜头的相机 · CREDITS
+(the ninth sheet of 另一颗芯, after 不抖的电 ../08-budou-de-dian; 1080×1920)
+
+Picture, animation, titles and score: original, made in code for this film. No footage, image or sound from the videos below is used.
+No company logo or real product appearance is drawn; the mirrors, the lamp, the glass and the wafer are schematic drawings.
+
+Content references (ideas and facts retold in the film's own words; see ../../runs/euv/brief.md and FACTS.md):
+- 科学早班机《3D动画演示EUV光刻机原理，人类如何驾驭极紫外光？》, https://www.youtube.com/watch?v=F0SiO-9Cf-A
+- 52赫兹实验室《一台1.2亿美元！EUV光刻机有多难制造？》, https://www.youtube.com/watch?v=7Gt1htFksxo
+- StockFeel 股感《EUV 極紫外光，一個你應該知道與台積電相關的技術》, https://www.youtube.com/watch?v=DO242sj17Kw
+- Primary sources for the on-screen facts (ASML, Zeiss, Trumpf): FACTS.md
+
+Fonts (all SIL Open Font License 1.1, files and licences in fonts/):
+- Zhuque Fangsong 朱雀仿宋 v0.212 (TrionesType / Zhejiang JadeFoci), https://github.com/TrionesType/zhuque, subset to the characters used
+- Architects Daughter (Kimberly Geswein), via Google Fonts
+- B612 (Airbus / Intactile Design), via Google Fonts
+
+Voice:
+- Narration synthesised with Microsoft's neural voice zh-CN-YunyangNeural through the edge-tts client (https://github.com/rany2/edge-tts, an online service).
+  The voice itself is Microsoft's and is used under Microsoft's terms for that service; it is not covered by an open licence.
+  Before publishing commercially, re-voice with a voice you have the rights to (your own recording, or Kokoro: core/tts/tts.py).
+
+Music and sound:
+- Samples (CC0): VS Chamber Orchestra: Community Edition (Versilian Studios), Versilian Community Sample Library (Versilian Studios)
+  instruments used: harp, marimba, vibraphone, glockenspiel, tubular bells (VCSL); clarinet, oboe, bassoon, horn,
+  violins, violas, cellos (sustained, pizzicato), double bass pizzicato, timpani (VSCO 2 CE)
+- Foley and room tone: synthesised in code (mix.py)
+
+Speech check: faster-whisper (MIT) with the Whisper "small" model (MIT).
+Toolkit: Lemo-Opuscar (MIT), Blueprint style; draw.js and paper.js and the foley recipes in mix.py adapted from its demo (via 另一颗芯).

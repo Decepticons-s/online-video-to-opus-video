@@ -1,0 +1,71 @@
+1
+00:00:00,900 --> 00:00:04,365
+A beam of light hits a sheet of glass. Gone.
+
+2
+00:00:04,800 --> 00:00:08,604
+Take the glass away. In plain air, it's gone too.
+
+3
+00:00:09,300 --> 00:00:13,442
+This light can't even cross glass. So how can it print a chip?
+
+4
+00:00:13,650 --> 00:00:17,337
+Chips are printed with light, a bit like developing a photo.
+
+5
+00:00:18,000 --> 00:00:21,911
+The finer the lines, the shorter the light's wavelength has to be.
+
+6
+00:00:22,050 --> 00:00:27,834
+Older machines use 193 nanometers. The new ones use 13.5.
+
+7
+00:00:28,200 --> 00:00:32,308
+But light that short is absorbed by almost everything it touches.
+
+8
+00:00:33,000 --> 00:00:36,438
+So first, the machine is pumped down to a vacuum.
+
+9
+00:00:36,600 --> 00:00:42,770
+Inside, there are no lenses, only mirrors. One after another, they bounce the light along.
+
+10
+00:00:43,200 --> 00:00:45,796
+Every bounce loses about a third.
+
+11
+00:00:46,200 --> 00:00:50,504
+After ten or so bounces, only about one percent reaches the chip.
+
+12
+00:01:01,650 --> 00:01:04,923
+With so little left, the lamp has to be fierce.
+
+13
+00:01:05,250 --> 00:01:09,450
+Drops of molten tin fly by, about fifty thousand every second.
+
+14
+00:01:10,200 --> 00:01:15,976
+A laser hits each one twice: once to flatten it, once to turn it into a glowing fireball.
+
+15
+00:01:16,500 --> 00:01:21,713
+Blow a mirror up to the size of Germany, and the tallest hill would be a millimeter at most.
+
+16
+00:01:23,400 --> 00:01:28,411
+This July, a new and sharper generation went into volume production, at Intel.
+
+17
+00:01:28,800 --> 00:01:32,024
+Only one company in the world makes these machines.
+
+18
+00:01:35,400 --> 00:01:37,711
+If it can't go through, bounce it.

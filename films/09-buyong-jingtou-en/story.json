@@ -1,0 +1,365 @@
+{
+ "bpm": 100,
+ "beat": 0.6,
+ "dur": 108,
+ "end": 170,
+ "sec": {
+  "hook": [
+   0,
+   15
+  ],
+  "question": [
+   15,
+   22
+  ],
+  "camera": [
+   22,
+   54.5
+  ],
+  "mirrors": [
+   54.5,
+   85
+  ],
+  "alive": [
+   85,
+   99
+  ],
+  "sil1": [
+   99,
+   102
+  ],
+  "lamp": [
+   102,
+   127
+  ],
+  "flat": [
+   127,
+   138.5
+  ],
+  "next": [
+   138.5,
+   155
+  ],
+  "sil2": [
+   155,
+   158
+  ],
+  "answer": [
+   158,
+   170
+  ],
+  "end": [
+   170,
+   180
+  ]
+ },
+ "hit": {
+  "beam": 0.4,
+  "glass": 4,
+  "away": 7.2,
+  "air": 10,
+  "header": 15.25,
+  "fig2": 22.25,
+  "mask": 22.75,
+  "lens": 25,
+  "print": 26.5,
+  "wave1": 38,
+  "wave2": 42.5,
+  "block": 49,
+  "fig3": 54.75,
+  "room": 55,
+  "pump": 56.5,
+  "mirrors": 61,
+  "path": 65,
+  "loss": 72.5,
+  "left": 80,
+  "real": 85,
+  "settle": 97.5,
+  "fig4": 102.25,
+  "nozzle": 103,
+  "drops": 108,
+  "rate": 111.5,
+  "laser": 116,
+  "lab1": 119,
+  "lab2": 121.8,
+  "fig5": 127.25,
+  "ground": 127.75,
+  "zoom": 131.3,
+  "bump": 132.8,
+  "fig6": 138.75,
+  "old": 139,
+  "fine": 141.5,
+  "one": 148.5,
+  "over": 158.25,
+  "answer": 159,
+  "stamp": 164.5
+ },
+ "vo": [
+  {
+   "id": "L1",
+   "t": 0.9,
+   "d": 2.615
+  },
+  {
+   "id": "L2",
+   "t": 4.8,
+   "d": 2.954
+  },
+  {
+   "id": "L3",
+   "t": 9.3,
+   "d": 3.292
+  },
+  {
+   "id": "L4",
+   "t": 13.65,
+   "d": 2.837
+  },
+  {
+   "id": "L5",
+   "t": 18,
+   "d": 3.061
+  },
+  {
+   "id": "L6",
+   "t": 22.05,
+   "d": 4.934
+  },
+  {
+   "id": "L7",
+   "t": 28.2,
+   "d": 3.258
+  },
+  {
+   "id": "L8",
+   "t": 33,
+   "d": 2.588
+  },
+  {
+   "id": "L9",
+   "t": 36.6,
+   "d": 5.32
+  },
+  {
+   "id": "L10",
+   "t": 43.2,
+   "d": 1.746
+  },
+  {
+   "id": "L11",
+   "t": 46.2,
+   "d": 3.454
+  },
+  {
+   "id": "L12",
+   "t": 61.65,
+   "d": 2.423
+  },
+  {
+   "id": "L13",
+   "t": 65.25,
+   "d": 3.35
+  },
+  {
+   "id": "L14",
+   "t": 70.2,
+   "d": 4.926
+  },
+  {
+   "id": "L15",
+   "t": 76.5,
+   "d": 4.363
+  },
+  {
+   "id": "L16",
+   "t": 83.4,
+   "d": 4.161
+  },
+  {
+   "id": "L17",
+   "t": 88.8,
+   "d": 2.374
+  },
+  {
+   "id": "L18",
+   "t": 95.4,
+   "d": 1.711
+  }
+ ],
+ "cues": [
+  {
+   "id": "L1",
+   "t0": 0.9,
+   "t1": 4.365,
+   "text": "A beam of light hits a sheet of glass. Gone.",
+   "box": [
+    60,
+    210
+   ]
+  },
+  {
+   "id": "L2",
+   "t0": 4.8,
+   "t1": 8.604,
+   "text": "Take the glass away. In plain air, it's gone too.",
+   "box": [
+    60,
+    210
+   ]
+  },
+  {
+   "id": "L3",
+   "t0": 9.3,
+   "t1": 13.442,
+   "text": "This light can't even cross glass. So how can it print a chip?",
+   "box": null
+  },
+  {
+   "id": "L4",
+   "t0": 13.65,
+   "t1": 17.337000000000003,
+   "text": "Chips are printed with light, a bit like developing a photo.",
+   "box": [
+    60,
+    210
+   ]
+  },
+  {
+   "id": "L5",
+   "t0": 18,
+   "t1": 21.911,
+   "text": "The finer the lines, the shorter the light's wavelength has to be.",
+   "box": [
+    60,
+    210
+   ]
+  },
+  {
+   "id": "L6",
+   "t0": 22.05,
+   "t1": 27.834000000000003,
+   "text": "Older machines use 193 nanometers. The new ones use 13.5.",
+   "box": [
+    60,
+    210
+   ]
+  },
+  {
+   "id": "L7",
+   "t0": 28.2,
+   "t1": 32.308,
+   "text": "But light that short is absorbed by almost everything it touches.",
+   "box": [
+    60,
+    210
+   ]
+  },
+  {
+   "id": "L8",
+   "t0": 33,
+   "t1": 36.438,
+   "text": "So first, the machine is pumped down to a vacuum.",
+   "box": [
+    60,
+    210
+   ]
+  },
+  {
+   "id": "L9",
+   "t0": 36.6,
+   "t1": 42.77,
+   "text": "Inside, there are no lenses, only mirrors. One after another, they bounce the light along.",
+   "box": [
+    60,
+    210
+   ]
+  },
+  {
+   "id": "L10",
+   "t0": 43.2,
+   "t1": 45.79600000000001,
+   "text": "Every bounce loses about a third.",
+   "box": [
+    60,
+    210
+   ]
+  },
+  {
+   "id": "L11",
+   "t0": 46.2,
+   "t1": 50.504000000000005,
+   "text": "After ten or so bounces, only about one percent reaches the chip.",
+   "box": [
+    60,
+    210
+   ]
+  },
+  {
+   "id": "L12",
+   "t0": 61.65,
+   "t1": 64.92299999999999,
+   "text": "With so little left, the lamp has to be fierce.",
+   "box": [
+    60,
+    210
+   ]
+  },
+  {
+   "id": "L13",
+   "t0": 65.25,
+   "t1": 69.44999999999999,
+   "text": "Drops of molten tin fly by, about fifty thousand every second.",
+   "box": [
+    60,
+    210
+   ]
+  },
+  {
+   "id": "L14",
+   "t0": 70.2,
+   "t1": 75.976,
+   "text": "A laser hits each one twice: once to flatten it, once to turn it into a glowing fireball.",
+   "box": [
+    60,
+    210
+   ]
+  },
+  {
+   "id": "L15",
+   "t0": 76.5,
+   "t1": 81.713,
+   "text": "Blow a mirror up to the size of Germany, and the tallest hill would be a millimeter at most.",
+   "box": [
+    60,
+    210
+   ]
+  },
+  {
+   "id": "L16",
+   "t0": 83.4,
+   "t1": 88.411,
+   "text": "This July, a new and sharper generation went into volume production, at Intel.",
+   "box": [
+    60,
+    210
+   ]
+  },
+  {
+   "id": "L17",
+   "t0": 88.8,
+   "t1": 92.02399999999999,
+   "text": "Only one company in the world makes these machines.",
+   "box": [
+    60,
+    210
+   ]
+  },
+  {
+   "id": "L18",
+   "t0": 95.4,
+   "t1": 97.711,
+   "text": "If it can't go through, bounce it.",
+   "box": null
+  }
+ ]
+}

@@ -1,0 +1,74 @@
+[
+ {
+  "id": "L1",
+  "text": "A beam of light hits a sheet of glass. Gone."
+ },
+ {
+  "id": "L2",
+  "text": "Take the glass away. In plain air, it's gone too."
+ },
+ {
+  "id": "L3",
+  "text": "This light can't even cross glass. So how can it print a chip?"
+ },
+ {
+  "id": "L4",
+  "text": "Chips are printed with light, a bit like developing a photo."
+ },
+ {
+  "id": "L5",
+  "text": "The finer the lines, the shorter the light's wavelength has to be."
+ },
+ {
+  "id": "L6",
+  "text": "Older machines use 193 nanometers. The new ones use 13.5."
+ },
+ {
+  "id": "L7",
+  "text": "But light that short is absorbed by almost everything it touches."
+ },
+ {
+  "id": "L8",
+  "text": "So first, the machine is pumped down to a vacuum."
+ },
+ {
+  "id": "L9",
+  "text": "Inside, there are no lenses, only mirrors. One after another, they bounce the light along."
+ },
+ {
+  "id": "L10",
+  "text": "Every bounce loses about a third."
+ },
+ {
+  "id": "L11",
+  "text": "After ten or so bounces, only about one percent reaches the chip."
+ },
+ {
+  "id": "L12",
+  "text": "With so little left, the lamp has to be fierce."
+ },
+ {
+  "id": "L13",
+  "text": "Drops of molten tin fly by, about fifty thousand every second."
+ },
+ {
+  "id": "L14",
+  "text": "A laser hits each one twice: once to flatten it, once to turn it into a glowing fireball."
+ },
+ {
+  "id": "L15",
+  "text": "Blow a mirror up to the size of Germany, and the tallest hill would be a millimeter at most."
+ },
+ {
+  "id": "L16",
+  "text": "This July, a new and sharper generation went into volume production, at Intel."
+ },
+ {
+  "id": "L17",
+  "text": "Only one company in the world makes these machines."
+ },
+ {
+  "id": "L18",
+  "text": "If it can't go through, bounce it."
+ }
+]
