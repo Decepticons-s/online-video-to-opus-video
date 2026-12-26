@@ -1,0 +1,30 @@
+不冰的水 · CREDITS
+(the seventh sheet of 另一颗芯, after 不提速的内存 ../06-butisu-neicun; 1080×1920)
+
+Picture, animation, titles and score: original, made in code for this film. No footage, image or sound from the videos below is used.
+No company logo or real product appearance is drawn; the dial, the kettles, the cold plate and the staircase are schematic drawings.
+
+Content references (ideas and facts retold in the film's own words; see ../../runs/cooling/brief.md and FACTS.md):
+- 通俗解释《数据中心散热居然那么烧钱？液冷散热工作原理科普》, https://www.youtube.com/watch?v=4EPmF5PT4ro
+- PanSci 泛科學《AI 快燒壞了？伺服器頻繁過熱！熱力學決定了 AI 的極限？ft.高柏科技》, https://www.youtube.com/watch?v=dHUjmvP0uog
+- 算力女粉丝《台積電放出「液體武器」！散熱極限被它打破，下一代AI晶片有救了》, https://www.youtube.com/watch?v=Ew5YtEZjnbM
+- Primary sources for the on-screen facts (Nvidia, IEA, Microsoft): FACTS.md
+
+Fonts (all SIL Open Font License 1.1, files and licences in fonts/):
+- Zhuque Fangsong 朱雀仿宋 v0.212 (TrionesType / Zhejiang JadeFoci), https://github.com/TrionesType/zhuque, subset to the characters used
+- Architects Daughter (Kimberly Geswein), via Google Fonts
+- B612 (Airbus / Intactile Design), via Google Fonts
+
+Voice:
+- Narration synthesised with Microsoft's neural voice zh-CN-YunyangNeural through the edge-tts client (https://github.com/rany2/edge-tts, an online service).
+  The voice itself is Microsoft's and is used under Microsoft's terms for that service; it is not covered by an open licence.
+  Before publishing commercially, re-voice with a voice you have the rights to (your own recording, or Kokoro: core/tts/tts.py).
+
+Music and sound:
+- Samples (CC0): VS Chamber Orchestra: Community Edition (Versilian Studios), Versilian Community Sample Library (Versilian Studios)
+  instruments used: harp, marimba, vibraphone, glockenspiel, tubular bells (VCSL); clarinet, oboe, bassoon, horn,
+  violins, violas, cellos (sustained, pizzicato), double bass pizzicato, timpani (VSCO 2 CE)
+- Foley and room tone: synthesised in code (mix.py)
+
+Speech check: faster-whisper (MIT) with the Whisper "small" model (MIT).
+Toolkit: Lemo-Opuscar (MIT), Blueprint style; draw.js and paper.js and the foley recipes in mix.py adapted from its demo (via 另一颗芯).

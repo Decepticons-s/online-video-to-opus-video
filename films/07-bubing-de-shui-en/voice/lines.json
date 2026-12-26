@@ -1,0 +1,80 @@
+[
+ {
+  "id": "L1",
+  "text": "This water is 45 degrees Celsius. Hotter than a hot tub."
+ },
+ {
+  "id": "L2",
+  "text": "And it's here to cool an AI chip."
+ },
+ {
+  "id": "L3",
+  "text": "The water is hot. So how does it cool?"
+ },
+ {
+  "id": "L4",
+  "text": "How hot is the job? One rack like this draws 120 kilowatts."
+ },
+ {
+  "id": "L5",
+  "text": "That's sixty big kettles, boiling at once."
+ },
+ {
+  "id": "L6",
+  "text": "Use a fan? Air is too thin to carry that much heat."
+ },
+ {
+  "id": "L7",
+  "text": "The same amount of water carries over three thousand times more.",
+  "asr": "The same amount of water carries over 3,000 times more."
+ },
+ {
+  "id": "L8",
+  "text": "So bring the water to the chip: a copper plate, full of tiny channels."
+ },
+ {
+  "id": "L9",
+  "text": "It goes in at 45 and comes out at 55. The heat leaves with it."
+ },
+ {
+  "id": "L10",
+  "text": "Because heat flows one way: from hotter to cooler."
+ },
+ {
+  "id": "L11",
+  "text": "The chip is hotter than the water. The water is hotter than the air outside."
+ },
+ {
+  "id": "L12",
+  "text": "So step by step, the heat flows out on its own."
+ },
+ {
+  "id": "L13",
+  "text": "The old way chilled the water to 7 degrees first."
+ },
+ {
+  "id": "L14",
+  "text": "That's colder than the outdoors, so the heat is trapped. A chiller has to haul it out."
+ },
+ {
+  "id": "L15",
+  "text": "In some data centers, cooling takes over thirty percent of the power.",
+  "asr": "In some data centers, cooling takes over 30% of the power."
+ },
+ {
+  "id": "L16",
+  "text": "Nvidia says that at 45 degrees, many places can skip the chiller."
+ },
+ {
+  "id": "L17",
+  "text": "The hottest few days may still need one."
+ },
+ {
+  "id": "L18",
+  "text": "Microsoft is testing the next step: channels cut into the chip itself."
+ },
+ {
+  "id": "L19",
+  "text": "It doesn't have to be cold. Just cooler than the chip."
+ }
+]

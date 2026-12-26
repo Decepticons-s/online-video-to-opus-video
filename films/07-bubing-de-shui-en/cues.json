@@ -1,0 +1,116 @@
+[
+ {
+  "id": "L1",
+  "t0": 0.625,
+  "t1": 5.402,
+  "text": "This water is 45 degrees Celsius. Hotter than a hot tub."
+ },
+ {
+  "id": "L2",
+  "t0": 5.625,
+  "t1": 8.128,
+  "text": "And it's here to cool an AI chip."
+ },
+ {
+  "id": "L3",
+  "t0": 9.844,
+  "t1": 12.916,
+  "text": "The water is hot. So how does it cool?"
+ },
+ {
+  "id": "L4",
+  "t0": 13.75,
+  "t1": 18.424,
+  "text": "How hot is the job? One rack like this draws 120 kilowatts."
+ },
+ {
+  "id": "L5",
+  "t0": 18.75,
+  "t1": 22.017,
+  "text": "That's sixty big kettles, boiling at once."
+ },
+ {
+  "id": "L6",
+  "t0": 22.5,
+  "t1": 26.383,
+  "text": "Use a fan? Air is too thin to carry that much heat."
+ },
+ {
+  "id": "L7",
+  "t0": 26.875,
+  "t1": 30.723,
+  "text": "The same amount of water carries over three thousand times more."
+ },
+ {
+  "id": "L8",
+  "t0": 32.031,
+  "t1": 36.78,
+  "text": "So bring the water to the chip: a copper plate, full of tiny channels."
+ },
+ {
+  "id": "L9",
+  "t0": 37.188,
+  "t1": 42.319,
+  "text": "It goes in at 45 and comes out at 55. The heat leaves with it."
+ },
+ {
+  "id": "L10",
+  "t0": 43.125,
+  "t1": 46.439,
+  "text": "Because heat flows one way: from hotter to cooler."
+ },
+ {
+  "id": "L11",
+  "t0": 47.031,
+  "t1": 51.513,
+  "text": "The chip is hotter than the water. The water is hotter than the air outside."
+ },
+ {
+  "id": "L12",
+  "t0": 51.563,
+  "t1": 54.919,
+  "text": "So step by step, the heat flows out on its own."
+ },
+ {
+  "id": "L13",
+  "t0": 62.813,
+  "t1": 66.044,
+  "text": "The old way chilled the water to 7 degrees first."
+ },
+ {
+  "id": "L14",
+  "t0": 66.094,
+  "t1": 71.157,
+  "text": "That's colder than the outdoors, so the heat is trapped. A chiller has to haul it out."
+ },
+ {
+  "id": "L15",
+  "t0": 71.406,
+  "t1": 75.617,
+  "text": "In some data centers, cooling takes over thirty percent of the power."
+ },
+ {
+  "id": "L16",
+  "t0": 75.781,
+  "t1": 80.643,
+  "text": "Nvidia says that at 45 degrees, many places can skip the chiller."
+ },
+ {
+  "id": "L17",
+  "t0": 81.25,
+  "t1": 83.894,
+  "text": "The hottest few days may still need one."
+ },
+ {
+  "id": "L18",
+  "t0": 85,
+  "t1": 89.594,
+  "text": "Microsoft is testing the next step: channels cut into the chip itself."
+ },
+ {
+  "id": "L19",
+  "t0": 92.188,
+  "t1": 95.436,
+  "text": "It doesn't have to be cold. Just cooler than the chip."
+ }
+]

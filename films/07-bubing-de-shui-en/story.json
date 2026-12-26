@@ -1,0 +1,397 @@
+{
+ "bpm": 96,
+ "beat": 0.625,
+ "dur": 104.375,
+ "end": 157.5,
+ "sec": {
+  "hook": [
+   0,
+   15
+  ],
+  "question": [
+   15,
+   21
+  ],
+  "load": [
+   21,
+   35.25
+  ],
+  "air": [
+   35.25,
+   50.5
+  ],
+  "plate": [
+   50.5,
+   68
+  ],
+  "stairs": [
+   68,
+   87
+  ],
+  "alive": [
+   87,
+   97
+  ],
+  "sil1": [
+   97,
+   100
+  ],
+  "pit": [
+   100,
+   121
+  ],
+  "raise": [
+   121,
+   135
+  ],
+  "etch": [
+   135,
+   144
+  ],
+  "sil2": [
+   144,
+   147
+  ],
+  "answer": [
+   147,
+   157.5
+  ],
+  "end": [
+   157.5,
+   167
+  ]
+ },
+ "hit": {
+  "needle": 0.3,
+  "bath": 3.5,
+  "chip0": 8.5,
+  "header": 15.5,
+  "fig2": 21.25,
+  "rack": 21.5,
+  "rackLab": 24.5,
+  "kettles": 30,
+  "kettleLab": 31.5,
+  "fig3": 35.5,
+  "wind": 36,
+  "airLab": 38,
+  "dots": 42.75,
+  "times": 45.5,
+  "same": 42.75,
+  "fig4": 50.75,
+  "chip": 51,
+  "plate": 52.5,
+  "fins": 54,
+  "plateLab": 53.5,
+  "water": 57,
+  "inLab": 59.5,
+  "outLab": 62,
+  "fig5": 68.25,
+  "chipStep": 69,
+  "waterStep": 71.5,
+  "outStep": 73,
+  "chipLab": 74.75,
+  "waterLab": 77,
+  "outLab2": 79,
+  "heatOn": 72,
+  "real": 87,
+  "kick": 90,
+  "settle": 95,
+  "old": 100.5,
+  "cold": 102,
+  "chill": 108.75,
+  "chillLab": 109.5,
+  "bar": 114.5,
+  "raise": 124,
+  "off": 126.5,
+  "hot": 130,
+  "hotEnd": 134,
+  "etch": 136.5,
+  "etchLab": 137,
+  "etchLab2": 137.75,
+  "answer": 147.5,
+  "stamp": 153
+ },
+ "vo": [
+  {
+   "id": "L1",
+   "t": 0.625,
+   "d": 3.927
+  },
+  {
+   "id": "L2",
+   "t": 5.625,
+   "d": 1.653
+  },
+  {
+   "id": "L3",
+   "t": 9.8438,
+   "d": 2.222
+  },
+  {
+   "id": "L4",
+   "t": 13.75,
+   "d": 3.824
+  },
+  {
+   "id": "L5",
+   "t": 18.75,
+   "d": 2.417
+  },
+  {
+   "id": "L6",
+   "t": 22.5,
+   "d": 3.033
+  },
+  {
+   "id": "L7",
+   "t": 26.875,
+   "d": 2.998
+  },
+  {
+   "id": "L8",
+   "t": 32.0313,
+   "d": 3.899
+  },
+  {
+   "id": "L9",
+   "t": 37.1875,
+   "d": 4.281
+  },
+  {
+   "id": "L10",
+   "t": 43.125,
+   "d": 2.464
+  },
+  {
+   "id": "L11",
+   "t": 47.0313,
+   "d": 3.844
+  },
+  {
+   "id": "L12",
+   "t": 51.5625,
+   "d": 2.506
+  },
+  {
+   "id": "L13",
+   "t": 62.8125,
+   "d": 2.549
+  },
+  {
+   "id": "L14",
+   "t": 66.0938,
+   "d": 4.213
+  },
+  {
+   "id": "L15",
+   "t": 71.4063,
+   "d": 3.361
+  },
+  {
+   "id": "L16",
+   "t": 75.7813,
+   "d": 4.012
+  },
+  {
+   "id": "L17",
+   "t": 81.25,
+   "d": 1.794
+  },
+  {
+   "id": "L18",
+   "t": 85,
+   "d": 3.744
+  },
+  {
+   "id": "L19",
+   "t": 92.1875,
+   "d": 2.649
+  }
+ ],
+ "cues": [
+  {
+   "id": "L1",
+   "t0": 0.625,
+   "t1": 5.401999999999999,
+   "text": "This water is 45 degrees Celsius. Hotter than a hot tub.",
+   "box": [
+    60,
+    210
+   ]
+  },
+  {
+   "id": "L2",
+   "t0": 5.625,
+   "t1": 8.128,
+   "text": "And it's here to cool an AI chip.",
+   "box": [
+    60,
+    210
+   ]
+  },
+  {
+   "id": "L3",
+   "t0": 9.8438,
+   "t1": 12.915799999999999,
+   "text": "The water is hot. So how does it cool?",
+   "box": null
+  },
+  {
+   "id": "L4",
+   "t0": 13.75,
+   "t1": 18.424,
+   "text": "How hot is the job? One rack like this draws 120 kilowatts.",
+   "box": [
+    60,
+    210
+   ]
+  },
+  {
+   "id": "L5",
+   "t0": 18.75,
+   "t1": 22.017000000000003,
+   "text": "That's sixty big kettles, boiling at once.",
+   "box": [
+    60,
+    210
+   ]
+  },
+  {
+   "id": "L6",
+   "t0": 22.5,
+   "t1": 26.383000000000003,
+   "text": "Use a fan? Air is too thin to carry that much heat.",
+   "box": [
+    60,
+    210
+   ]
+  },
+  {
+   "id": "L7",
+   "t0": 26.875,
+   "t1": 30.723000000000003,
+   "text": "The same amount of water carries over three thousand times more.",
+   "box": [
+    60,
+    210
+   ]
+  },
+  {
+   "id": "L8",
+   "t0": 32.0313,
+   "t1": 36.780300000000004,
+   "text": "So bring the water to the chip: a copper plate, full of tiny channels.",
+   "box": [
+    60,
+    210
+   ]
+  },
+  {
+   "id": "L9",
+   "t0": 37.1875,
+   "t1": 42.3185,
+   "text": "It goes in at 45 and comes out at 55. The heat leaves with it.",
+   "box": [
+    60,
+    210
+   ]
+  },
+  {
+   "id": "L10",
+   "t0": 43.125,
+   "t1": 46.439,
+   "text": "Because heat flows one way: from hotter to cooler.",
+   "box": [
+    60,
+    210
+   ]
+  },
+  {
+   "id": "L11",
+   "t0": 47.0313,
+   "t1": 51.5125,
+   "text": "The chip is hotter than the water. The water is hotter than the air outside.",
+   "box": [
+    60,
+    210
+   ]
+  },
+  {
+   "id": "L12",
+   "t0": 51.5625,
+   "t1": 54.9185,
+   "text": "So step by step, the heat flows out on its own.",
+   "box": [
+    60,
+    210
+   ]
+  },
+  {
+   "id": "L13",
+   "t0": 62.8125,
+   "t1": 66.0438,
+   "text": "The old way chilled the water to 7 degrees first.",
+   "box": [
+    60,
+    210
+   ]
+  },
+  {
+   "id": "L14",
+   "t0": 66.0938,
+   "t1": 71.15679999999999,
+   "text": "That's colder than the outdoors, so the heat is trapped. A chiller has to haul it out.",
+   "box": [
+    60,
+    210
+   ]
+  },
+  {
+   "id": "L15",
+   "t0": 71.4063,
+   "t1": 75.6173,
+   "text": "In some data centers, cooling takes over thirty percent of the power.",
+   "box": [
+    60,
+    210
+   ]
+  },
+  {
+   "id": "L16",
+   "t0": 75.7813,
+   "t1": 80.6433,
+   "text": "Nvidia says that at 45 degrees, many places can skip the chiller.",
+   "box": [
+    60,
+    210
+   ]
+  },
+  {
+   "id": "L17",
+   "t0": 81.25,
+   "t1": 83.89399999999999,
+   "text": "The hottest few days may still need one.",
+   "box": [
+    60,
+    210
+   ]
+  },
+  {
+   "id": "L18",
+   "t0": 85,
+   "t1": 89.594,
+   "text": "Microsoft is testing the next step: channels cut into the chip itself.",
+   "box": [
+    60,
+    210
+   ]
+  },
+  {
+   "id": "L19",
+   "t0": 92.1875,
+   "t1": 95.4365,
+   "text": "It doesn't have to be cold. Just cooler than the chip.",
+   "box": null
+  }
+ ]
+}
