@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## 日常工作流程（每次变更都必须遵守）
 
-GitHub 私有仓库的 `main` 是唯一的正式版本，线上只能由它更新。
+GitHub 公开仓库的 `main` 是唯一的正式版本，线上只能由它更新。
 
 1. **打开工作区**：在 `/data/workspaces/online-video-to-opus-video` 里改，本地没有就从 GitHub 克隆到这里。先 `git pull --ff-only`；有别人没提交的改动，先弄清楚再动。除非用户要求，不建 worktree。
 2. **修改**：改完先在本地做检查，只提交本次相关的文件。
