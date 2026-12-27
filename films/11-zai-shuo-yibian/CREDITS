@@ -1,0 +1,6 @@
+《请再说一遍》 — 画面、模型、动作、音乐和音效全部由代码生成。配音由 AI 生成。
+Voices: edge-tts zh-CN-YunyangNeural（旁白）, zh-CN-YunjianNeural（骗子）; Qwen3-TTS-12Hz-1.7B VoiceDesign / Base（老太太，Apache-2.0，本地运行）
+Font: Noto Serif SC 600 (SIL OFL 1.1), subset
+Texture: Poly Haven walnut (CC0)
+Instrument samples: VCSL (CC0), VSCO 2 CE (CC0)
+Library: three.js (MIT)

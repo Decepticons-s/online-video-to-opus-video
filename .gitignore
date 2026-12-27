@@ -13,3 +13,5 @@ films/*/out/
 *.wav
 *.mp3
 films/*/stills/
+# Mac 渲染任务队列
+render-queue/
