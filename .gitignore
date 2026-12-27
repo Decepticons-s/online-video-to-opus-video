@@ -15,3 +15,5 @@ films/*/out/
 films/*/stills/
 # Mac 渲染任务队列
 render-queue/
+# 完整字体只在本地取子集用
+films/*/fonts/full.ttf
