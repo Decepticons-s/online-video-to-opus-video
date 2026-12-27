@@ -98,6 +98,7 @@ sh films/00-guqi-yashan/build.sh      # 配音 → Whisper 校验 → 配乐 →
 | 根目录（`pipeline/`、`films/`） | 流水线和成片工程 |
 | `lemo-opuscar/` | [上游公开仓库](https://github.com/lemomo-ai/lemo-opuscar) 的快照（f171360），许可见其中的 LICENSE |
 | `v2o-setup/` | 早期的准备脚本和参考资料 |
+| `tools/episode/` | 做新一集用的辅助脚本（建工程、渲染、收尾、备份），用法见其中的 README |
 
 - 用仓库里的风格库：运行 `brief` 时加 `--lib lemo-opuscar`。
 - 更新上游：`git subtree pull --prefix=lemo-opuscar https://github.com/lemomo-ai/lemo-opuscar.git main --squash`。

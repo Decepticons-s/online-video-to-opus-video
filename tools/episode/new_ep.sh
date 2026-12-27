@@ -1,0 +1,2 @@
+# new_ep.sh <NN> <slug> <old NN-slug>: copy tracked files of the previous episode
+D=$(cd "$(dirname "$0")" && pwd); . "$D/env.sh"; cd $R/films; for s in "" -en; do o=$3$s; n=$1-$2$s; mkdir -p $n; (cd $o; git ls-files -co --exclude-standard | grep -vE "TREATMENT|FACTS|heat.js|power.js|euv.js|journey.js|poster|\.srt|cues.json|events.json|story.json|voice/out|instruments.json" | tar cf - -T -) | tar xf - -C $n; mkdir -p $n/voice/out; done; ls $1-$2

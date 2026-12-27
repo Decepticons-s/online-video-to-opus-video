@@ -1,0 +1,1 @@
+D=$(cd "$(dirname "$0")" && pwd); . "$D/env.sh"; F=$1; (cd $F && node tools/story.mjs | tail -1) && cd $LIB && node core/render/events.mjs $F --size 1080x1920 2>&1 | tail -1 && $PY $F/music/score.py 2>&1 | tail -3 && $PY $F/tools/snr.py
