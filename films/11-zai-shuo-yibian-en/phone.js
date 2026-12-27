@@ -1,0 +1,75 @@
+// Rotary telephones as actors. Everything is modelled: lofted Bakelite shell, number plate under a drilled finger wheel, glass eyes in sockets,
+// eyelids, brows, a moulded handset with perforated caps. pose() drives the whole performance.
+import * as THREE from 'three';
+import { V, M, rng, rows, loft, sweepX, lathe, latheHard, Cord, ctex, noiseTex, wearTex } from './geo.js';
+const std = (color, o = {}) => new THREE.MeshStandardMaterial({ color, ...o });
+const wearA = wearTex(11), wearB = wearTex(29, 60), felt = noiseTex(512, 5, { amp: 110, rx: 5, ry: 3 }), brushed = ctex(512, 64, (c, w, h) => { const r = rng(3); for (let y = 0; y < h; y++) { const v = 70 + r() * 90; c.fillStyle = `rgb(${v},${v},${v})`; c.fillRect(0, y, w, 1); } }, { srgb: false });
+export const bakelite = (color, wear = wearA) => new THREE.MeshPhysicalMaterial({ color, roughness: 1, roughnessMap: wear, clearcoat: .55, clearcoatRoughness: .22, envMapIntensity: 1.3 });
+export const brass = std(0xd0a253, { metalness: 1, roughness: .9, roughnessMap: wearB }), chrome = std(0xd8dce0, { metalness: 1, roughness: .55, roughnessMap: wearB }), dark = std(0x090807, { roughness: .55 }), rubber = std(0x14110f, { roughness: .9 });
+export const clothMat = c => std(c, { roughness: .82, bumpMap: noiseTex(256, 9, { amp: 120, rx: 90, ry: 1 }), bumpScale: .6 });
+const FRONT = [[0, 1.13], [.24, 1.13], [.42, 1.06], [.8, .93], [1.3, .76], [1.75, .6], [2.0, .5]];
+function irisTex(hex) { return ctex(512, 512, (c, w) => { const r = rng(17), m = w / 2; c.fillStyle = '#f3ead8'; c.fillRect(0, 0, w, w);
+  for (let i = 0; i < 26; i++) { const a = r() * 6.28; c.strokeStyle = `rgba(190,70,50,${.05 + r() * .13})`; c.lineWidth = 1 + r() * 1.6; c.beginPath(); c.moveTo(m + Math.cos(a) * 250, m + Math.sin(a) * 250); c.quadraticCurveTo(m + Math.cos(a + .1) * 200, m + Math.sin(a + .1) * 200, m + Math.cos(a - .06) * 165, m + Math.sin(a - .06) * 165); c.stroke(); }
+  const g = c.createRadialGradient(m, m, 40, m, m, 122); g.addColorStop(0, '#1b0f08'); g.addColorStop(.35, hex); g.addColorStop(.8, hex); g.addColorStop(1, '#140b07'); c.fillStyle = g; c.beginPath(); c.arc(m, m, 122, 0, 7); c.fill();
+  for (let i = 0; i < 150; i++) { const a = r() * 6.28, q = 60 + r() * 12, z = 92 + r() * 24; c.strokeStyle = r() > .5 ? `rgba(255,220,160,${.12 + r() * .25})` : `rgba(20,8,0,${.15 + r() * .25})`; c.lineWidth = 1 + r() * 2; c.beginPath(); c.moveTo(m + Math.cos(a) * q, m + Math.sin(a) * q); c.lineTo(m + Math.cos(a) * z, m + Math.sin(a) * z); c.stroke(); }
+  c.fillStyle = '#040302'; c.beginPath(); c.arc(m, m, 60, 0, 7); c.fill(); }); }
+const plateTex = (bg, fg) => ctex(1024, 1024, (c, w) => { const m = w / 2, r = rng(8); c.fillStyle = bg; c.fillRect(0, 0, w, w); for (let i = 0; i < 900; i++) { c.fillStyle = `rgba(80,50,20,${r() * .07})`; c.fillRect(r() * w, r() * w, 1 + r() * 3, 1 + r() * 3); }
+  c.fillStyle = fg; c.textAlign = 'center'; c.textBaseline = 'middle'; c.font = '600 92px Georgia, serif'; for (let i = 0; i < 10; i++) { const a = -(.98 + i * .5); c.fillText(String((i + 1) % 10), m + Math.cos(a) * 345, m + Math.sin(a) * 345 + 4); }
+  c.strokeStyle = fg; c.lineWidth = 4; c.beginPath(); c.arc(m, m, 490, 0, 7); c.stroke(); });
+function planarUV(g, R) { const p = g.attributes.position, u = g.attributes.uv; for (let i = 0; i < p.count; i++) u.setXY(i, .5 + p.getX(i) / (2 * R), .5 + p.getY(i) / (2 * R)); return g; }
+const HANDSET = [[-1.0, .0, 0, .15, .19, 2.6], [-.78, .17, 0, .135, .185, 2.8], [-.4, .27, 0, .125, .175, 3], [0, .3, 0, .125, .17, 3], [.4, .27, 0, .125, .175, 3], [.78, .17, 0, .135, .185, 2.8], [1.0, .0, 0, .15, .19, 2.6]];
+export class Phone {
+  constructor({ color, iris = '#7a4a1e', plate = ['#efe3c8', '#2a1c12'], wheel = brass, granny = false, hat = false, glow = 0xffa848, trim = brass, lod = false } = {}) {
+    const g = this.g = new THREE.Group(), body = this.body = new THREE.Group(); g.add(body); const bk = bakelite(color, hat ? wearB : wearA); this.bk = bk;
+    // shell: flared foot, slim waist, rounded shoulders; the front follows FRONT, the back is steeper
+    const F = rows(FRONT), key = (y, w, back, n) => { const f = F(y)[0]; return [y, w, (f + back) / 2, (f - back) / 2, n]; };
+    body.add(M(loft([key(.06, 1.17, 1.02, 5.5), key(.12, 1.22, 1.06, 5.5), key(.24, 1.21, 1.05, 5.5), key(.42, 1.13, .98, 5), key(.8, 1.02, .86, 4.6), key(1.3, .94, .78, 4.4), key(1.72, .9, .74, 4.4), [1.86, .87, .59, -.1, 4.2], [1.95, .76, .47, -.13, 4], [1.985, .5, .3, -.14, 3.4], [1.99, .001, .001, -.14, 2]], lod ? 40 : 110, lod ? 48 : 140), bk));
+    body.add(M(loft([[.045, 1.2, 1.06, .04, 5.5], [.075, 1.245, 1.1, .04, 5.5], [.115, 1.245, 1.1, .04, 5.5], [.14, 1.21, 1.07, .04, 5.5]], 8, lod ? 48 : 140), trim));
+    for (const x of [-.85, .85]) for (const z of [-.7, .8]) body.add(M(new THREE.CylinderGeometry(.13, .11, .08, 24), rubber, [x, .03, z]));
+    // cradle: a neck block and two pairs of horns with a plunger between them
+    body.add(M(loft([[1.93, .74, .3, -.13, 4], [2.02, .7, .25, -.13, 4], [2.08, .72, .25, -.13, 4], [2.11, .66, .2, -.13, 4], [2.115, .001, .001, -.13, 2]], 24, 64), bk));
+    for (const x of [-1, 1]) { for (const z of [-1, 1]) { const c = new THREE.CatmullRomCurve3([V(x * .55, 2.02, -.13 + z * .12), V(x * .62, 2.1, -.13 + z * .3), V(x * .66, 2.26, -.13 + z * .37), V(x * .68, 2.42, -.13 + z * .36)]); body.add(M(new THREE.TubeGeometry(c, 20, .062, 14), trim)); body.add(M(new THREE.SphereGeometry(.082, 20, 14), trim, [x * .68, 2.43, -.13 + z * .36])); }
+      const pl = M(new THREE.CylinderGeometry(.055, .055, .2, 18), chrome, [x * .5, 2.15, -.13]); body.add(pl); (this.plungers ||= []).push(pl); }
+    // face plane
+    const face = this.face = new THREE.Group(); face.position.set(0, .93, .885); face.rotation.x = -.335; body.add(face);
+    const D = new THREE.Group(); D.position.set(0, -.13, .0); face.add(D); const rot = m => { m.rotation.x = Math.PI / 2; return m; };
+    D.add(rot(M(lathe([[.5, -.12], [.66, -.1], [.665, .02], [.63, .075], [.585, .085], [.555, .05], [.55, -.02], [.5, -.04]], lod ? 40 : 96), trim)));
+    this.plate = new THREE.MeshStandardMaterial({ map: plateTex(...plate), roughness: .45, emissive: glow, emissiveIntensity: 0, emissiveMap: null }); D.add(M(planarUV(new THREE.CircleGeometry(.555, 64), .555), this.plate, [0, 0, .015]));
+    const W = this.wheel = new THREE.Group(); W.position.z = .062; D.add(W); const s = new THREE.Shape(); s.absarc(0, 0, .515, 0, Math.PI * 2); for (let i = 0; i < 10; i++) { const a = .98 + i * .5, h = new THREE.Path(); h.absarc(Math.cos(a) * .374, Math.sin(a) * .374, .078, 0, Math.PI * 2, true); s.holes.push(h); }
+    W.add(M(planarUV(new THREE.ExtrudeGeometry(s, { depth: .018, bevelEnabled: true, bevelSize: .013, bevelThickness: .014, bevelSegments: lod ? 1 : 4, curveSegments: lod ? 14 : 40 }), .54), wheel));
+    W.add(rot(M(lathe([[.24, .02], [.225, .035], [.19, .06], [.12, .08], [.0, .085]], 64), trim))); W.add(M(new THREE.CircleGeometry(.125, 48), std(0xf4ead2, { roughness: .35, map: ctex(256, 256, c => { c.fillStyle = '#f4ead2'; c.fillRect(0, 0, 256, 256); c.fillStyle = hat ? '#7d1a12' : '#355a50'; c.textAlign = 'center'; c.textBaseline = 'middle'; c.font = '700 120px Georgia, serif'; c.fillText(hat ? '✕' : '♥', 128, 134); }) }), [0, 0, .088]));
+    const st = M(new THREE.CapsuleGeometry(.026, .17, 6, 12), chrome, [.5, -.29, .115], [0, 0, 1.02]); D.add(st);
+    // eyes
+    const tex = irisTex(iris), er = .235; this.eyes = [];
+    for (const sx of [-1, 1]) { const e = new THREE.Group(); e.position.set(sx * .335, .755, .02); face.add(e); e.add(rot(M(lathe([[.235, -.1], [.33, -.07], [.325, .02], [.29, .05], [.255, .035], [.24, -.03]], 64), trim)));
+      const ball = new THREE.Group(); e.add(ball); const em = std(0xffffff, { map: tex, roughness: .22, emissive: glow, emissiveMap: tex, emissiveIntensity: .12 }); ball.add(M(planarUV(new THREE.SphereGeometry(er, 56, 40), er), em));
+      const cn = M(new THREE.SphereGeometry(er * .62, 32, 24), new THREE.MeshPhysicalMaterial({ color: 0xffffff, transparent: true, opacity: .1, roughness: .02, clearcoat: 1, clearcoatRoughness: .02, envMapIntensity: 2.5, depthWrite: false }), [0, 0, er * .47]); cn.castShadow = false; ball.add(cn);
+      const lidM = bk.clone(); lidM.side = THREE.DoubleSide; const mk = top => { const o = new THREE.Group(), i = new THREE.Group(); o.add(i); i.add(M(new THREE.SphereGeometry(er * 1.075, 48, 20, 0, Math.PI * 2, top ? 0 : Math.PI / 2, Math.PI / 2), lidM)); const rim = M(new THREE.TorusGeometry(er * 1.075, .013, 10, 48), bk, null, [Math.PI / 2, 0, 0]); i.add(rim); e.add(o); return { o, i }; };
+      const up = mk(true), lo = mk(false);
+      const br = new THREE.Group(); br.position.set(sx * .335, 1.08, .1); face.add(br);
+      if (granny) { const r = rng(sx + 40), fm = std(0xe6e1d8, { roughness: .95 }); const hg = new THREE.ConeGeometry(.0085, 1, 5), im = new THREE.InstancedMesh(hg, fm, 520), o = new THREE.Object3D(); for (let i = 0; i < 520; i++) { const x = (r() - .5) * .46, L = .1 + r() * .09, w = 1 - (x / .27) ** 2; o.position.set(x, .06 * Math.cos(x * 6) - .03 + (r() - .5) * .075 * w, (r() - .5) * .08); o.rotation.set((r() - .3) * 1.1, 0, -sx * 1.0 + (r() - .5) * .8 - x * .9); o.scale.set(1, L, 1); o.updateMatrix(); im.setMatrixAt(i, o.matrix); } im.castShadow = true; im.receiveShadow = true; br.add(im); }
+      else br.add(M(sweepX([[-.24, 0, 0, .012, .02, 2], [-.17, .03, .01, .045, .04, 2], [0, .05, .02, .062, .05, 2], [.17, .03, .01, .045, .04, 2], [.24, 0, 0, .012, .02, 2]], 30, 16), std(0x17120f, { roughness: 1, bumpMap: felt, bumpScale: 2 })));
+      this.eyes.push({ sx, ball, up, lo, br, em }); }
+    if (granny) { const G = this.specs = new THREE.Group(); face.add(G); const wire = brass; for (const sx of [-1, 1]) { G.add(M(new THREE.TorusGeometry(.315, .017, 12, 64), wire, [sx * .345, .715, .325])); const gl = M(new THREE.SphereGeometry(.62, 40, 20, 0, Math.PI * 2, 0, .53), new THREE.MeshPhysicalMaterial({ color: 0xffffff, transparent: true, opacity: .07, roughness: .02, envMapIntensity: 3, clearcoat: 1, clearcoatRoughness: .02, depthWrite: false, side: THREE.DoubleSide }), [sx * .345, .715, -.21], [Math.PI / 2, 0, 0]); gl.castShadow = false; G.add(gl);
+        G.add(M(new THREE.TubeGeometry(new THREE.CatmullRomCurve3([V(sx * .655, .75, .32), V(sx * .8, .76, .24), V(sx * .98, .73, -.1), V(sx * .99, .66, -.45)]), 24, .015, 8), wire));
+        for (let i = 0; i < 24; i++) { const u = i / 23, x = sx * (.985 + .06 * Math.sin(u * 3.1)), y = .7 - Math.sin(u * Math.PI) * .62 - u * .05, z = -.05 - u * .5; G.add(M(new THREE.SphereGeometry(.03, 14, 10), new THREE.MeshPhysicalMaterial({ color: 0xf3e7da, roughness: .25, clearcoat: 1 }), [x, y, z])); } }
+      G.add(M(new THREE.TubeGeometry(new THREE.CatmullRomCurve3([V(-.055, .73, .33), V(0, .785, .35), V(.055, .73, .33)]), 16, .017, 8), wire)); }
+    // handset
+    const H = this.hs = new THREE.Group(); g.add(H); H.add(M(sweepX(HANDSET, lod ? 30 : 90, lod ? 14 : 44), bk)); const holes = ctex(256, 256, c => { c.fillStyle = '#fff'; c.fillRect(0, 0, 256, 256); c.fillStyle = '#000'; for (let k = 0; k < 4; k++) for (let i = 0; i < Math.max(1, k * 6); i++) { const a = i / Math.max(1, k * 6) * 6.283; c.beginPath(); c.arc(128 + Math.cos(a) * k * 27, 128 + Math.sin(a) * k * 27, 8, 0, 7); c.fill(); } }), capM = bk.clone(); capM.map = holes;
+    for (const sx of [-1, 1]) { const c = new THREE.Group(); c.position.set(sx * 1.03, -.02, 0); c.rotation.z = sx * .2; H.add(c); c.add(M(lathe([[.34, -.2], [.325, -.15], [.26, -.07], [.2, .04], [.15, .13], [.05, .17]], 56), bk)); c.add(M(latheHard([[.335, -.265], [.352, -.255], [.352, -.205], [.33, -.2]], 56), trim)); c.add(M(lathe([[.24, -.33], [.29, -.335], [.33, -.31], [.335, -.262]], 56), bk)); c.add(M(planarUV(new THREE.CircleGeometry(.245, 48), .245), capM, [0, -.329, 0], [Math.PI / 2, 0, 0])); }
+    H.add(M(new THREE.CylinderGeometry(.05, .065, .16, 16), rubber, [-1.2, -.03, 0], [0, 0, 1.1])); this.jack = V(-1.28, -.07, 0);
+    if (hat) { const f = std(0x2b2d35, { roughness: 1, bumpMap: felt, bumpScale: .5, side: THREE.DoubleSide }), K = this.hat = new THREE.Group(); H.add(K); K.position.set(0, .36, .06);
+      const hatG = new THREE.LatheGeometry(new THREE.SplineCurve([[.001, .74], [.25, .76], [.47, .78], [.58, .7], [.63, .45], [.68, .16], [.7, .03], [.75, .0], [.95, -.015], [1.18, .02], [1.29, .07], [1.305, .06], [1.18, -.005], [.9, -.04], [.7, -.03]].map(p => new THREE.Vector2(...p))).getPoints(110), 128), p = hatG.attributes.position;
+      for (let i = 0; i < p.count; i++) { let x = p.getX(i), y = p.getY(i), z = p.getZ(i); const top = Math.max(0, (y - .25) / .53), r = Math.hypot(x, z); if (r < .72 && y > .1) { y -= Math.max(0, .24 * Math.exp(-(x * x) / .022) * Math.min(1, top * 1.3) * (1 - .25 * z)); x *= 1 - .26 * top * Math.max(0, z / .6); y += .06 * top * z; } if (r > .74) y += .12 * Math.pow(Math.abs(x) / 1.3, 2.2) - .1 * Math.max(0, z / 1.3) ** 2; p.setXYZ(i, x * .98, y, z * .9); } hatG.computeVertexNormals(); K.add(M(hatG, f));
+      const rb = std(0x7a1713, { roughness: .5, side: THREE.DoubleSide, bumpMap: brushed, bumpScale: .5 }); K.add(M(new THREE.LatheGeometry([[.712, .035], [.703, .1], [.69, .19], [.675, .215]].map(q => new THREE.Vector2(...q)), 96), rb, null, null, [.985, 1, .905])); const bow = new THREE.Group(); bow.position.set(.69, .12, .0); K.add(bow); for (const s of [-1, 1]) bow.add(M(sweepX([[-.02, 0, 0, .05, .02, 3], [.08, 0, 0, .085, .035, 3], [.18, 0, 0, .075, .012, 3]], 12, 16), rb, null, [0, -s * Math.PI / 2, 0])); }
+    this.home = V(0, 2.62, -.13); this.pose({});
+  }
+  // look [x,y], open 0..1.3, low 0..1 (lower-lid squint), anger -1..1, brow, dial (radians), talk 0..1 (light behind the plate), hs {p,r} offset of the handset, bob/tilt/squash of the body
+  pose({ look = [0, 0], open = 1, low = 0, anger = 0, brow = 0, dial = 0, talk = 0, eye = .12, hs = [0, 0, 0], hr = [0, 0, 0], lean = [0, 0, 0], sq = 0, hatTip = 0 }) {
+    for (const e of this.eyes) { e.ball.rotation.set(-look[1] * .55, look[0] * .6, 0); e.up.o.rotation.z = e.sx * anger * .42; e.up.i.rotation.x = .62 - open * 1.42; e.lo.o.rotation.z = -e.sx * anger * .12; e.lo.i.rotation.x = .98 - low * .75; e.br.position.y = 1.08 + brow * .14 - Math.max(0, anger) * .07; e.br.rotation.z = e.sx * anger * .5; e.em.emissiveIntensity = eye; }
+    this.wheel.rotation.z = -dial; this.plate.emissiveIntensity = talk * 1.6; this.body.rotation.set(...lean); this.body.scale.set(1 + sq * .5, 1 - sq, 1 + sq * .5);
+    const p = V(...this.home.toArray()).applyEuler(this.body.rotation); p.y *= 1 - sq; this.hs.position.set(p.x + hs[0], p.y + hs[1], p.z + hs[2]); this.hs.rotation.set(lean[0] + hr[0], lean[1] + hr[1], lean[2] + hr[2]); const up = hs[1] > .03 ? .05 : 0; for (const q of this.plungers) q.position.y = 2.13 + up; if (this.hat) this.hat.rotation.set(.13 + hatTip, 0, -.07);
+  }
+  jackWorld() { this.g.updateMatrixWorld(true); return this.hs.localToWorld(this.jack.clone()); }
+  outWorld() { this.g.updateMatrixWorld(true); return this.body.localToWorld(V(-.9, .16, -.95)); }
+}

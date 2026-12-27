@@ -1,0 +1,21 @@
+[
+ {"id": "D1", "who": "scammer", "text": "Your account is in danger!", "voice": "en-US-ChristopherNeural", "rate": "+4%", "pitch": "-14Hz"},
+ {"id": "L1", "text": "A scammer calls."},
+ {"id": "D2", "who": "granny", "text": "Oh! Yes, yes, yes.", "engine": "qwen3-tts voice design, voice/granny.json"},
+ {"id": "L2", "text": "This old lady says yes to everything."},
+ {"id": "L3", "text": "But she just can’t find her bank card."},
+ {"id": "L4", "text": "Because she… is an AI.", "say": "Because she, is an A.I."},
+ {"id": "L5", "text": "It all began at a picnic."},
+ {"id": "L6", "text": "A professor got a scam call,"},
+ {"id": "L7", "text": "and played dumb to make the kids laugh."},
+ {"id": "L8", "text": "For forty-four minutes."},
+ {"id": "L9", "text": "All that time, the scammer couldn’t call anyone else."},
+ {"id": "L10", "text": "So, could a machine do this?"},
+ {"id": "L11", "text": "Soon, thousands of AIs were picking up the phone.", "say": "Soon, thousands of AI's were picking up the phone."},
+ {"id": "L12", "text": "Young, old, all sorts of accents."},
+ {"id": "L13", "text": "The company says that’s cost scammers seventeen years."},
+ {"id": "L14", "text": "Account numbers they catch go to the banks."},
+ {"id": "L15", "text": "Scammers swear. The company celebrates."},
+ {"id": "L16", "text": "Every minute they spend with her is a minute they’re not scamming you."},
+ {"id": "D3", "who": "granny", "text": "Hello? Sorry, dear… could you say that again?", "engine": "qwen3-tts clone of D2, seed 2"}
+]

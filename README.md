@@ -71,6 +71,7 @@ $P brief runs/yashan --question "…"                # 在普通终端里运行�
 | `films/08-budou-de-dian-en/` | Don't Shake the Grid（AI-08） | 不抖的电 |
 | `films/09-buyong-jingtou-en/` | A Camera, No Lens（AI-09） | 不用镜头的相机 |
 | `films/10-buzhi-yike-xin-en/` | Not Just One Chip（AI-10） | 不止一颗芯 |
+| `films/11-zai-shuo-yibian-en/` | Say That Again?（AI-11） | 请再说一遍 |
 
 重建（以第一支为例）：
 
