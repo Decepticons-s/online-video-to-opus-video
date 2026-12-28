@@ -55,6 +55,7 @@ $P brief runs/yashan --question "…"                # 在普通终端里运行�
 | `films/09-buyong-jingtou/` | 不用镜头的相机（AI-09，竖屏 1080×1920） | `runs/euv/` | 蓝图 / 工程制图 |
 | `films/10-buzhi-yike-xin/` | 不止一颗芯（AI-10，竖屏 1080×1920） | `runs/journey/` | 蓝图 / 工程制图 |
 | `films/11-zai-shuo-yibian/` | 请再说一遍（AI-11，竖屏 1080×1920） | `runs/scambait/` | 三维微缩布景（电话机当演员，Three.js） |
+| `films/12-yinle-yizhang-qian/` | 印了一张钱（AI-12，竖屏 1080×1920，5 分 28 秒） | `runs/pindan/` | 2.5D 像素 |
 
 英文竖屏版（1080×1920，给 Instagram Reels / TikTok）：每支中文片都有一个 `-en` 工程，故事、节拍、配乐和中文版一样，台词改写成英文（edge-tts `en-US-AndrewNeural`），版面重排成竖的图纸 / 竖构图，字幕放在手机安全区里：
 
