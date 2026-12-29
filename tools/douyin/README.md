@@ -4,10 +4,11 @@
 
 ```sh
 export TAGS="反诈 AI 科普 vide知识大赏"      # 每集都要带 #vide知识大赏
-sh send.sh <页面 id> <NN-slug.mp4>            # 先打开 content/upload；每 8 MB 约 20 秒
+sh send.sh <页面 id> <NN-slug.mp4>            # 先打开 content/upload，等页面有响应再跑；每 4 MB 约 10–60 秒，看网速
 sh fill.sh <页面 id> <NN> "标题" "简介"       # 标题、简介、话题、AI 声明、横竖封面；不会点发布
 sh sched.sh <页面 id> "标题" "2027-01-01 20:00" check   # 时间按北京时间；去掉 check 才会提交
 ```
 
 - 习惯：每晚 20:00 一集，接在内容管理里最后一档后面。页面显示洛杉矶时间，20:00 会显示成 04:00。
 - 封面和临时文件在 `runs/_work/pub/`，发完删掉。
+- 页面显示「上传失败，重新上传」时不用从头再传：文件还在 `window.__file` 里，把 `send.sh` 最后那段 `eval`（交给上传框）再跑一次。封面存成黑图也是网络问题，再看一眼就知道。
