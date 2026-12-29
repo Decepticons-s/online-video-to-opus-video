@@ -1,0 +1,5 @@
+《看病的鸽子》 — 画面、动作、音乐和音效全部由代码生成；配音由 AI 生成。街坊的故事为虚构。
+Voices: edge-tts zh-CN-YunxiNeural（主角）, zh-CN-YunjianNeural（水果摊大爷）
+Font: Fusion Pixel 12px (SIL OFL 1.1), subset
+Instrument samples: VCSL (CC0), VSCO 2 CE (CC0)
+Library: three.js (MIT)

@@ -62,6 +62,11 @@ $P brief runs/yashan --question "…"                # 在普通终端里运行�
 | `films/16-hui-suanshu-de-ma/` | 会算数的马（AI-16，竖屏 1080×1920，2 分 44 秒） | 直接查资料，见该集 `FACTS.md` | 2.5D 像素 |
 | `films/17-mai-shijian-de-ren/` | 卖时间的人（AI-17，竖屏 1080×1920，2 分 37 秒） | 直接查资料，见该集 `FACTS.md` | 2.5D 像素 |
 | `films/18-xiaoshi-de-gongzuo/` | 消失的工作（AI-18，竖屏 1080×1920，2 分 35 秒） | 直接查资料，见该集 `FACTS.md` | 2.5D 像素 |
+| `films/19-jiushijiu-bu-shouji/` | 九十九部手机（AI-19，竖屏 1080×1920，1 分 8 秒） | 直接查资料，见该集 `FACTS.md` | 2.5D 像素 |
+| `films/20-jiqiren-daying-de/` | 机器人答应的（AI-20，竖屏 1080×1920，1 分 17 秒） | 直接查资料，见该集 `FACTS.md` | 2.5D 像素 |
+| `films/21-kanbing-de-gezi/` | 看病的鸽子（AI-21，竖屏 1080×1920，1 分 7 秒） | 直接查资料，见该集 `FACTS.md` | 2.5D 像素 |
+| `films/22-kanbujian-de-huangdian/` | 看不见的黄点（AI-22，竖屏 1080×1920，1 分 7 秒） | 直接查资料，见该集 `FACTS.md` | 2.5D 像素 |
+| `films/23-anle-meiyong-de-anniu/` | 按了没用的按钮（AI-23，竖屏 1080×1920，1 分 12 秒） | 直接查资料，见该集 `FACTS.md` | 2.5D 像素 |
 
 英文竖屏版（1080×1920，给 Instagram Reels / TikTok）：每支中文片都有一个 `-en` 工程，故事、节拍、配乐和中文版一样，台词改写成英文（edge-tts `en-US-AndrewNeural`），版面重排成竖的图纸 / 竖构图，字幕放在手机安全区里：
 
